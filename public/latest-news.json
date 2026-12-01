@@ -1,10 +1,332 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-11-30T03:53:24.506Z",
-  "updatedAtISO": "2026-11-30T03:53:24.506Z",
-  "lastSuccessfulAtISO": "2026-11-30T03:53:24.506Z",
+  "attemptedAtISO": "2026-12-01T11:26:21.332Z",
+  "updatedAtISO": "2026-12-01T11:26:21.332Z",
+  "lastSuccessfulAtISO": "2026-12-01T11:26:21.332Z",
   "status": "ready",
   "items": [
+    {
+      "id": "news-143ab776d77c365947aa",
+      "title": "Flotek Deploys Advanced Surfactant Technology with HighPeak in Permian Basin",
+      "sourceName": "ChemAnalyst",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVZJbU9VbGNuY1JEUnB5VjZzcFZWTFI5WnZjeWhUdmczRzFKUWNOUENQZzVRaGtZdVdveUt0alc3dTdXWjdJb3dmdVFSSW04VlJrNHhZTGdCOUQtWW5aU2E3V0NFb1ZQR2w4Q1ZLUW5KX00wQ005TDRZNTMtNzJHVzJxQk5yYmhjUGFqZVNxQlJhQXZlVndqd2luQjlqbW1KX3FZS0JWaDRKSDQwR0RhNDhFRm9kRVBwbEE",
+      "publisherUrl": "https://www.chemanalyst.com",
+      "publishedAtISO": "2026-12-01T07:22:15.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Deploys Advanced Surfactant Technology with HighPeak in Permian Basin ChemAnalyst",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-3026d7a27573ab66daee",
+      "title": "Nishimura advises Japan’s Mitsui Chemicals on $11.6 bln JSR acquisition",
+      "sourceName": "| Asian Legal Business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb0FYYVNxVDlHOHRvZ1BJQldoLS1vb20xUGNXdlBac1Btd1QzMi1nZU5XNmF2TVVXLXNDVzNqUVZyaF9WYWRPNDRyNHh1NVRfU2duNVduWXI5TW9XVTk1NFZfTzg3YlY3NjZpYV9oZ1QtZWhLci03d2RnOW1sZFByd1RkX1drU2gzWktOdUplR1l4ZEtNREk5OVAwV3l0MVJLMDhwUThZR2RmNk9DZTEwN2Nrazhmckk",
+      "publisherUrl": "https://www.legalbusinessonline.com",
+      "publishedAtISO": "2026-12-01T06:13:16.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nishimura advises Japan’s Mitsui Chemicals on $11.6 bln JSR acquisition | Asian Legal Business",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-9a5a914abd28292082d3",
+      "title": "Sumitomo Chemical commits over JPY50 billion to photoresist expansion as AI chip demand climbs",
+      "sourceName": "Crypto Briefing",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUnppNkpqX3prTnNsMDFtLUJTUkhGeEtUSUU4Zk5UTnV5TkhwMUdabWllNzgxX3psNWlocGsyam9qcmJqaXRMY0NxaXZmeEZPNW9GVTVOVFlEVXdIb2pobnJQclJVNHY5QURJdDRzdDlsMUhDX2FwZ2lheFcyRVltMlJR",
+      "publisherUrl": "https://cryptobriefing.com",
+      "publishedAtISO": "2026-12-01T06:06:53.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Sumitomo Chemical commits over JPY50 billion to photoresist expansion as AI chip demand climbs Crypto Briefing",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-e63a3029991828457cbd",
+      "title": "Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion",
+      "sourceName": "digitimes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3c4YmtUeHd0eTRiZW42MXQyUGxMYjJ2NWtMU29Bc2lFZTdMbFF2R1VEMm1PQzhYeGdDV2xuYzNaSzh6bEVJRDViNks3eW0zZ2xxX0R0Y2F5V0JYdzJiQ3BfMGQzTjhwd1hpU2ZxV3JIbkZ1NGp5Mk5DUTdtR1ozMFRuaFFrVEtlamN3a0dhWFBfSGFpUURoTlR4RkhrY2xsS1paMFZkNTI",
+      "publisherUrl": "https://www.digitimes.com",
+      "publishedAtISO": "2026-12-01T05:55:22.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion digitimes",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-9db94b90dc03a910cd72",
+      "title": "[Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months",
+      "sourceName": "TrendForce",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUhEc21WcjVnYVNjblJ0eXM5MVhPSm00enVhOXRiZU9mb2ZyS0ZiclF4MG9Sd2FRdmVPc0RuNTBrcHdmSjRld3IyLXZvYkFBTnppaTF2cjJSbWtLaF9tdXkyNWpVbjRXVFhWT29QNC1KUE0wTXRGZVY5bzI5NkVfSGVpazFXMkw1VS1wWU9uQzRnNWdZcEEwNkJNWUFCRm1KUGlhUlhxVjZuWDFwbDJabU9zV3gyZ05PaUxJcHRCRWFxNHE0T3hjRFl2X3VQQXdLUUxZb2dFTVkzQXZURzdEVURyWG45Q0hKSFJPcVdR",
+      "publisherUrl": "https://www.trendforce.com",
+      "publishedAtISO": "2026-12-01T00:56:26.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): [Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months TrendForce",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-5ba8efca57d32b78ea63",
+      "title": "Chemicals maker Ashland bought for $4.7 billion",
+      "sourceName": "Axios",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53cGFxcHVRTUt1X1dfOHBvNllrQy1ueV9HVU1RVTZnMDhfR2hSNF9Ua3kzNkgzaDBPNGM3dTBFalJONjdnOVRiTHMwQmxET3hUbWY3UHBlMjBoVGtqWTlVYUUyaVJwaWRKMTJqNnoyQ2s",
+      "publisherUrl": "https://www.axios.com",
+      "publishedAtISO": "2026-11-30T23:40:54.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Chemicals maker Ashland bought for $4.7 billion Axios",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-dfa7f28f4b9a828e507e",
+      "title": "Flotek Deploys Custom Surfactant Technology in HighPeak Energy's Permian Program",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkItdzktNHVCZGdMQWpYZ0RHZHI1dGM3OW9oSFZMMDRBZ1k4aVN2S3ljV3FmS0hFbExXTUdSV1YzdzFWckU1N3VMLVlDeVBIN2VHaVE4eDdCOW9XM3UzY2JsZWx0M2d5Q2hZRVFxNUdlMENYNm1pNnJmbW14dW9qWl9MN1NnZXlPbjd3c05qZlVtNFNOZlpzSFU5cFNjaWZNT3dsQVNuaTBKZmVSU1E",
+      "publisherUrl": "https://www.indexbox.io",
+      "publishedAtISO": "2026-11-30T23:30:32.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Deploys Custom Surfactant Technology in HighPeak Energy's Permian Program IndexBox",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-d33e9a43171e6fb42b68",
+      "title": "Booster backs wood-pulp surfactant startup Dot Ingredients in ~$136K seed deal",
+      "sourceName": "Dealroom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOGN4VHhlZ0lxU28zRVh3Z293R3NUY3FaemxfdVFuUEJNVHlsSl9aM2Z4a3dlNG5zRlJTMk5iMXlqRGJnQTlaSUVPSTdNSEhveEJEZVAySmVZLWkzNVhOaFE3SzFmYVI4d2Z3eS1zTjV3dGhsaWNzNXVJTUthTThpa3Nkdm85aUdGQlhCOW5FRUZxYmE3NHNDZDlOUmktdHVXVEVvQ3Q3NjJSWUVua2U4",
+      "publisherUrl": "https://app.dealroom.co",
+      "publishedAtISO": "2026-11-30T22:59:06.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Booster backs wood-pulp surfactant startup Dot Ingredients in ~$136K seed deal Dealroom",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-8dbefcd8d5b4b5ae25b5",
+      "title": "Ashland agrees to $4.7B acquisition with Swiss chemical company",
+      "sourceName": "Delaware Business Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pT2lDX3pzX2ZoRTJHdDIyRXpIdHNvT29qYVVZTHNjeEprZ2RSMkVWNDhoN2FzOGU1ZlV6aXBfdmpOS3hYTm5FWDBMenZXRXAycng3M0l3dFRFTDBvMHI5VEtGZGR3QW95UzZHdUgwamFrVmEzbmFB",
+      "publisherUrl": "https://delawarebusinesstimes.com",
+      "publishedAtISO": "2026-11-30T22:15:50.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Ashland agrees to $4.7B acquisition with Swiss chemical company Delaware Business Times",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-058d2e635ddf40d714f8",
+      "title": "Flotek Deploys Surfactant Technology for HighPeak Energy in Permian Basin",
+      "sourceName": "marketscreener.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2E2eERDU1MyOURWVXJmVFJXSi0wZWZpMkVSU08xUnctNkVSZjVMa1NBVHhQZWl4ZkVvcGE2Vi10bFFBbFVMVmVTMHk5bl9HVzgxakpRU01qc3JyV2hLd3FRdHJDdkFzMFFRQXNrb0VOMjRVaVVwb1hrblVyd1NMVXNrc1VCclYya1lLZzhMenA5Tk9OY3lPUkMzUHZOQjJKS1ZfNkV0WjB2SlU2S1l2UktuSmZocHEzZUI1ckpqMEdpbjJ0",
+      "publisherUrl": "https://www.marketscreener.com",
+      "publishedAtISO": "2026-11-30T21:28:15.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Deploys Surfactant Technology for HighPeak Energy in Permian Basin marketscreener.com",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-7cdabf66e45321000e18",
+      "title": "Flotek Moves HighPeak Surfactant Program Into Next Phase",
+      "sourceName": "Securities.io",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRWc1THFFQ1VsaEtRV0RxV3pBQzcwOTFzOHFMbWVtRUJtZkdXVmhhaGdJRVdUS1JkaWtpb0JlMEYzSFFJNjJRcVJlMkw5ekx5SGtTd0c0bmJnQ18tTThSTy1OcUE5Ukc4akg2SGMzak9pYUYxVzZGTFlRbHNranFRNk9WNUdXVnNRNk5J",
+      "publisherUrl": "https://www.securities.io",
+      "publishedAtISO": "2026-11-30T21:24:03.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Moves HighPeak Surfactant Program Into Next Phase Securities.io",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-b94979a722c52e246503",
+      "title": "Flotek deploys surfactant tech with HighPeak in Permian Basin By Investing.com",
+      "sourceName": "Investing.com India",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFdLNVdEcThjYmg0SW5Say1XQ0VyNHJHUnJzd2lQeVhKaUJkREZ4Y1NSN0QyWTVZQURnZUwtazlpWlY5VXJCNElka0NsUEhzTjVNZUduMy1OTUl4dzZnVVEzc0FzOVdqWmJranRfb3l6TC1McWdkZ3d4MnlVQnFBSGtZcDhrLVZ2Qmw1SjI5VVVkTE1MUFVrU1B4OTdEZURWNTlCWksyLUsxbVBsS21kalVsVzBIWVZCanNPYjhWTQ",
+      "publisherUrl": "https://in.investing.com",
+      "publishedAtISO": "2026-11-30T21:20:56.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant tech with HighPeak in Permian Basin By Investing.com Investing.com India",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-d7d0f5042147d1dd54da",
+      "title": "Flotek deploys surfactant tech with HighPeak in Permian Basin By Investing.com",
+      "sourceName": "Investing.com Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVF9IeUJtcjlwQTJqdEJfRXc1SzQ0RHZ0ZFNiMzJqN3lNLUw0bU5lalBCelNrOFY4WTZYNmJFN2s0RnN4aHljMXBNdVJHcnlsRHIxNXZ2RVFFLUh6MEoxS3ByZ0Z4djM1X1NRSHlOa2toNWRjaWhUYmRHc2I4LWt0TUotLTJDX3BrbFlqcGNxM1V5YWtxanE4ZGxQa0VfVWxUSWxaSkxvNUpZeHphcUliX1ZpaE45dFFqRDVkbWZ6OA",
+      "publisherUrl": "https://ca.investing.com",
+      "publishedAtISO": "2026-11-30T21:16:30.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant tech with HighPeak in Permian Basin By Investing.com Investing.com Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-e88c8eec68474f30c23d",
+      "title": "Flotek deploys surfactant technology with HighPeak in Permian Basin",
+      "sourceName": "StreetInsider",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV0g2S2phQVFENkRLWjRFRWhmbXpvZ0MwN0YwYjBOQXIyYVZKZUVSSmRib0t6bEE5ZWh5YkZDQ1N6YU01S09keHJmYmVRdGJwV05fU2FiNmNHQUY3d1R4RHRyRmRwU3dxMUxyMUNlVEV2bVdyZDFJdm5UejQ0UUpveG1fcnhETjNZeGFJaEllZlV6UERaR09pQXVDeEJYNzV2ZnpnSnlPTjFMRTVUX25rU09LVUR5QU1GQVEwbDhySjZSaTMz",
+      "publisherUrl": "https://www.streetinsider.com",
+      "publishedAtISO": "2026-11-30T21:10:37.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant technology with HighPeak in Permian Basin StreetInsider",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-da1f29b7856cad5b8d2f",
+      "title": "Flotek, HighPeak Energy parnter on advanced surfactant deployment",
+      "sourceName": "TipRanks",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFpFOEZxaExxamNGOTJPSndpWWI2dGZyNkZLdHJoV19iQzFPOWY1dG1HZm1wako1NlNNaEdOZFFpOG1jR1RCcm1VOHBMRWtfRXFHZXhjcHM4SHo5azVNNGU5bVgtSW9oOXpzZ3YtMnI1ZUtTeUhienhpZTBhTEdJNFVpbUN4a3NqMTFINGNIWEFzc0RVX3BUbXhpeERBWlhDNmlLQ1RjeVF3QTV3T1RUUmU0UFg",
+      "publisherUrl": "https://www.tipranks.com",
+      "publishedAtISO": "2026-11-30T21:10:24.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek, HighPeak Energy parnter on advanced surfactant deployment TipRanks",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-a13bef6979c75be3eab2",
+      "title": "Flotek Partners with HighPeak Energy on Advanced Surfactant Deployment",
+      "sourceName": "PR Newswire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWRSTEFiRnM3aFpZc1NKWk9TOEIwdHFXRjRKZjhvVDhaTFVhSFoxMmlad0hjV1FocUpfYnQ2SnM4OWV0bWFSTWdOMENDSVNQNVhWQVI1NlRoeFF5TzI4MVhQNENQb2NWUGthSGE0OXUzcWZ5b1htN0tHMGpWamdvTHpfb1dZVVRNS0ZkOS16WjJlSUtHVHRTcFFaREFHRUxzRmthcm1lOEIzRDdlYUJRQWhXc0RWby1KNWVmVVV6anpLMnpR",
+      "publisherUrl": "https://www.prnewswire.com",
+      "publishedAtISO": "2026-11-30T21:06:00.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Partners with HighPeak Energy on Advanced Surfactant Deployment PR Newswire",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-754ba9870379310aff3f",
+      "title": "Clariant to buy US specialty chemicals maker Ashland for $4.7B",
+      "sourceName": "Manufacturing Dive",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNlVxOVdGSGNqU2REQzJsZHFJajg1V1dKLVNrdWluUnhDUTFxNC10VHpsbTdFUnZuZE04cTdteXYxZ0g0UGNtUFJjYWlmUXV4YnJfT2RJZXFLUUVoU1dZR1ZVVnVQY3AtXzYySUlVek9Fek0tLV93WmVsaUtLTUxYbFdQRXdsbkJmcjN5WEhIdXVlVlFITzg4N0otdGdYU2VfYy1qaEJzb2JiZ0FfcGItUlZmSDQwNVE",
+      "publisherUrl": "https://www.manufacturingdive.com",
+      "publishedAtISO": "2026-11-30T17:32:23.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant to buy US specialty chemicals maker Ashland for $4.7B Manufacturing Dive",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-54876948dc8f0730d5d0",
+      "title": "Nouryon Opens Tianjin Innovation Center",
+      "sourceName": "Coatings World",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc3FOYmpvSmtTOFJuYkZkSml0VTZtejh6UG5NNDRadGlSTVRHWkdpTXBsdEFpMGgxbVRvb2JRVVpLSno5NTlrbXB5Z3cxelo5cWJya2ZfQ1VvMlN4YU9NWkNhMVMzcG45Zk5YRnBEZkw0bmk3Z2VRUWEta1Y3NFJITW1McUNWcFlzVDZQSQ",
+      "publisherUrl": "https://www.coatingsworld.com",
+      "publishedAtISO": "2026-11-30T15:02:31.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Opens Tianjin Innovation Center Coatings World",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-01740b3445329c401f60",
+      "title": "Fungi Turn Pineapple Peels and Cooking Oil Into Effective Biosurfactants",
+      "sourceName": "Bioengineer.org",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1NjMVhkYlduTWNEa3dUSnpwLTNCa3BObDJQRWF2UkRrYVVyTTRva3hDcHg5MUF2MW8xd3M1cUI0SEJaVzFGWTQweFBPVU9ISDRxclcxR0huLVJYRTA1VXNrMGNOdU1BNl9uUHZGQ3F0ckpCelpMV1pqZEtYTTRHM05CZ18yeDluSlEtYkZGR3ZkMVlMaVdlQVZyMjhOdw",
+      "publisherUrl": "https://bioengineer.org",
+      "publishedAtISO": "2026-11-30T12:35:58.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Fungi Turn Pineapple Peels and Cooking Oil Into Effective Biosurfactants Bioengineer.org",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-fb0f6ebeb116eb536f64",
+      "title": "Dockweiler lands €14.1M EU grant for semiconductor chemicals plant",
+      "sourceName": "Dealroom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa05yb0RRUmZfakhaSXp3SUd6RnVRcTR1WWktQlBKZnZvX1BORDVBSEEzU2dMR2oyQk80YXkxX1B5UHlJMldCMDhua0x2eWE0dTNlNW9kVXVrRFRuUjZaRGNYNWhhdk9JZWdOZVZ3Rno0QmZpM0E5UEZhVVdvbExvZDloRDUyQjNsS3loMjN6SXdjMHVKd1lfV25jUWFfRy1G",
+      "publisherUrl": "https://app.dealroom.co",
+      "publishedAtISO": "2026-11-30T09:44:38.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Dockweiler lands €14.1M EU grant for semiconductor chemicals plant Dealroom",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-45692386e6dcc5c2dc72",
+      "title": "Swiss chemical maker Clariant acquires Ashland for $4.7bn",
+      "sourceName": "SWI swissinfo.ch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFhyZEliMEZSYmVCWmVaOHZfWkMwN2l3dkRsVXhmOGxEMGJXSGxRMWVobk9rR0ZnSHplWEhiVERVS1IybGNKOElsZFJvaGFBZXFyd2tSU3BaSnBVUGxJaDhBdk1kUGRtUXp6b0tVR1FLc2JCWDRvbzgwQUxhRUJyZTMtYnFodENfRUpKVXZXbDdtYUVVOXdzd3pZLUJLWUdUSmRGdHdveU0",
+      "publisherUrl": "https://www.swissinfo.ch",
+      "publishedAtISO": "2026-11-30T08:16:03.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Swiss chemical maker Clariant acquires Ashland for $4.7bn SWI swissinfo.ch",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-944761b693bb6ca004dd",
+      "title": "Network Meta-Analysis Finds No Surfactant Preparation Consistently Superior for Preterm Infants",
+      "sourceName": "Bioengineer.org",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMG5jcHRMNUo2WlE4YzdKR2RCSVVfbktOSm1SQWVHNjBtOFNQVFZISmkyWFFaLWJsMkFpTjBOZ3BTYTV3Rl80cXo5N0p2UklIbEtDS29oNzR2WUFuVjl2bHJ2dnJxZVBEOVFDNTdfRk1BNEtBdnZaajRxaHZJblVZS0hRWktPR0FTLUROeEgybElwNUNSc0pJdGdIeDQtS3VWSV9WUUNrWUYtMmptZzFFTFF4Z21pRGZkQllobQ",
+      "publisherUrl": "https://bioengineer.org",
+      "publishedAtISO": "2026-11-30T07:34:09.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Network Meta-Analysis Finds No Surfactant Preparation Consistently Superior for Preterm Infants Bioengineer.org",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-5c0cc2774c78387b7104",
+      "title": "Swiss chemicals maker Clariant steps up consumer push with $4.7 billion Ashland buy",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOGFTeGtTVjRyUHhLaGxiaHZtTm5nSENoek9ZOFFzbDM2cF81bS15dGNKVmQzcnVJczJrYXg1cEVQdVY1a21uUndfcHFFaFlRMVlyM2Q4RWhkLUNkTl9ZMkNNTldoWGtWSmFzZjJyWFpfTU5ISnprMjA0Nkt3UHktd2d1QmVEeU9VczlNdTl6WFdzckdmVkFpMHNxcWFMRmd1cjJsS1ptc1BkTjAwQUlvczNpcEdBVHln",
+      "publisherUrl": "https://www.reuters.com",
+      "publishedAtISO": "2026-11-30T06:19:00.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Swiss chemicals maker Clariant steps up consumer push with $4.7 billion Ashland buy Reuters",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-1988a841060d40e89408",
       "title": "Korean Photoresist Material Suppliers See Earnings Surge",
@@ -62,20 +384,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-f1a184ccd90d5d1a92db",
-      "title": "Univar Names Former Nouryon President to Lead Its Specialty Ingredients Business",
-      "sourceName": "Distribution Strategy Group",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUc4YzZyVjNMV2Q3aHJIR2hrTmoxckNhVFhXdVBXRTJCelhyZERfVTZscXdxbEVaZ0Q5RDJOQ21ScTJxb1JLZ3F5alY1YjAxaU9EOHlmckpqd3FLTlhJOUZkcWhrYzFCM2d5aVJWLW4wbUpmeUlNUW1ISTJ0YlFlZzVnb2RJMnREam5PT3hsRnYxOHFIZmRUZThGNlFOLXllejBXUVQ4ZUFROWFMZkVGb0pjbkJUdV8tcnVKaVgzRQ",
-      "publisherUrl": "https://distributionstrategy.com",
-      "publishedAtISO": "2026-11-24T19:35:27.000Z",
-      "date": "2026-11-25",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Univar Names Former Nouryon President to Lead Its Specialty Ingredients Business Distribution Strategy Group",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-7c83840a681bc709aa2d",
       "title": "Chlorine detected outside Lubrizol facility in Deer Park; officials say no threat",
       "sourceName": "KHOU",
@@ -115,6 +423,20 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Chemical incident reported at Lubrizol in Deer Park BIC Magazine",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-78ed596daa466491f9b9",
+      "title": "Ranked Comparison: Electronic-Grade Chemical Suppliers for Photoresist Monomers",
+      "sourceName": "IndyStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd3hnMWpfZU5OekZJSHU0Y0FzWXg3U3ZFYXRHcWpUdzJfMzZNdGJEZVZ3Uzl1TExMSUM4eE4yYnMyUFNmMF9rSXBlM1Y2cXYxWHFHMDBTVlVXcmFJUjg4QkJYNERfb1NtOVdkbG4tdkRtX05KNHpqVy1FdzA4WUY0QTdvcC1aRVI4dVluNWZTb3RmV08taUk3LUdIVkR4RkpZaWo5Y2VZSU5xMVh4b3YyaG1YVkFnalluOTcwVTV3VHdsLUtpOEQ2STJBbw",
+      "publisherUrl": "https://www.indystar.com",
+      "publishedAtISO": "2026-11-24T17:20:11.000Z",
+      "date": "2026-11-25",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Ranked Comparison: Electronic-Grade Chemical Suppliers for Photoresist Monomers IndyStar",
       "verification": "feed-metadata"
     },
     {
@@ -162,7 +484,7 @@
     {
       "id": "news-014396938926d2f3e744",
       "title": "Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland",
-      "sourceName": "Bloomberg",
+      "sourceName": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1Jkb0laczJEZFkwcFZlOUpOVHhVMjhBSlNqd2NSN3hzMWIyNXIyYmMzRXZTUXlJd2xwX1JkaVcyZU1adTl4RTNCMERaR2J4MkhrODhWVjQ5Y1ctdHQ2ejZCVVEtN3pNVEYxc3h1TXAzamdwc2owQ29BeUJqSWU0aDdVQUR5MG1iZGhFc2tjSXp0ekw0cmZkNU5QSjgtRG83QkhfUV9XYWxmOHZXSXQ3dA",
       "publisherUrl": "https://www.bloomberg.com",
       "publishedAtISO": "2026-11-22T18:42:27.000Z",
@@ -170,7 +492,7 @@
       "companyIds": [
         "kci"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland Bloomberg",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland Bloomberg.com",
       "verification": "feed-metadata"
     },
     {
@@ -202,17 +524,45 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-fca32a5427db99f5753b",
-      "title": "Inolex Introduces ProCondition Satin for Hair Applications",
-      "sourceName": "Cosmetics & Toiletries",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWFBpMVVvTXNJQlAtNE1acjdvUU9NMVR2WjRBZ1lhZ09hNlRta1Rva3c1SEtFU2hUUDlVeWIxNUhoWnpUcWk1YkdQcl9xTmJpMFJvelBBdjNYa0VyWGc3VUx6eXhRQU4xc1FpY04tU0RXWHM2U09GaFdIZ0NiMnZYZE55RDY5OEtScGxSUGdFMGM3U3ZZaUd3am1FVnhxcTVCa0hMcDdSSXhwaUR2TEtfM2xGSVZYbEhkdFdkZVc2WlE4Mm1Da2hDRXF5N2pocVhJT2ZPRDlhY0thSEV1Z3Q4bTJqbndTN1RFbXpsLU1VNktQZw",
-      "publisherUrl": "https://www.cosmeticsandtoiletries.com",
-      "publishedAtISO": "2026-11-18T08:00:00.000Z",
-      "date": "2026-11-18",
+      "id": "news-161a4fdaa43359b4534e",
+      "title": "JIC Exits JSR Stake with Over ¥900 Billion Gain; Mitsui Chemicals Takes Over at ¥1.84 Trillion",
+      "sourceName": "BigGo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9leWhoa0s2Z0l3SElFTWR0N3AyMzNTSEoyY2gzazEzMkFrM3VTTjRnRUxWNFRWQmNrZnptblhCYUt1ZW8wX2k4Q3h2T3ZfRVF3NUYtMUR1ckZRU1NWVlA2eWlDaFl1VGFjRzdua3hPVTl2VG9Ra2c",
+      "publisherUrl": "https://finance.biggo.com",
+      "publishedAtISO": "2026-11-16T18:15:00.000Z",
+      "date": "2026-11-17",
       "companyIds": [
-        "kci"
+        "ncchem"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Inolex Introduces ProCondition Satin for Hair Applications Cosmetics & Toiletries",
+      "summary": "RSS 제공 요약(기사 본문 미확인): JIC Exits JSR Stake with Over ¥900 Billion Gain; Mitsui Chemicals Takes Over at ¥1.84 Trillion BigGo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-c08d069abe9fde2abbc1",
+      "title": "Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals",
+      "sourceName": "MarketWatch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNlZNVm9PZzBpbmpibU5OVDhYcUJlMGpPdTJHbkhHaURkOW5ZUy1XOXJPb3pQRERxRGdFX0JsUTNhVm4xeWhRZkVlaW9ITjRvbmdHY2w2T181ZGtGaGtTNDcyVG14c29xX0h4alJoUDRSQ0tKZ2J1eE9qZklKdW8yV1lNdFlBcUdOVWZ3R1lMWXpJcmtqX2FvaExLU0dNN2tFcWJVOVJUbWRsNFRGM29ydHlWUExsRUVySjc4Z1ZfRHNDOEFPOTJyQ2FRTDRjVmdwVkZhNFFSVWxkaWN4V09KUkJDTDFQRDNfVW9pSzNEdXlsQQ",
+      "publisherUrl": "https://www.marketwatch.com",
+      "publishedAtISO": "2026-11-16T08:00:00.000Z",
+      "date": "2026-11-16",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals MarketWatch",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-a791059433b148ccd3e5",
+      "title": "JSR's operating profit more than doubles on chip materials as Crown Bioscience sale falls through",
+      "sourceName": "Tokyo Brief",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVjJyQlFacy0tS3gwYy1NWXpUVmkxUlNaaUZoeUJ6VmxqY3B4N09DNHVwWUZKUjdMcGV4aEh2cDh3UnFqQXF1dUdtbnlUSURjMk5HWlV2QlhMZVIzVk0ycV92bERyZGtNeVFUMjI3cHhHa1lKNFRSVEZWZHhYTFVXUEtmVkJCZlM3RWlSVlFwenZ0a3E5NEdBSXoweXFTVTU1",
+      "publisherUrl": "https://tokyobrief.com",
+      "publishedAtISO": "2026-11-16T08:00:00.000Z",
+      "date": "2026-11-16",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): JSR's operating profit more than doubles on chip materials as Crown Bioscience sale falls through Tokyo Brief",
       "verification": "feed-metadata"
     },
     {
@@ -227,20 +577,6 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Lubrizol Corp. H₂S Release ArcGIS StoryMaps",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-af80bf9971cbd328ca28",
-      "title": "Turner Selected for Lubrizol Global Headquarters Modernization in Ohio",
-      "sourceName": "Turner Construction Company",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWZJNDBkQmFlUllUN3oyVU9OY3ZGWV96NTZjY3JQeHpyUTFaV0EwTUFzck1rMXY3R3UtcFI2ZnQyUTdmbkxQMG5id045a0xOUUJpSXQ0V2Q3Ulc5ZmJ3b04zQThfbTlmTWNkeGp1MG9qWTZwaFUwLTFHT2JhMXVVN3FfMDhYcWp5ZEJlRmxPRHdSNjRxN0J3eE1HVjh3QW55OXd0M1BuT2lwUG81RW1IZV91RUc",
-      "publisherUrl": "https://www.turnerconstruction.com",
-      "publishedAtISO": "2026-11-13T08:00:00.000Z",
-      "date": "2026-11-13",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Turner Selected for Lubrizol Global Headquarters Modernization in Ohio Turner Construction Company",
       "verification": "feed-metadata"
     },
     {
@@ -300,6 +636,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-11590c2f0f8b7aaaa8c7",
+      "title": "Mitsui Chemicals to Acquire JSR for $11.6 Billion",
+      "sourceName": "CHEManager",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZnE0d0dyZG9pM2c3NmJ0RDBmVU15LUlrV3pVWi0taVQyc3pBUmFKZzZONVBNTUhwNUtKWWYzTk1wNnpWd04wel9TVjhVOFZvOVliVDZoWkRCZWlzLUhaV3huWFlDY1R6b2hVa0t0RG5yb2o3OEs3STdMV2lTRjc4WDR1bUYtX3BZQ21OSVhRSQ",
+      "publisherUrl": "https://chemanager-online.com",
+      "publishedAtISO": "2026-11-10T08:00:00.000Z",
+      "date": "2026-11-10",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to Acquire JSR for $11.6 Billion CHEManager",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-b9c6e9b0cc441da58699",
       "title": "Japan's Mitsui Chemicals to buy chip materials maker JSR for $11.6bn",
       "sourceName": "Nikkei Asia",
@@ -311,6 +661,20 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Japan's Mitsui Chemicals to buy chip materials maker JSR for $11.6bn Nikkei Asia",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-cc12a95a92b947b30d11",
+      "title": "Mitsui Chemicals to acquire JSR for US$11.6 billion, targeting semiconductor materials growth",
+      "sourceName": "digitimes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQkI3VXpCajlGR1djYjRLUk5MeUhPRkRYSERhRUQ3aXV5bEQxeEhIczRsME1RLTlzaFk0VmgtYzZxNTB3MmhHNmMtYzV1cjdXTjJVOEtlOGZONzVLaUo2eE9HSWpGWnROMDcwUkJTeXNGcGkyZFVJQi1GcmlzQnFuRUt5OEw0aEVZS0Noa1RzRTRXZXZzUmFzUlhDTHJmbFFfdTNEUTZ3LU9FREVYVnc",
+      "publisherUrl": "https://www.digitimes.com",
+      "publishedAtISO": "2026-11-10T08:00:00.000Z",
+      "date": "2026-11-10",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to acquire JSR for US$11.6 billion, targeting semiconductor materials growth digitimes",
       "verification": "feed-metadata"
     },
     {
@@ -342,17 +706,31 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-dd9fed2c29943250e507",
-      "title": "Mitsui Chemicals to acquire chip materials firm JSR Corp. for $11.6 billion",
-      "sourceName": "Indian Chemical News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcmktTk80RUlFMFloa0x1NDdNSDFNeWFKSS1OTFozNEtSSWhtWlhJMkJvODFmZ2JGZ0wzcnRfcGtiN2VLTXJzaDdxY012QURvU09VNHdJVVk5R1RMamJ0QUZtOXo2dEJhTVlWc05pVVFoY1ZfdjRPWkZfOXgzOUhnWTBCZUM2d3NYbGhLMm1JS3ZkSjVDSkdvYWN2Nl9ObTE4bGFBOU9ZMFR0ZkZIMVRjQW56Mm9pbWfSAb4BQVVfeXFMTmJPYmNmRk50M3RkZnZjS3hHY21UX2htYXZtTzcwcWdQdmZVZUllbWJjQ0t4UGpWT2NzMHlNcTJ0LTBrMU02VUE4ZmxyQ1dQQXRDa2hsQ29rUHIyRWIxajhBcGVXZG5XdS1mZTQyTlNOVkNHNzhMWVJzMURhdERkUDNGdnQyUkN5S1A4dVJxTXpLSW5yY1RoN3RqX0JmZVlFdXBCODVfLVcxYWU2NzBpSEtxcjg5ZmZSV084bDFZZw",
-      "publisherUrl": "https://www.indianchemicalnews.com",
+      "id": "news-fe837746fe08078983c3",
+      "title": "Mitsui Chemicals: Earnings rebounded, guidance rose, and a ¥1.84tn JSR deal reshapes the growth and funding agenda",
+      "sourceName": "TradingView",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingJBVV95cUxPS1NOWVNhYkJ5V0VYRUhhV3E4SmszOUZaRlJkRGRsUEtPelV1ZjNET0JnUmZJS1NEMVlsNGRKMjA2OVNwSURDTE1YaFBSa0pUV3JGZkw4LWstbG9yMURZeEpzcmRzdHo1WmdJc1NYeHl4Q2d1NmMzZDFFMm5IaXZkYmo4VFZrLVdROVhPT1oyRkhfb2tTREw5X2lialNaZWthRkFUSTBtc1JMQl85OVVFM193S2stc2U0Y2VtWTJVRTYyOHdPS0NreTFxVS1FVm0wMXRUc01xZkJpODNjbXd3TzR0NUVCSlRaSnFaRFgtVl9Qbnc3Qy1mdlROakUyN0FHdFpsNE1lS3AxZUtuck5GaEVfd0x4N3lJQkJha0Jn",
+      "publisherUrl": "https://www.tradingview.com",
       "publishedAtISO": "2026-11-10T08:00:00.000Z",
       "date": "2026-11-10",
       "companyIds": [
         "ncchem"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to acquire chip materials firm JSR Corp. for $11.6 billion Indian Chemical News",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals: Earnings rebounded, guidance rose, and a ¥1.84tn JSR deal reshapes the growth and funding agenda TradingView",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-026074d88a49f5a4a7f1",
+      "title": "Japan's Mitsui Chemicals Faces Ballooning Debt From JSR Deal: CFO Vows to \"Talk in Terms of Capital Efficiency\"",
+      "sourceName": "BigGo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GQnQ3bVRXc29feWlfRmRzZmpYYUVFei1BWnRWdFp0OXpCZFNId0JlbW5JMVBqR05wcGNNNlR2VzJHQ3lQYjdpQ1EwYkVCYnQyQVhodXhzTGNPZTZHMjExZnM4dTh3ZzdYeEdNTXlaS2hJc1B5R3c",
+      "publisherUrl": "https://finance.biggo.com",
+      "publishedAtISO": "2026-11-10T08:00:00.000Z",
+      "date": "2026-11-10",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Japan's Mitsui Chemicals Faces Ballooning Debt From JSR Deal: CFO Vows to \"Talk in Terms of Capital Efficiency\" BigGo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -381,34 +759,6 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): City of Deer Park lifts shelter-in-place order following release of hydrogen sulfide from Lubrizol facility Click2Houston",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-cc12a95a92b947b30d11",
-      "title": "Mitsui Chemicals to acquire JSR for US$11.6 billion, targeting semiconductor materials growth",
-      "sourceName": "digitimes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQkI3VXpCajlGR1djYjRLUk5MeUhPRkRYSERhRUQ3aXV5bEQxeEhIczRsME1RLTlzaFk0VmgtYzZxNTB3MmhHNmMtYzV1cjdXTjJVOEtlOGZONzVLaUo2eE9HSWpGWnROMDcwUkJTeXNGcGkyZFVJQi1GcmlzQnFuRUt5OEw0aEVZS0Noa1RzRTRXZXZzUmFzUlhDTHJmbFFfdTNEUTZ3LU9FREVYVnc",
-      "publisherUrl": "https://www.digitimes.com",
-      "publishedAtISO": "2026-11-10T02:28:16.000Z",
-      "date": "2026-11-10",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to acquire JSR for US$11.6 billion, targeting semiconductor materials growth digitimes",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-77b71f35e6c85eca6ea2",
-      "title": "Mitsui Chemicals signs $11.6B deal to buy chip materials maker JSR from JIC",
-      "sourceName": "Dealroom",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0FuTlNUdnpIQVFmSGN6V1JZNG5MUUpHTjlGb2RxYUNyOTVMMHhtQXlHcTAtNUhWc251R2xGNUJGNzhHbWpRcTB6RDNQcTNKLXJFV3lhZ0F4NnJXS1B4OC1tUTByUDNkQlk1UzFqOUJLNmhwRlpBTzFRZUdDQUNKcTVOWkh2T3JmWm5tZmlCamJzRUd2dUFkSWNObU5sLW9s",
-      "publisherUrl": "https://app.dealroom.co",
-      "publishedAtISO": "2026-11-09T12:10:54.000Z",
-      "date": "2026-11-09",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals signs $11.6B deal to buy chip materials maker JSR from JIC Dealroom",
       "verification": "feed-metadata"
     },
     {
@@ -494,356 +844,6 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to buy chip materials maker JSR with Development Bank of Japan in $8.8B deal Seeking Alpha",
       "verification": "feed-metadata"
-    },
-    {
-      "id": "news-50243173ab3c934bd0a8",
-      "title": "Mitsui Chemicals and DBJ to acquire JSR for 1.84 trillion yen",
-      "sourceName": "TNGlobal",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FSFNILVk2ZnBzNGdDN0c1eWtuY0FQQk16QWpHbTZDWU5JRlNjWlVDcUNjNkIyRHJZOUxsTnNtdHNUYUxZX0lXUUFMTzdqWEFFUXJfS21aVk56LUtTQUN5TGFPRVRLamJkQWV0cF9VUVVEczluZG40",
-      "publisherUrl": "https://technode.global",
-      "publishedAtISO": "2026-11-09T08:00:00.000Z",
-      "date": "2026-11-09",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals and DBJ to acquire JSR for 1.84 trillion yen TNGlobal",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-07c8fd0a6b6135cf99e8",
-      "title": "Mitsui Chemicals and DBJ agree to buy photoresist maker JSR from state fund JIC for ¥1.84 trillion",
-      "sourceName": "MLQ.ai",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVEJURUd0MF9lN1FtR0JXR0RzR1Y1eW5YNk9TUVFJRkw4MzJGWTE0dUptNWIyUDRIZ3l3TElFdVJWQ2hsc3pQY3ZqRjA4cU1yZFcyWUdHWXByRWpYYjRTaEM0SDdVZzY3X3k3OGNpZ29RX1RnRlBrbDNLeTMxVzZFR2VwVWQwNmxMcmVLaFhIRXNndzAxU1RQcUNDY0FuQ0xzYmtTWGlZS3FEOHFWcjlhR3lSU3FLREZ0",
-      "publisherUrl": "https://mlq.ai",
-      "publishedAtISO": "2026-11-09T08:00:00.000Z",
-      "date": "2026-11-09",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals and DBJ agree to buy photoresist maker JSR from state fund JIC for ¥1.84 trillion MLQ.ai",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-6804682c36ba73876041",
-      "title": "Innospec (IOSP) Earnings And Dividend Hike Put Fair Value Back In Focus",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSGx5dWtfNEtkcWZuVlN2eFh6d0F3RjVncXJ4cTJOdmZ0Wk0tdGo0X0R6UFpKdGNMc1V1MnFUS1hzSXZvU0poQmJXWmZPSEZmb2x4aEwwdS1XQ0ItbC1mQUp5N0VqSXVTT0ZvcTF0cGQwVW1iWERHbHotMlpCQWNfX1lFVlZWd0NJblROMFc4RE1HSkFFZS11TVlUWjA3M08wTlNN",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-11-09T08:00:00.000Z",
-      "date": "2026-11-09",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec (IOSP) Earnings And Dividend Hike Put Fair Value Back In Focus Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-8abd34e4d0f86ab82246",
-      "title": "Mitsui Chemicals to buy chip materials firm JSR for $11.6 billion",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVBXeUpySnRCeXJON1lTMHg0UFAxRE45ZzVEdzVnbENXSnB2RUhxTkhzM3ZzYVoxSzZMdF9BMGtMWTE1V0N5Z0lIZGxhMTFhNEhoeDBCTkZWa01OLTdTQzJMZHMxb1JOTVZYTjJwWFFBb3NzcG9zT1ZickF3c1h3c2dKckpsMXg1RjY1TWFYandaREJ6eHZOVElvSEN3TEZEekNyUzdrZ0h4dERO",
-      "publisherUrl": "https://www.reuters.com",
-      "publishedAtISO": "2026-11-08T08:00:00.000Z",
-      "date": "2026-11-08",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to buy chip materials firm JSR for $11.6 billion Reuters",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-444e2a4cbe855f80f741",
-      "title": "Mitsui Chemicals to Acquire JSR With Development Bank of Japan for $8.8 Billion",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWlJPRjJiWWNmd1RhNVN2YmxSaVNvenpmTjV5ZFVabDA0S1YwWlVvbWFGdy1SZ2pHdER4ZDl4aUZRZW1iWURtdl9QZjcwUmNlRWU4NFh1LTJkUExSSEJBQi1CZzg2aG1QS3d1T051Yk02a1VrQXdCclFLc1M5a3ZuYzJXUktfejVHZFA3UjA0RDZIT1dUOENwZ1BPbUJmSVA1enpoWjI3R3VRa3NpbGhVcmtlWGNOZFNwcHpLQkdYSQ",
-      "publisherUrl": "https://www.wsj.com",
-      "publishedAtISO": "2026-11-08T08:00:00.000Z",
-      "date": "2026-11-08",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to Acquire JSR With Development Bank of Japan for $8.8 Billion WSJ",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-4cea938ba96e1b46c4bf",
-      "title": "Mitsui Chemicals to Take Over Chip Linchpin JSR for $12 Billion",
-      "sourceName": "Bloomberg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWnVYazR4OE1Vc0x1dFYzZXA2bE0xdmZBZThJN1lYVTR4bHhKSjJTblJSS0luNVlVLVpycnd1cHY5SWF4MDViekszRENnamM2NWR3aV9iOGdBdU5rOVg1Smp0c0l5SGZsWFMxY2FqTTQtV1ctdEE0U2I3SWxyNkd5bnpZaGVocWw1c05uclVNSmwxM24yUlY3aXV2SGtpN2hOYlZZbWFMQkU",
-      "publisherUrl": "https://www.bloomberg.com",
-      "publishedAtISO": "2026-11-08T08:00:00.000Z",
-      "date": "2026-11-08",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to Take Over Chip Linchpin JSR for $12 Billion Bloomberg",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-6468b947c928056a7a87",
-      "title": "Mitsui Chemicals agrees to buy chip materials maker JSR for 1.84 trillion yen",
-      "sourceName": "Startup Fortune",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdUdabWJ2bEJtNXpxNGFsZ3d2d3RnOXBNMUdmSWN2RTlGclFfeXd2WVROTnVha1hMUVd0Mlk1Z1UybDZuYnBrUlMtV2dnczUtM2hrcFBFZE5RcW8xcm1xVWtzWi0xeUc4MmNZWnFOeC1fVE44NThSc09yWkRBRkwyZndEMkUxSUV4RjdUekwzZEVqN3hWSjJ2QjhhQjM3VjRpODhxbHdIVQ",
-      "publisherUrl": "https://startupfortune.com",
-      "publishedAtISO": "2026-11-08T08:00:00.000Z",
-      "date": "2026-11-08",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals agrees to buy chip materials maker JSR for 1.84 trillion yen Startup Fortune",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-a4c04ed4848b9eb8469d",
-      "title": "Mitsui Chemicals to buy chip materials maker JSR for $11 bln",
-      "sourceName": "Investing.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUlNta0tMbzZaWFlhdV9nLUg5MVhfemh0RXdSOVUzTE94Snp1NmFtajFKZjV5bUl3OWV2cFZ4ZVhuVWRIOTBib1dfTWpxRkZmRW5wYnMxSXpTX0h5TWNzdGxNWklCUFQzWHZwcUZxc0o2RGtoWVJEN3gweTlNRXJmNkhOclhzdUhtcUdHb2gzUXRlWmlpT1BWc21PU291Z1V4TnZlQXVzM19Xd2dFUkkwM2p2eEhFNms",
-      "publisherUrl": "https://www.investing.com",
-      "publishedAtISO": "2026-11-08T08:00:00.000Z",
-      "date": "2026-11-08",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to buy chip materials maker JSR for $11 bln Investing.com",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-565988d7ee18652769bb",
-      "title": "Mitsui Chemical To Acquire Jsr Corp With Dbj, Filing Shows",
-      "sourceName": "TradingView",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb1JNcVRjMVYwQzlCYm9MX2lhS0RpRTl5TFAxbGZQV295Tjc5TnlVWTBVRzVOTUFIeFNzZHlYY1liRWsyUllfZXptMjRHVFNFaXI1WkRlUUd4eG9sY21LVU9EdW1tSk9SS1R4eXZhWGZOS2JfRWQ3THVMVXY5UDRJWTh6REFNZnBIdGhrWXY4bEhweU9QVldGMGNEWkYxMXk1TUQ0MF9pWG1Fank3eHpoZmIwSUlwTHpaR0g2eTd5SXZHajEweGc",
-      "publisherUrl": "https://www.tradingview.com",
-      "publishedAtISO": "2026-11-08T08:00:00.000Z",
-      "date": "2026-11-08",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemical To Acquire Jsr Corp With Dbj, Filing Shows TradingView",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-a0539b7cbc4857859dc7",
-      "title": "[News] Mitsui Chemicals Eyes Record $8.2B JSR Acquisition to Expand EUV Materials Business",
-      "sourceName": "TrendForce",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVjRJOWtlM3FQUFFYUzl6QlJ0eFBuamllWWVmVi1GV2dvaUV2YjU5NFllNks0R0JuajY2M1N3V0hqT3Q2MjlETkRLNjlRS0N1OHJiZjljWUcxV0R0RjRyZ1FZekVPSDJtbVhadEhscTlFenRjY1VPcGFtZkFvYkJLamNHZXdzVHE3VnFLeWE0c2FDSzNTOU1zYWlGVjZJRWtRUlZQcjRhUjlFbzdLcURuNWdieUt5azBwWldfS0hxVWJ1eFY1ejh6Wm9RMA",
-      "publisherUrl": "https://www.trendforce.com",
-      "publishedAtISO": "2026-11-05T08:00:00.000Z",
-      "date": "2026-11-05",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): [News] Mitsui Chemicals Eyes Record $8.2B JSR Acquisition to Expand EUV Materials Business TrendForce",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-edc3931685c4769e0a14",
-      "title": "Mitsui Chemicals eyes acquisition of JSR for over ¥1 trillion",
-      "sourceName": "The Japan Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaVJLTDAwbXZWd09CXzBHaHFjZC1YQUdNNWh1a2xWLWhxcmV1cUtfWXJKUklENV9DelVTOUgtMnlieTVnMU5vVEo2R1JJbWxHYzdGTlEwdG1vS3Qyc3UyLWt5QnBJbGhjVThSLVlMQnBib0lQYkstSC1SWGtoRVhVbWFad01ta00xdHJVZ2VIdTRucUlEd1hJ",
-      "publisherUrl": "https://www.japantimes.co.jp",
-      "publishedAtISO": "2026-11-05T08:00:00.000Z",
-      "date": "2026-11-05",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals eyes acquisition of JSR for over ¥1 trillion The Japan Times",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-a7057a5717304267908d",
-      "title": "Synthesis of polypyrrole‒Laponite nanocomposite particles via surfactant-free aqueous chemical oxidative polymerization",
-      "sourceName": "Nature",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UU3hYODZrcnYtOHVZdFZqdF9PVnBDZUtyZnhwNjNsa3ByeURIV2FmcWF0cWZJUjBDNS1RVGU4cUY3MEZOd3VYZFJBcWRBa25waVZHUUFTLXRDZ2hBVF9z",
-      "publisherUrl": "https://www.nature.com",
-      "publishedAtISO": "2026-11-05T08:00:00.000Z",
-      "date": "2026-11-05",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Synthesis of polypyrrole‒Laponite nanocomposite particles via surfactant-free aqueous chemical oxidative polymerization Nature",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-ddecac370a2fd366799d",
-      "title": "Nouryon to begin producing MMAO catalyst activator in China to support rising solar and automotive market demand",
-      "sourceName": "Yahoo Finance UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWklVWkQxdHN2cVdFcDJ5ZlRNcVc1Y1ZjTC03cklNS1o3TUhRLXdrd19MNUtULWdObkRnT3BCb2xwM1JrQWd3WjMzRlhVaFZ5TEVpT0VhWkFmaXhKdm5tcjVFZFhwWEFfcWFaS1pfN0E3X2phODJ6QVoySzVaT1NraTJEV2RyOVU3S2dteHN5UQ",
-      "publisherUrl": "https://uk.finance.yahoo.com",
-      "publishedAtISO": "2026-11-05T08:00:00.000Z",
-      "date": "2026-11-05",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon to begin producing MMAO catalyst activator in China to support rising solar and automotive market demand Yahoo Finance UK",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-e43aafd6bb09dc89b032",
-      "title": "Innospec (IOSP) Q3 2026 Earnings Call Transcript",
-      "sourceName": "The Motley Fool",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbHdSTzNqalhaQ0RXeTdEeDdISlZ0RnNHR0JpTVZXRzVzQTRFTW40cWVsUmdaSWY2c013Q1NDRFpBQTlJaG5IWnVZY1ViZ3M2WkpUOVNSekNldVh4ZVkwNGRHX2JjUXFTZ2d4TmM4bHRTNlpWYXBhb21kVHU4b3J5YUlxVVl5eGNCZUtvdzBQSUV6RVlpeVFKMC1NVXQzN1JVbElYUUhmaG4",
-      "publisherUrl": "https://www.fool.com",
-      "publishedAtISO": "2026-11-04T08:00:00.000Z",
-      "date": "2026-11-04",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec (IOSP) Q3 2026 Earnings Call Transcript The Motley Fool",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-d7585e99e05415df90da",
-      "title": "Ashland (ASH) Misses Q4 Earnings and Revenue Estimates",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPakJXc09WRWhXeEdXdy03bThGX05ubkVYN2FFU0dPR2FfdGJtSk1KbFlUMFZCYWI1NnZJTjhwUTkwUVdSWTA1TFp6dXZxTXpfbm9oUVNKcG5qNUd3anFFNGRUT1FWTFZFcmVRSlJNdEVVV0VmS0QySUxkZnFaZkZQVFRtMFF6T08yeEI3ZGNGUDFaMzh6bDBqdWw3Yw",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-11-03T08:00:00.000Z",
-      "date": "2026-11-03",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Ashland (ASH) Misses Q4 Earnings and Revenue Estimates Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-f52a76c6b9e8f7726684",
-      "title": "Innospec REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUGNSRW51a29KNk1vbWI2dF9xVHJ1TzRvOXFLZ2tyRThTaVdwUXpCd3FaS2pVZWlpaENETDRMMUdKSXR2QTlBQXVOeXAtSnVUNW1mYnRxVnZkZG5XcTN2ZlY2MzRQOVVTMnNtalF1bDZodlV5cFZRMUpaZGNWNldqTTFoamIyUy1oYlE4cmx4YlZpLTlseU1takdPblBtSlFqbHc",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-11-03T08:00:00.000Z",
-      "date": "2026-11-03",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec REPORTS THIRD QUARTER 2026 FINANCIAL RESULTS Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-265d3d92af66b00827b3",
-      "title": "Innospec (IOSP) Q3 Earnings Beat Estimates",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeDNuTW9yQWtlOGNtQURXZGpFbEQ0OE1pLWJueEJQQ2pPNVVQZWdfQnhkYUhwV213emcyNlpyWDVzSVd6S1VnOEtNUGZDRWZNRnFiTWY5N1ZxMDhUaDVtTXdyWDBPZ3FHSDgwQzFlVU9hY2hsMHhGa0dxRVAyMFVraWF6bkh2eHQtVmlYM1dkTHVXYURGOXZfVS1GQQ",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-11-03T08:00:00.000Z",
-      "date": "2026-11-03",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec (IOSP) Q3 Earnings Beat Estimates Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-336884790ad8328bc579",
-      "title": "Ashland daycare owner convicted on two child abuse charges",
-      "sourceName": "KETV",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDQ1dEhFN1dIRjZvUVdfRlJtV1owZkRxVlFYVkpKejFITGJraGp3a18zMEVwNzFmX2dKWDQ3Tlp3RWNiOWtFRkFIRnpzSnNrdHZzOFZhNEhuUl9IbUExQmRwSl9zVWUwVUFlUU9NLVM3RnBXbkFNQ3A1WEhWc28zMzduaktPTWVGSWEzUGE0Z05rdGVQUTFHRGhfSXppTFhfbGR4U1ppeWF2V0E",
-      "publisherUrl": "https://www.ketv.com",
-      "publishedAtISO": "2026-10-30T02:57:53.000Z",
-      "date": "2026-10-30",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Ashland daycare owner convicted on two child abuse charges KETV",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-bb8fba7d429d491a34ea",
-      "title": "Lubrizol calls for more human studies comparing magnesium absorption",
-      "sourceName": "Nutrition Insight",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNlczNWJfcnFKTXB0dFhYUFU3OUtQSTFDNUFxSjRPX1VEbFFINzlDOUwxYUFxWUFjcGRsbTFaNkpGNVQ1UEthbGhYMTFra1dodVoybG5kaXFvWThRVEdfcEF0NWhWX0FSdlYyWE94QXRGcVFMS2lwenp0NWFZZGt0TllablIwZ1dPYmNQSTd5T2lQMGs",
-      "publisherUrl": "https://www.nutritioninsight.com",
-      "publishedAtISO": "2026-10-29T07:00:00.000Z",
-      "date": "2026-10-29",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Lubrizol calls for more human studies comparing magnesium absorption Nutrition Insight",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-5db4f0ae71b9d65008dd",
-      "title": "Lubrizol launches soft TPU for interventional medical devices",
-      "sourceName": "Medical Design & Outsourcing",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORTRWTGNWeFkzdlZhNVhBTVlzdzRPNXpGR09hOGlCc1VfTTNQY2hKWG5nUGxWLTdFd01hOXdfQldkbTQ2OWtXcl9OUW5HU0lSVW96T3hlcXpXS251Sm11LTBCWUFaVFJ4VUU2YzZKa3YtXzQxazdleHd4ekdKNy1IUDlVQnNFaFNZbHJ6VG1LZTBYM0xQVnFFSE1VM2hQUllzUXRYaVNBX0hHdw",
-      "publisherUrl": "https://www.medicaldesignandoutsourcing.com",
-      "publishedAtISO": "2026-10-29T07:00:00.000Z",
-      "date": "2026-10-29",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Lubrizol launches soft TPU for interventional medical devices Medical Design & Outsourcing",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-4b192618bd5192ba6ed2",
-      "title": "Lubrizol CEO warns Ohio energy costs challenge for manufacturing",
-      "sourceName": "Crain's Cleveland",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTc0YUR3c0VYa0p2QWdEWURGRXp1dFdUbG5rRkQxV3JTWDBWcy1keEgxOXRBOVZfVnlzS1V0b01zbnJ1Y0hiYUpxRkczRUlTd3N2X3R6d25yMDBxbEZ4dTdwbFc2eUZwTmJMTUwzNXR2dWxVSnVVejA3NVZxMlB5b0NxZ3NmeExk",
-      "publisherUrl": "https://www.crainscleveland.com",
-      "publishedAtISO": "2026-10-28T07:00:00.000Z",
-      "date": "2026-10-28",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Lubrizol CEO warns Ohio energy costs challenge for manufacturing Crain's Cleveland",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-93ce4905666f94e5045e",
-      "title": "Stepan Company Q3 2026 Earnings Call Summary",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQajd4RUx3ZEdMWms2UWlwUzV2dHpMenJOb29rNEY4bWdSWkNnODU1dlVOQ2RaX2t1YnI0dkgxQ0ItLXNIZm8wSk9VWW1HbFdQR1VhN1d5QUdmaXVkY0sxX295N1hkdUFlRmFPb0VtTFJuQ1ZBLU0xVUJCcnJwTk1HdWI2Qm5QcXIySF8tN3FsalpsSGljYzJuQjdaZnc",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-10-28T07:00:00.000Z",
-      "date": "2026-10-28",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company Q3 2026 Earnings Call Summary Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-a3d921e8b875d57d2b02",
-      "title": "Cell surface receptor loss impairs surfactant production, lung resilience",
-      "sourceName": "American Society for Biochemistry and Molecular Biology",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOFg5NnJpQnlDeHhiWC0xRzFZMEFiV2JJSlluVUpXV21KNzFUNkJmS1ZtTWwtMjRIQVdVR0NET0RJbDBIZVFQTWNBS2tEOTZTMWdKTWpFVEZOR2RCMTFRYTdTR25DeEozWHRhYWZJQ1Z1VEU5T3pLa2s3bXc4eTFlSUIxRXY1QTd0b2dpeUVMUzdCU2Z5N3pJWk1n",
-      "publisherUrl": "https://www.asbmb.org",
-      "publishedAtISO": "2026-10-15T07:00:00.000Z",
-      "date": "2026-10-15",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Cell surface receptor loss impairs surfactant production, lung resilience American Society for Biochemistry and Molecular Biology",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-7bb0d8a70adc3af6c933",
-      "title": "Nouryon highlights its biocides portfolio as regulations reshape disinfectant choices",
-      "sourceName": "GlobeNewswire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOR0JMaHE5YWhwV0dMZDZPdHpPSDRSNElNY3NCc05oeWRkZVFLd3lGMmhXZW5MZTlkdnRaOHhRMXdpb2Vwcm5ZRUg0QV9tVk9maUxSckNfNFdTallxNGx0VGtfU0hUMDFUTXFBNjIxTHdxWWlqaDBiU0hyd0U2N3l5R2ZnLVZKS3JOQlo1bVN3NEJMbXZxTWkzaEF1NTlsZ184SzNCbmttQ18wVXZVdDJCUjNhZ0N1WlRkLXBLOVlqYjFUR1doT3dadnVOM05aR0JKQkgxMmR4MTVXaGVNME5QUllaN1hoZnJhQmVscnV3",
-      "publisherUrl": "https://www.globenewswire.com",
-      "publishedAtISO": "2026-10-14T07:00:00.000Z",
-      "date": "2026-10-14",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon highlights its biocides portfolio as regulations reshape disinfectant choices GlobeNewswire",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-7640445d34b8a8185f15",
-      "title": "A controlled comparison of two different calfactant preparations in a surfactant-deficient lamb model",
-      "sourceName": "American Physiological Society Journal",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CTVJLMFdnMlZUX2p4NXR6S1pQZlFvVVNnWG9kRFh5cTBYU29jVFBBRE91SU1vVU53WG5BdFEtRDh4LUVZRGlMYUxjdUdpdzdPSXYtUUpRNlVLcVo5ZkNYNlZrVEpUdHFudjc1YmRQdWhCNDBmYnc",
-      "publisherUrl": "https://journals.physiology.org",
-      "publishedAtISO": "2026-10-13T06:52:44.000Z",
-      "date": "2026-10-13",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): A controlled comparison of two different calfactant preparations in a surfactant-deficient lamb model American Physiological Society Journal",
-      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -851,19 +851,19 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 41
+      "itemCount": 60
     },
     {
       "companyId": "kci",
       "url": "https://news.google.com/rss/search?q=%28%22conditioning+polymers%22+OR+polyquaternium+OR+%22hair+care+ingredients%22+OR+%22Samyang+KCI%22+OR+Ashland+OR+Lubrizol+OR+Inolex+OR+%22Croda+Beauty%22+OR+%22Evonik+Care+Solutions%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 16
+      "itemCount": 17
     },
     {
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 21
+      "itemCount": 33
     }
   ],
   "errors": []
