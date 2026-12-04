@@ -1,10 +1,66 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-03T21:56:39.238Z",
-  "updatedAtISO": "2026-12-03T21:56:39.238Z",
-  "lastSuccessfulAtISO": "2026-12-03T21:56:39.238Z",
+  "attemptedAtISO": "2026-12-04T11:24:12.258Z",
+  "updatedAtISO": "2026-12-04T11:24:12.258Z",
+  "lastSuccessfulAtISO": "2026-12-04T11:24:12.258Z",
   "status": "ready",
   "items": [
+    {
+      "id": "news-1c2f2aafff832680768e",
+      "title": "China Sets Up State Firm to Break Japan's Photoresist Grip",
+      "sourceName": "Seoul Economic Daily",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3VFMV90dmxjVGRHUjI1ZTRsY3AyaS15eTVGa2dIX01qMzFhMHc3U3NyQkZiVWgxUG9sZFplVEFhUW1jR2hCWEZrVklteW5jM0E1Z3NYekVYMGhta3JzTUZUWWQ4OEdCM01CUHZsVmxqaEl4OFgzQTl0YUVMRDJRZlFOWTJvVlJkMElBTVVFU0lqa0JvRkl1cjhtVlR6Zw",
+      "publisherUrl": "https://en.sedaily.com",
+      "publishedAtISO": "2026-12-04T10:05:00.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): China Sets Up State Firm to Break Japan's Photoresist Grip Seoul Economic Daily",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-035263b1a334ad86d6f7",
+      "title": "Innospec: Q3 Results Came In Softer Than I Expected",
+      "sourceName": "Seeking Alpha",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeEpDOVZBQlFQQ0FSYWd1bnpqOGJoZk1VaTQ3SVNwTTNrVUhQWXpBQ0dBZ0c3di0tRzcxVWh1cjNrd2RuVmRKRFdlQXRZc1liR3oydnBPZF9rYlQybUF3a19rdllOcnhTMWFyMXpjMloxalZSeEVWS2V5YUVoZ2ZRdEFTb0ZnVm1QSm95MWtRMWFwRmF4X3c",
+      "publisherUrl": "https://seekingalpha.com",
+      "publishedAtISO": "2026-12-04T08:15:38.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec: Q3 Results Came In Softer Than I Expected Seeking Alpha",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-cae9fc30c068b1783330",
+      "title": "Indian Emulsifiers Signs Surfactant Distribution Deal With ₹93.34 Crore Annual Potential; Shares Rise 3.39%",
+      "sourceName": "HDFC Sky",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PTmpNOHZSRnhodUxwMFF4UExNRXZZU0RBT1o4RGwwY1ZIdm9xell2TUhKaDRVMzVPd2ZqMXQxNFhQV0lxZUxOTFJCSEFWQnJjTF8ycFdOdmJqcnZHeE1nck84NzhJX0hQRG9raDF2eHNkUkJzcnBBY1l2RF8",
+      "publisherUrl": "https://hdfcsky.com",
+      "publishedAtISO": "2026-12-04T05:31:42.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Indian Emulsifiers Signs Surfactant Distribution Deal With ₹93.34 Crore Annual Potential; Shares Rise 3.39% HDFC Sky",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-4ea3724efe2655b382bb",
+      "title": "Innospec Inc. (IOSP) Stock Price, News, Quote & History",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wbUl3TjJYUHV0QTBpY3VfYlhQY0NCM0NJUHB5VjZyR3hnaDlLYzVjdmRaVlBTZEoyell3TDRUd1pyLXlhbXNuNXRNZ25HdTYyZkE",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-04T00:26:52.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-1d1ef584e4897a9cf571",
       "title": "Why Is Innospec (IOSP) Down 1.7% Since Last Earnings Report?",
@@ -62,20 +118,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-d0184471fe1a46e93e82",
-      "title": "Inorganic Photoresist Materials Market To 2035: EUV Lithography Demand Supports Growth - News and Statistics",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaUJVazM0UVpwQ2VTR3ItUmpRUlJLSl9CanlveDJWMlRIU0syU2VKTWRsZktIY1VaZUxzUFBiZzdtNzRmaG50cjV0U050M2tQaXppZWlxMGJhYURBeUR1aFY1WE1LSVNrakEzdXBQcjhvMHB0cXZ5R2xOWk90ZmtCRnNVSEcxdWhvVnh5b1BUMXhkdENzMnNnaUVrS2ROc2ZpRDMtY09DS0Y0cHo5UEpXblZTQUJUcnBwcUktZmNUNnhUM3N5OXJfdVFydw",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-03T05:01:05.000Z",
-      "date": "2026-12-03",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Inorganic Photoresist Materials Market To 2035: EUV Lithography Demand Supports Growth - News and Statistics IndexBox",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-161c9c21aed6f26f670f",
       "title": "Innospec: SGS validation strengthens evidence behind Octamar™ fuel-efficiency benefits",
       "sourceName": "Manifold Times",
@@ -90,17 +132,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-1a6ceb2a683697aae1b8",
-      "title": "Shivtek Spechemi Invests INR 120 Crore in Gujarat to Enter India's Semiconductor Chemicals Market",
-      "sourceName": "ChemAnalyst",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ25RR2ZXTUN0cVd3ZkZiNHc4T091cTNnel9WTjY1dXN2WkxkMUIybV96b3liT0JkeUNfLVYtc2lTOWlRYlh2MjFVbkU2RnRHVXk2aldxc21VMDBxbHVwRk9Ua3hhWWVqWXpyNkp5SW00clowdWpzNkpNU3ZSLVNic1J6TkptOTFraWZ0SkpMckRnQ05NUWp2UmxreHhXdTRVSS1IWktTQzVZUUJ3OFRjLWhValRnbG1I",
-      "publisherUrl": "https://www.chemanalyst.com",
-      "publishedAtISO": "2026-12-02T14:33:46.000Z",
-      "date": "2026-12-02",
+      "id": "news-496c83f0c26bca0cf8b7",
+      "title": "Innospec Inc. (IOSP) Stock Forecasts",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0prR0J2Q29FMDdUUlNRcU14ZWJpekZxZXlHVHZlVEF3TmFtdTZDd25LT0R4SlNGMGIzZXYySXBGdkh0WENRMGNoY25id3dsNkNsN3ZVbDRlN1BVMXhya09wRlkyRUhOcy1nc1B3aHRQUTdPdTM2WUFxQWVXOTcxWFJQME5PczZ2dXdCcWxZQ1E",
+      "publisherUrl": "https://finance.yahoo.com",
+      "publishedAtISO": "2026-12-03T04:35:14.000Z",
+      "date": "2026-12-03",
       "companyIds": [
-        "ncchem"
+        "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Shivtek Spechemi Invests INR 120 Crore in Gujarat to Enter India's Semiconductor Chemicals Market ChemAnalyst",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Forecasts Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -132,31 +174,59 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-143ab776d77c365947aa",
-      "title": "Flotek Deploys Advanced Surfactant Technology with HighPeak in Permian Basin",
-      "sourceName": "ChemAnalyst",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVZJbU9VbGNuY1JEUnB5VjZzcFZWTFI5WnZjeWhUdmczRzFKUWNOUENQZzVRaGtZdVdveUt0alc3dTdXWjdJb3dmdVFSSW04VlJrNHhZTGdCOUQtWW5aU2E3V0NFb1ZQR2w4Q1ZLUW5KX00wQ005TDRZNTMtNzJHVzJxQk5yYmhjUGFqZVNxQlJhQXZlVndqd2luQjlqbW1KX3FZS0JWaDRKSDQwR0RhNDhFRm9kRVBwbEE",
-      "publisherUrl": "https://www.chemanalyst.com",
-      "publishedAtISO": "2026-12-01T07:22:15.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Deploys Advanced Surfactant Technology with HighPeak in Permian Basin ChemAnalyst",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-e63a3029991828457cbd",
-      "title": "Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion",
-      "sourceName": "digitimes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3c4YmtUeHd0eTRiZW42MXQyUGxMYjJ2NWtMU29Bc2lFZTdMbFF2R1VEMm1PQzhYeGdDV2xuYzNaSzh6bEVJRDViNks3eW0zZ2xxX0R0Y2F5V0JYdzJiQ3BfMGQzTjhwd1hpU2ZxV3JIbkZ1NGp5Mk5DUTdtR1ozMFRuaFFrVEtlamN3a0dhWFBfSGFpUURoTlR4RkhrY2xsS1paMFZkNTI",
-      "publisherUrl": "https://www.digitimes.com",
-      "publishedAtISO": "2026-12-01T05:55:22.000Z",
+      "id": "news-46443f0399fd6877d74a",
+      "title": "JSR Photoresist Lead Times Reportedly Stretch to 4 Months, Raising Supply Risk for China's Advanced Chipmaking",
+      "sourceName": "XenoSpectrum",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JQnFKWnRpYVpBZUdqbHpuOE5kTnJIM1pYejVKOWZGLUY3Mk00c3RhNjZoNFlQMnM5WmFRblJoU2poOV9tMlpBdHJHeG92RUExdnpPZEc2YllBWk9IcjNZQU8wM2JwMC1vbmdhX293",
+      "publisherUrl": "https://xenospectrum.com",
+      "publishedAtISO": "2026-12-01T07:47:00.000Z",
       "date": "2026-12-01",
       "companyIds": [
         "ncchem"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion digitimes",
+      "summary": "RSS 제공 요약(기사 본문 미확인): JSR Photoresist Lead Times Reportedly Stretch to 4 Months, Raising Supply Risk for China's Advanced Chipmaking XenoSpectrum",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-1528bfa17d43bfb26b3d",
+      "title": "Photoresist Constraints Could Limit China’s Chip Expansion",
+      "sourceName": "www.tokenpost.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sZVZfVWRKVkhuVlVBV0JNeV9mdmZTWG15RDRDdUZ4Q2FwN1pzMXF4YXMzOFZuSnN6SFBCWlRqRnJCVTVhbkVsTzZpN2l2eUU5ckxmeU8yQ3Y5bzA",
+      "publisherUrl": "https://www.tokenpost.com",
+      "publishedAtISO": "2026-12-01T03:40:00.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Photoresist Constraints Could Limit China’s Chip Expansion www.tokenpost.com",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-4face251f574f38cf0e5",
+      "title": "Photoresist Lead Times Stretch as Prices Climb",
+      "sourceName": "Wisevoter",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWtyTWh6Ni1Gc1BuOTlod2JWbmpwOVNFMDdOWi0tandudlY4bjNVcmdmQVFSVUp3LXpPNnJwZGVjaU9xbmI1bUwwa3RPVmk1N1J4ZExBN2loYzdJUGU1LXFkdF9nNWc3eHBRTGFjcFFRVG15WURDTkNMakg5dXQ3bUFLeFlBMU9Sam8wU1RLNA",
+      "publisherUrl": "https://wisevoter.com",
+      "publishedAtISO": "2026-12-01T03:13:49.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Photoresist Lead Times Stretch as Prices Climb Wisevoter",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-fc14b298d17e516905eb",
+      "title": "Mitsui Chemicals Advances Split-Off Review Linked to Planned JSR Acquisition",
+      "sourceName": "TipRanks",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVFySUlNRkZDXzk2aUdSQXJMVWJvV0RHbXVEVGZTZWNaSWJwQXljRWdjSFB3eDJ1a3BtOUxKNTZhMFZOSlhPck5Vc0s3UGd0YkJ4cG5BaHFTYWFuQnp3aC1NOHBkNTd1MkgyT2JLVi1WLUpOUzExMlVmZDNlN2p2X1ZhWFRZZkt6cVpyNXdBcDBhWW1zTWhMUDhoZWc3VHJoVTJzT2xpNFZERmR2NHB5Nnd3bmN5bGNKLWdCWVZQcjd0dUFET2c0",
+      "publisherUrl": "https://www.tipranks.com",
+      "publishedAtISO": "2026-12-01T00:59:04.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals Advances Split-Off Review Linked to Planned JSR Acquisition TipRanks",
       "verification": "feed-metadata"
     },
     {
@@ -171,20 +241,6 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): [Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months TrendForce",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-dfa7f28f4b9a828e507e",
-      "title": "Flotek Deploys Custom Surfactant Technology in HighPeak Energy's Permian Program",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkItdzktNHVCZGdMQWpYZ0RHZHI1dGM3OW9oSFZMMDRBZ1k4aVN2S3ljV3FmS0hFbExXTUdSV1YzdzFWckU1N3VMLVlDeVBIN2VHaVE4eDdCOW9XM3UzY2JsZWx0M2d5Q2hZRVFxNUdlMENYNm1pNnJmbW14dW9qWl9MN1NnZXlPbjd3c05qZlVtNFNOZlpzSFU5cFNjaWZNT3dsQVNuaTBKZmVSU1E",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-11-30T23:30:32.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Deploys Custom Surfactant Technology in HighPeak Energy's Permian Program IndexBox",
       "verification": "feed-metadata"
     },
     {
@@ -207,7 +263,7 @@
       "sourceName": "Delaware Business Times",
       "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pT2lDX3pzX2ZoRTJHdDIyRXpIdHNvT29qYVVZTHNjeEprZ2RSMkVWNDhoN2FzOGU1ZlV6aXBfdmpOS3hYTm5FWDBMenZXRXAycng3M0l3dFRFTDBvMHI5VEtGZGR3QW95UzZHdUgwamFrVmEzbmFB",
       "publisherUrl": "https://delawarebusinesstimes.com",
-      "publishedAtISO": "2026-11-30T22:15:50.000Z",
+      "publishedAtISO": "2026-11-30T22:13:13.000Z",
       "date": "2026-12-01",
       "companyIds": [
         "kci"
@@ -230,6 +286,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-c1c58ae5f0bd94eb16a4",
+      "title": "Flotek deploys surfactant tech with HighPeak in Permian Basin",
+      "sourceName": "Investing.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOUMyUUR0X2JUMU5HQ0hnMnZaS1h1bzFZQW1DdnVFb2FQUXJZUXhWbTU0blA2MmFvUXlZR1VxTWZIWm1RUGtESzNzVlZCT3pDMHh3dlQ2cFpGWVF0bVZzWkJZM0xVTF9LTW5QOTJUeFAxZVJERDB2VkRTck1KbUFsTFUxdXVab09GRElDTUlpXzF3UG9scGJCQUUzbXkzbkkwb1U4OUdYbmx5cFAtdHdyZml0cWJzX0I5MlE",
+      "publisherUrl": "https://www.investing.com",
+      "publishedAtISO": "2026-11-30T21:25:51.000Z",
+      "date": "2026-12-01",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant tech with HighPeak in Permian Basin Investing.com",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-7cdabf66e45321000e18",
       "title": "Flotek Moves HighPeak Surfactant Program Into Next Phase",
       "sourceName": "Securities.io",
@@ -244,34 +314,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-b94979a722c52e246503",
-      "title": "Flotek deploys surfactant tech with HighPeak in Permian Basin By Investing.com",
-      "sourceName": "Investing.com India",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSFdLNVdEcThjYmg0SW5Say1XQ0VyNHJHUnJzd2lQeVhKaUJkREZ4Y1NSN0QyWTVZQURnZUwtazlpWlY5VXJCNElka0NsUEhzTjVNZUduMy1OTUl4dzZnVVEzc0FzOVdqWmJranRfb3l6TC1McWdkZ3d4MnlVQnFBSGtZcDhrLVZ2Qmw1SjI5VVVkTE1MUFVrU1B4OTdEZURWNTlCWksyLUsxbVBsS21kalVsVzBIWVZCanNPYjhWTQ",
-      "publisherUrl": "https://in.investing.com",
-      "publishedAtISO": "2026-11-30T21:20:56.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant tech with HighPeak in Permian Basin By Investing.com Investing.com India",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-d7d0f5042147d1dd54da",
-      "title": "Flotek deploys surfactant tech with HighPeak in Permian Basin By Investing.com",
-      "sourceName": "Investing.com Canada",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVF9IeUJtcjlwQTJqdEJfRXc1SzQ0RHZ0ZFNiMzJqN3lNLUw0bU5lalBCelNrOFY4WTZYNmJFN2s0RnN4aHljMXBNdVJHcnlsRHIxNXZ2RVFFLUh6MEoxS3ByZ0Z4djM1X1NRSHlOa2toNWRjaWhUYmRHc2I4LWt0TUotLTJDX3BrbFlqcGNxM1V5YWtxanE4ZGxQa0VfVWxUSWxaSkxvNUpZeHphcUliX1ZpaE45dFFqRDVkbWZ6OA",
-      "publisherUrl": "https://ca.investing.com",
-      "publishedAtISO": "2026-11-30T21:16:30.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant tech with HighPeak in Permian Basin By Investing.com Investing.com Canada",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-e88c8eec68474f30c23d",
       "title": "Flotek deploys surfactant technology with HighPeak in Permian Basin",
       "sourceName": "StreetInsider",
@@ -283,20 +325,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant technology with HighPeak in Permian Basin StreetInsider",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-da1f29b7856cad5b8d2f",
-      "title": "Flotek, HighPeak Energy parnter on advanced surfactant deployment",
-      "sourceName": "TipRanks",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVFpFOEZxaExxamNGOTJPSndpWWI2dGZyNkZLdHJoV19iQzFPOWY1dG1HZm1wako1NlNNaEdOZFFpOG1jR1RCcm1VOHBMRWtfRXFHZXhjcHM4SHo5azVNNGU5bVgtSW9oOXpzZ3YtMnI1ZUtTeUhienhpZTBhTEdJNFVpbUN4a3NqMTFINGNIWEFzc0RVX3BUbXhpeERBWlhDNmlLQ1RjeVF3QTV3T1RUUmU0UFg",
-      "publisherUrl": "https://www.tipranks.com",
-      "publishedAtISO": "2026-11-30T21:10:24.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek, HighPeak Energy parnter on advanced surfactant deployment TipRanks",
       "verification": "feed-metadata"
     },
     {
@@ -440,20 +468,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-ae750eaf7bfae3e5bf0d",
-      "title": "Unilever Tests Corn-Based Surfactant in Detergent",
-      "sourceName": "Wisevoter",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSUFITmlSeU9hcDBpaW55TUZaVjhlZnRCT2xobU9vYzVydnlMWFBwLUk1b2g1b0hnVU02ZDNNVG94MzFrUnRFTDlnZ3IxNWswd2ZKOU54WEhkaGV5WDA1eHotZWlSNzdNQ2hLVHMxU193MC1YZHRUNEFFM3Q2d2NfMTRwOWowZ2szcFVmc2NFYVo",
-      "publisherUrl": "https://wisevoter.com",
-      "publishedAtISO": "2026-11-26T12:13:28.000Z",
-      "date": "2026-11-26",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Unilever Tests Corn-Based Surfactant in Detergent Wisevoter",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-f9176728586a0a9089a7",
       "title": "Nouryon opens Tianjin innovation center to bring polymer product development closer to customers in China",
       "sourceName": "The Manila Times",
@@ -465,20 +479,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon opens Tianjin innovation center to bring polymer product development closer to customers in China The Manila Times",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-f835fb5e74ba41879154",
-      "title": "Innospec Inc. (IOSP) Stock Forecasts",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORHFSRmlhejdYY0haaEFXR015SFBOdVFhY3lTUGgyYXA0SDRZSXlmTm9HUVNrM3gzcXMtRjhRUFVtNkt0T2FycDg4SjFBV3ZPcnZvZ2o2ckl0VG5TWVFRdklaUmtmTFdET21aZVRhQVc2MnlvamcxNk5rczFTU09rMjliUTBYcXZ0SG1ZeldGVQ",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-11-25T08:00:00.000Z",
-      "date": "2026-11-25",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Forecasts Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -524,26 +524,12 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-43fd6cfd3e6df4837ff3",
-      "title": "Clariant confirms interest in acquiring personal care rival Ashland",
-      "sourceName": "Personal Care Insights",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGxVbWRCa1I3dUlvUHRMRm5OQ3ZfOFBsak82ZkZMWkQ1T3g4MkxiaTVRWTdnTDJIXzVWc0FXcDRJbVNScmFhMnZHX1Z2NFZxbWFjR21PU19xN2pFN1hlMTg4TE8xR0NQMEYyb3FNZVBUbEo0MHlqTG5ib21nMVZ2Q2VOMW1NMmhR",
-      "publisherUrl": "https://www.personalcareinsights.com",
-      "publishedAtISO": "2026-11-24T10:41:54.000Z",
-      "date": "2026-11-24",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant confirms interest in acquiring personal care rival Ashland Personal Care Insights",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-35253c025d2690b92bda",
       "title": "China races to develop home-grown chip photoresists to break Japan’s grip",
       "sourceName": "South China Morning Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjc0R1k5cjdkNHJrYVhOMHBYekQ5bHUtUWVRb1BjVE0wdlBXRjVSVmNKZi1ySTVHNjREcUMyWTRMdjhxb1I5aXAxY0JnM2ROWnhfMi1WcDQzcFUyM1V5YTNraTgzbktRTVZ5YzZJSzBpQkFNRkJnaDZ2R01ZN3JmVVJWbVYwTFVxdzdwbXYzZDJ0b25WYjA1d0l6c2NNQU5jSWlQQWM0TlZVaVlxc2NpZ3lyZkV4S1Q2MFhOcHNzQVFsOGZrT3VNZl9TbG1lMDJJbnJfV3BLZnVIZjDSAdsBQVVfeXFMUGIzV215aGRYUzZNb3poZjNqNzNTMEp5YnBDRlF4Q2dTREFwdXUybmV1cnBhbzVId3BGZVlWcDBjVFR0aFVUNTdzTXVxd0Y4OXBseWFnbTNoWnIzNktPR0lXOHRIRG11TjNjZEFITWF5enVvMHlBOE0xOC1TMjFUbXJmXzVSblZUcWk0T1g3TUpjNW44X1FwYWZaNGlBS05zTTNrWlFia3JHc09sWF9ZV2lzeE5lMS0xT0hVNmQ5YUJ1Z2JLZU1NX0V6Ym4xWWdjQlRfUUZSMzhUM2VV",
       "publisherUrl": "https://www.scmp.com",
-      "publishedAtISO": "2026-11-24T08:00:00.000Z",
+      "publishedAtISO": "2026-11-24T08:00:07.000Z",
       "date": "2026-11-24",
       "companyIds": [
         "ncchem"
@@ -582,7 +568,7 @@
     {
       "id": "news-014396938926d2f3e744",
       "title": "Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland",
-      "sourceName": "Bloomberg",
+      "sourceName": "Bloomberg.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1Jkb0laczJEZFkwcFZlOUpOVHhVMjhBSlNqd2NSN3hzMWIyNXIyYmMzRXZTUXlJd2xwX1JkaVcyZU1adTl4RTNCMERaR2J4MkhrODhWVjQ5Y1ctdHQ2ejZCVVEtN3pNVEYxc3h1TXAzamdwc2owQ29BeUJqSWU0aDdVQUR5MG1iZGhFc2tjSXp0ekw0cmZkNU5QSjgtRG83QkhfUV9XYWxmOHZXSXQ3dA",
       "publisherUrl": "https://www.bloomberg.com",
       "publishedAtISO": "2026-11-22T08:00:00.000Z",
@@ -590,7 +576,7 @@
       "companyIds": [
         "kci"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland Bloomberg",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland Bloomberg.com",
       "verification": "feed-metadata"
     },
     {
@@ -613,7 +599,7 @@
       "sourceName": "Bioengineer.org",
       "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmdMb3Fad0VpbFFPWjR5aGw4b05XWjhzRm44QzdYWldfTFVYaVk3eUNfbkN2bWoyQVVfV1JCVjN6dWJieEZvY1RxbTBQNHBNNlEyTTJIeEVmNjU0dS1aa09lN2xDY3dpVzVVY2ZXWGNQSVdURTN0Y3V2QVNpdVVIR2RrbktUR0NKQ040V1VOOEY4RjRoZW5JTFFTam56ZjFwbjIzSU9B",
       "publisherUrl": "https://bioengineer.org",
-      "publishedAtISO": "2026-11-20T11:37:57.000Z",
+      "publishedAtISO": "2026-11-20T08:00:00.000Z",
       "date": "2026-11-20",
       "companyIds": [
         "verdant"
@@ -650,20 +636,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-72c3ea039c65a561ca51",
-      "title": "Innospec stock: Q3 revenue rises 7%, dividend lifted 9%",
-      "sourceName": "ad-hoc-news.de",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd082TkZPWXExOFItYjdfSHpYVXozaG8yWWd0NGkzUWdIZjYxa1hYY055VGpnbkZUTWRzTGNUV0F2NXB4NFFyRHdQOXNvOWNjU21HSjAwY0wyOW5NUDZKRWxRcTMzZnc3S3pyOWZJTjRiSnN6QVpqLWd6TXZTWlBzUFdZcl9yU2lMOXp5enZ4QVVJOEFtNnZ6a2NVQjlWQVAxeFRfNDhVTWhaWm5JZVI0",
-      "publisherUrl": "https://www.ad-hoc-news.de",
-      "publishedAtISO": "2026-11-17T08:00:00.000Z",
-      "date": "2026-11-17",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec stock: Q3 revenue rises 7%, dividend lifted 9% ad-hoc-news.de",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-5030903212cc8369dd70",
       "title": "Galaxy Surfactants and LG Electronics join hands to develop next-generation sustainable cleaning solutions",
       "sourceName": "Indian Chemical News",
@@ -675,6 +647,34 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants and LG Electronics join hands to develop next-generation sustainable cleaning solutions Indian Chemical News",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-e3bb5f84acd0a0147e15",
+      "title": "BASF expands bio-based surfactants production in North America",
+      "sourceName": "Oils & Fats International",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbk00bzBIWnNnYlV5eEh4aDZsZ0I0WFBnZWRVRmNvQTFNMzRtNGQwbTdaODJYUW9seGxEd3B3alJORk5KS05mRV9ELVIwR0RVb283dEVpUDZxd3NCdnVPcEg5YXNjaGhRWWs3MUl1U3lxNTB0S21qQlhpLVlXeTgxSnJaOGJDRXBCV0I0YWtSZEdwWE5OSzFwSEVqSQ",
+      "publisherUrl": "https://www.ofimagazine.com",
+      "publishedAtISO": "2026-11-16T08:00:00.000Z",
+      "date": "2026-11-16",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): BASF expands bio-based surfactants production in North America Oils & Fats International",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-8fa3c747352503674e3e",
+      "title": "Galaxy Surfactants Partners With LG Electronics To Develop Eco-Friendly Cleaning Solutions",
+      "sourceName": "Sahi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmNkbzFBVUh0T3o3TkxTalQ1aXpaei1HbERvX1h1TUxUVWFkQ25xdGo4a0tUZlFsOXdNVDAxYkdmamxUZGtrMHVTelB1eERGemFPWkdkcGk5c1FqX1U3Q0daRnVoeGJWZ2diY2hrMWhGMXZBNkhDaEx6TFBKd3VBbFczWlZBalNzMXh3UE1tXzIxLWFJcndnTG0zSktHOTdCNk4zMVMzd0Rhc0RTSUVTRzRJN3A0TnM",
+      "publisherUrl": "https://www.sahi.com",
+      "publishedAtISO": "2026-11-14T08:00:00.000Z",
+      "date": "2026-11-14",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants Partners With LG Electronics To Develop Eco-Friendly Cleaning Solutions Sahi",
       "verification": "feed-metadata"
     },
     {
@@ -703,6 +703,20 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Turner Selected for Lubrizol Global Headquarters Modernization in Ohio Turner Construction Company",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-9a1a64ba7909bafd7632",
+      "title": "Innospec director Leslie J. Parrette buys $27,493 in IOSP shares By Investing.com",
+      "sourceName": "Investing.com UK",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnpiakhvelIydzdNR3BjZGFtbDNFVE5JMEFaWFpnZEFCTFN3Q2dXREhYNWlmeGpGY05BT082R2FvaElydmVJclktVXFBYndPTnVKaEw1QzVTanh4SHlFNUJ4b1JsU3plVFRSeUZ4Sy0yclFJV243YTZfbm1WOFBIZzNpckZ5cEZFNjFVRml6ZFBWdVl1Q3R3NHFmTEIyTnE0d2d2Mlk0QVRxMVl3S0xUQm9EaGIzcFVkYkN0Wk1xWQ",
+      "publisherUrl": "https://uk.investing.com",
+      "publishedAtISO": "2026-11-13T08:00:00.000Z",
+      "date": "2026-11-13",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec director Leslie J. Parrette buys $27,493 in IOSP shares By Investing.com Investing.com UK",
       "verification": "feed-metadata"
     },
     {
@@ -830,20 +844,6 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals, DBJ to acquire JSR for $11.6 billion electronics.economictimes.indiatimes.com",
       "verification": "feed-metadata"
-    },
-    {
-      "id": "news-026074d88a49f5a4a7f1",
-      "title": "Japan's Mitsui Chemicals Faces Ballooning Debt From JSR Deal: CFO Vows to \"Talk in Terms of Capital Efficiency\"",
-      "sourceName": "BigGo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GQnQ3bVRXc29feWlfRmRzZmpYYUVFei1BWnRWdFp0OXpCZFNId0JlbW5JMVBqR05wcGNNNlR2VzJHQ3lQYjdpQ1EwYkVCYnQyQVhodXhzTGNPZTZHMjExZnM4dTh3ZzdYeEdNTXlaS2hJc1B5R3c",
-      "publisherUrl": "https://finance.biggo.com",
-      "publishedAtISO": "2026-11-10T08:00:00.000Z",
-      "date": "2026-11-10",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Japan's Mitsui Chemicals Faces Ballooning Debt From JSR Deal: CFO Vows to \"Talk in Terms of Capital Efficiency\" BigGo Finance",
-      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -851,19 +851,19 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 47
+      "itemCount": 48
     },
     {
       "companyId": "kci",
       "url": "https://news.google.com/rss/search?q=%28%22conditioning+polymers%22+OR+polyquaternium+OR+%22hair+care+ingredients%22+OR+%22Samyang+KCI%22+OR+Ashland+OR+Lubrizol+OR+Inolex+OR+%22Croda+Beauty%22+OR+%22Evonik+Care+Solutions%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 17
+      "itemCount": 16
     },
     {
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 84
+      "itemCount": 80
     }
   ],
   "errors": []
