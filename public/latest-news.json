@@ -1,10 +1,38 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-04T11:24:12.258Z",
-  "updatedAtISO": "2026-12-04T11:24:12.258Z",
+  "attemptedAtISO": "2026-12-05T04:01:42.503Z",
+  "updatedAtISO": "2026-12-05T04:01:42.503Z",
   "lastSuccessfulAtISO": "2026-12-04T11:24:12.258Z",
-  "status": "ready",
+  "status": "partial",
   "items": [
+    {
+      "id": "news-92703680c4abedb545ce",
+      "title": "Kobay to sell 30pct stake in Innospec to Foxconn-linked Ennoconn for RM6mil",
+      "sourceName": "NST Online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHdwYS0yU0xwOWJiNzcwWTVWa1ctMmExZkRmTUpNOXVSNzB0c3VFR2dwajNMU1gxRzdyTXdkZXN3eENzUFlxY1NySlFKTThJZ1F6aUs3azZtRmR5dHJVVzdJUEZzdWFEX0hLRlhTVlJlWmVmaUtZdGdFMHpaTkVMLVJTbnd1R1l6eXJKNURSRmpQZnZzRU1tNXJyajh2US10V1ZrdXpSQ1NLNmF0THU5Yko2a2RmcUxsV0xtZdIBwgFBVV95cUxPcnN5aHoyZ0ZjeU1xa0dEU3JIWmR4Mm9ZWkZEeW9uckJpSDk2c1lONlNRbVRBMENvOUxDQzNkT2RNekZZYmN2MmpoZ0ZKbWItRzV6VnZKVTkyZjl6dUszN2lPOWlPRlhfUDViZkhibUlLT0lVQlJNTnk1QUM0QTZmTVBJNmVpYzdSdFNEci14aTBwdDJzMm9MNUFoeEFrdzA4RVRibE4wRzJsVUdNZk9MX2FqYzA3dUd1R29HMGVXdXctdw",
+      "publisherUrl": "https://www.nst.com.my",
+      "publishedAtISO": "2026-12-04T12:32:19.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Kobay to sell 30pct stake in Innospec to Foxconn-linked Ennoconn for RM6mil NST Online",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-54dac6b360aab54214dc",
+      "title": "Galaxy Surfactants board to consider equity share split on Dec 10",
+      "sourceName": "scanx.trade",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd3NSZG54VVBUdE5JUldUdXJHOGxSUS0yRFE0bzkwMThKVFRfNGd6RFcxWktraGlhMTJmNHZNYUVoTl9uYUd1d09ocmVqZzVmN3J5dGtyZFdqNEFpTy16X3JQdnp3Y1NSblNGa0lMWkhUZFp1WGdkaGpsRGQ4Nkg5Q2Mtemp4MlUyUklZeFhrUWY5Nzc0RWdEdVZDbUFTTTNJZWxxQmNrNS02X24tRXJWSzBkN2ZNMmdiWGJnMzE4MUVoXzg",
+      "publisherUrl": "https://scanx.trade",
+      "publishedAtISO": "2026-12-04T10:14:16.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants board to consider equity share split on Dec 10 scanx.trade",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-1c2f2aafff832680768e",
       "title": "China Sets Up State Firm to Break Japan's Photoresist Grip",
@@ -62,6 +90,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-0937fe80f904d94b74cd",
+      "title": "Caterpillars fight off ants with surfactant spit",
+      "sourceName": "Chemistry World",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM25XQ3VIUHl3dngzcmk1bHBxNGlUOEdQSzhLeWZUaUVETG5ucG12bWRvVUxObzhuVGZFekYyOFBRUE5na29yNDhzQ2VwanVIc1JHM1YycFZLZFBhNTFPd1V5bnV3R2d0TGR4elAzLTdxbEpxbEZSdDM3UjQ0eTlNVnlsZmxkTU1MVTU4d1k3cEdMOWg5ZlVMaG15ZTc4M2IxSmc",
+      "publisherUrl": "https://www.chemistryworld.com",
+      "publishedAtISO": "2026-12-03T19:54:51.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Caterpillars fight off ants with surfactant spit Chemistry World",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-1d1ef584e4897a9cf571",
       "title": "Why Is Innospec (IOSP) Down 1.7% Since Last Earnings Report?",
       "sourceName": "Yahoo Finance",
@@ -104,17 +146,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-7001f6d1f44ff76ec652",
-      "title": "An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome",
-      "sourceName": "Nature",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xNEtacXdXbGE3QzllN1FyM3RCTDJMZGM1R0FIRGRDcUx3X1lDT29jSWRKbW1YM0o0QjdkQmRndVF5R0taMkRVazI0SkpzbUd1ZXYycFAxbWkxYWhIcW1B",
-      "publisherUrl": "https://www.nature.com",
-      "publishedAtISO": "2026-12-03T09:25:35.000Z",
+      "id": "news-e963ca73c598e09f441f",
+      "title": "Innospec Inc. (IOSP) Stock Forecasts",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT1dQdE9CdTZMS2pLTmFpUTM5TXRRQ1NsaDZyQ1hrNk9tS3dJdmRtUDJFVFdsUURTQVZPU0ZoaG1TTHZnUW9LRDFta2YyMjlUM2JCcVlBVXdiSHk0RWJsWnZqZnkyWkYxelA1S3hGejBVN1BPQ2hTVXNISHE4T29hRnp4aDZmVFU3cXd6NmFaSnctSjA",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-03T06:03:41.000Z",
       "date": "2026-12-03",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome Nature",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Forecasts Yahoo! Finance Canada",
       "verification": "feed-metadata"
     },
     {
@@ -146,17 +188,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-aa6ce64788e21e1b9702",
-      "title": "Review of 16 trials finds no clear advantage between two newborn surfactants",
-      "sourceName": "Bioengineer.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWWlic1cwT3Q2MXlDWTE5TXFfUmZKWk5GRkIwZTRVcVpycEh0bmZ2UDhQY1VSZzhxcjVqVGx6b3lHdDVzUmdFdVU5YTJ6LWRfTzRIaDFOV19mN2VlU1g2d2RLUXRzN2trb1JPMm9lZjU3V2pDbjRsdklyRzN5aW14aEw4OEJjQUNfRTZaMjQtSXJPbmpRZnBFRjFieTJna3BtcTVF",
-      "publisherUrl": "https://bioengineer.org",
-      "publishedAtISO": "2026-12-02T09:43:25.000Z",
+      "id": "news-a1db207fd5997b69c0ef",
+      "title": "Stepan Company (SCL) Stock Forecasts",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcjgwMTltQkpqR3NtTkFtdGdvVmFzdm9TOUZzcFYxUmJRVExoV2dFT1J2dEpiXzdDQXUtQncwLVpLUFJRR0ZDTWVVdkVxc180cU9KXzNOWUstSGFGRG1ad19XZ0ZHM2U2d2YzQUdoSzBQQ1NVeHBnSWlNdVlNU0F2M2JTZkM1TlBWeGhFTDYxWQ",
+      "publisherUrl": "https://finance.yahoo.com",
+      "publishedAtISO": "2026-12-02T08:00:00.000Z",
       "date": "2026-12-02",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Review of 16 trials finds no clear advantage between two newborn surfactants Bioengineer.org",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company (SCL) Stock Forecasts Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -297,20 +339,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant tech with HighPeak in Permian Basin Investing.com",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-7cdabf66e45321000e18",
-      "title": "Flotek Moves HighPeak Surfactant Program Into Next Phase",
-      "sourceName": "Securities.io",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRWc1THFFQ1VsaEtRV0RxV3pBQzcwOTFzOHFMbWVtRUJtZkdXVmhhaGdJRVdUS1JkaWtpb0JlMEYzSFFJNjJRcVJlMkw5ekx5SGtTd0c0bmJnQ18tTThSTy1OcUE5Ukc4akg2SGMzak9pYUYxVzZGTFlRbHNranFRNk9WNUdXVnNRNk5J",
-      "publisherUrl": "https://www.securities.io",
-      "publishedAtISO": "2026-11-30T21:24:03.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Moves HighPeak Surfactant Program Into Next Phase Securities.io",
       "verification": "feed-metadata"
     },
     {
@@ -468,31 +496,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-f9176728586a0a9089a7",
+      "id": "news-58e2c73085f3948f4e29",
       "title": "Nouryon opens Tianjin innovation center to bring polymer product development closer to customers in China",
-      "sourceName": "The Manila Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQQVk5YnB1VzdGc2hpQUd4Z01xRVNMcWxJR3BnakVGY1FWR01pV1BpVzdNWDg0MHc3TUxldVBiUVF5YnpYZVl3NzNxTnFyX2VjZHBJZWstNkphc0VkaXlMRGJhVjN4aU5sVWFsbEZudXZVTUhCazltbUNJUFJELTJ0TlZ3TVVlU051SHRlbDk1VmhWTFVtZTByUGJ1MjRtTHItcUEySHRhVTlGd3BWVnU2S3Uxa185TXFmNl9TSXJ4a3lDd1Y5S3J3U1FKc05MdjhtN2l4MTRDbXhONjJQNWRZTmpNaXhEUjZaeHd3Z2FtT25LWnZKZU9hbF9Vc21ZblpEYWc2Q2lfeld3blXSAZACQVVfeXFMUDZub016WU1kYlRtdzFPanFDbzdWRC1SbjdyX3c5cHlVNzdJLWlBVlVPa3k3bFlScXQ4SFVyLXdRUDdENWZCdnFxTm52bkxvT2RDd1ZvcU5hVUJzWVR0eTZNbWd1aVhya3JxWWR1VkRGNWhqWmN0N0FLR3hzQmh6ZjR6QUFfSXRlVFNBaElJalZldllfX0hWbnRZeFpoaVBKR0hRUmR0UkV3MmtMQ2F4WVRydXhnVDh3cU90cXdIX05EWV93MHVNYXhIWV95c1ZSZFNZTjlFZjVuSTNONGRWU2xxNzh3bUU3Z2JYQW1Mb1pzQlQ5RXVnUU9HV3ExM0o0ZmVYX0RCeXgtdWtXRjZpOEk",
-      "publisherUrl": "https://www.manilatimes.net",
-      "publishedAtISO": "2026-11-25T14:02:59.000Z",
-      "date": "2026-11-25",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon opens Tianjin innovation center to bring polymer product development closer to customers in China The Manila Times",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-37225d5cda51f95874c9",
-      "title": "Stepan Company (SCL) Stock Forecasts",
       "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMWxRcHVZUWNUOU5LSWxFQjRzVjVibG9LZ1IzQldIV2JpTjVieUdfa2VjOUxBa3V2WFVIQVAyY0hvQ2REaGJFdXNOajFTTXFwWVVHbHkzVVcxY2xvVWRTSThrMnJLMkVmbVA5LUZuUHJyczF4dUZQVjVORDhpUnE4X0UzZzlmd0hJSEdjS180NA",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeFpDWldCSXFGZ3pmN18zTGdsYWgxLVFXbFRBVEhXdDJfZTNqY0Z0QkZad3ZMX1ZpU1ZFSnpoM1RkYm9MMmZSOVNFY2JDenRmT1RXelV6dTU1MkROb25nSlNxa0otOHVJeEtGOEF1M0llYWJKUnQwNUFXSXhOS0t0cHh1MkpZUXlxcFZjZERRR0RUWWdpWjN0SDc1VXZFZm1FTmc",
       "publisherUrl": "https://finance.yahoo.com",
       "publishedAtISO": "2026-11-25T08:00:00.000Z",
       "date": "2026-11-25",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company (SCL) Stock Forecasts Yahoo Finance",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon opens Tianjin innovation center to bring polymer product development closer to customers in China Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -594,6 +608,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-715dedce1fc635d85978",
+      "title": "Aarti Surfactants Q2 Results FY27: Date and Expectations",
+      "sourceName": "Univest",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONW5sVnMyeGFYOVd2UkJXV0tqY2dnc2ZTN0RrcEt1SzJqUzQ2M1JmdTJ3NHd4aUxkc2poT09YZWs1YVZYSmQ5RVBkVkc1bmt5OThqMF8tRThqMG5PdlFIczA5OE9KZVlqZkpuRmtXLUFNY215V1AyY3VtRFhReFlrTTAxUHItUy15OHNHYQ",
+      "publisherUrl": "https://univest.in",
+      "publishedAtISO": "2026-11-21T08:00:00.000Z",
+      "date": "2026-11-21",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Aarti Surfactants Q2 Results FY27: Date and Expectations Univest",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-fb29fb4dcf008f3e90fe",
       "title": "Soil Bacterium Yields Optimized Biosurfactant Production in Laboratory Testing",
       "sourceName": "Bioengineer.org",
@@ -664,20 +692,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-8fa3c747352503674e3e",
-      "title": "Galaxy Surfactants Partners With LG Electronics To Develop Eco-Friendly Cleaning Solutions",
-      "sourceName": "Sahi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmNkbzFBVUh0T3o3TkxTalQ1aXpaei1HbERvX1h1TUxUVWFkQ25xdGo4a0tUZlFsOXdNVDAxYkdmamxUZGtrMHVTelB1eERGemFPWkdkcGk5c1FqX1U3Q0daRnVoeGJWZ2diY2hrMWhGMXZBNkhDaEx6TFBKd3VBbFczWlZBalNzMXh3UE1tXzIxLWFJcndnTG0zSktHOTdCNk4zMVMzd0Rhc0RTSUVTRzRJN3A0TnM",
-      "publisherUrl": "https://www.sahi.com",
-      "publishedAtISO": "2026-11-14T08:00:00.000Z",
-      "date": "2026-11-14",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants Partners With LG Electronics To Develop Eco-Friendly Cleaning Solutions Sahi",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-4c774ab782acc29e1282",
       "title": "Lubrizol Corp. H₂S Release",
       "sourceName": "ArcGIS StoryMaps",
@@ -703,20 +717,6 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Turner Selected for Lubrizol Global Headquarters Modernization in Ohio Turner Construction Company",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-9a1a64ba7909bafd7632",
-      "title": "Innospec director Leslie J. Parrette buys $27,493 in IOSP shares By Investing.com",
-      "sourceName": "Investing.com UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnpiakhvelIydzdNR3BjZGFtbDNFVE5JMEFaWFpnZEFCTFN3Q2dXREhYNWlmeGpGY05BT082R2FvaElydmVJclktVXFBYndPTnVKaEw1QzVTanh4SHlFNUJ4b1JsU3plVFRSeUZ4Sy0yclFJV243YTZfbm1WOFBIZzNpckZ5cEZFNjFVRml6ZFBWdVl1Q3R3NHFmTEIyTnE0d2d2Mlk0QVRxMVl3S0xUQm9EaGIzcFVkYkN0Wk1xWQ",
-      "publisherUrl": "https://uk.investing.com",
-      "publishedAtISO": "2026-11-13T08:00:00.000Z",
-      "date": "2026-11-13",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec director Leslie J. Parrette buys $27,493 in IOSP shares By Investing.com Investing.com UK",
       "verification": "feed-metadata"
     },
     {
@@ -850,21 +850,26 @@
     {
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "itemCount": 48
+      "status": "error",
+      "itemCount": 0,
+      "error": "RSS 서버 응답 HTTP 429."
     },
     {
       "companyId": "kci",
       "url": "https://news.google.com/rss/search?q=%28%22conditioning+polymers%22+OR+polyquaternium+OR+%22hair+care+ingredients%22+OR+%22Samyang+KCI%22+OR+Ashland+OR+Lubrizol+OR+Inolex+OR+%22Croda+Beauty%22+OR+%22Evonik+Care+Solutions%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "ok",
-      "itemCount": 16
+      "status": "error",
+      "itemCount": 0,
+      "error": "RSS 서버 응답 HTTP 429."
     },
     {
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 80
+      "itemCount": 81
     }
   ],
-  "errors": []
+  "errors": [
+    "ncchem: RSS 서버 응답 HTTP 429.",
+    "kci: RSS 서버 응답 HTTP 429."
+  ]
 }
