@@ -1,10 +1,24 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-05T04:01:42.503Z",
-  "updatedAtISO": "2026-12-05T04:01:42.503Z",
-  "lastSuccessfulAtISO": "2026-12-04T11:24:12.258Z",
-  "status": "partial",
+  "attemptedAtISO": "2026-12-06T03:39:52.228Z",
+  "updatedAtISO": "2026-12-06T03:39:52.228Z",
+  "lastSuccessfulAtISO": "2026-12-06T03:39:52.228Z",
+  "status": "ready",
   "items": [
+    {
+      "id": "news-5713c91d259ad6b4bc68",
+      "title": "Textile Processing Surfactant Blends Market in Australia: Size, Trends and Forecast to 2035",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVks4Ym1SeUQxUWhEXzFSSDBxcXZkUzJ1X3pWcEd6dEVvOGxQUktFOTlnTTg0bkJUeDRjNTd2cU55eVpzd1BoWEd0S05DYnZiT1ROeU5xQWNnUVVjWlVOWDJHSHg4dG5WS0MzMGhmUlZ0WVV3dHdQUjVVdjhsX0QyVEdLQlAwSDhfeVlCcTc4cWwxemhwcU5CY3hzZUdfOVhtc1ZnQ2pQemxjTllZSUJ2blJvUDV4d2VMRkc2TnVLcnhJOE9xNkE",
+      "publisherUrl": "https://www.indexbox.io",
+      "publishedAtISO": "2026-12-06T00:20:07.000Z",
+      "date": "2026-12-06",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Textile Processing Surfactant Blends Market in Australia: Size, Trends and Forecast to 2035 IndexBox",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-92703680c4abedb545ce",
       "title": "Kobay to sell 30pct stake in Innospec to Foxconn-linked Ennoconn for RM6mil",
@@ -31,20 +45,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants board to consider equity share split on Dec 10 scanx.trade",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-1c2f2aafff832680768e",
-      "title": "China Sets Up State Firm to Break Japan's Photoresist Grip",
-      "sourceName": "Seoul Economic Daily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN3VFMV90dmxjVGRHUjI1ZTRsY3AyaS15eTVGa2dIX01qMzFhMHc3U3NyQkZiVWgxUG9sZFplVEFhUW1jR2hCWEZrVklteW5jM0E1Z3NYekVYMGhta3JzTUZUWWQ4OEdCM01CUHZsVmxqaEl4OFgzQTl0YUVMRDJRZlFOWTJvVlJkMElBTVVFU0lqa0JvRkl1cjhtVlR6Zw",
-      "publisherUrl": "https://en.sedaily.com",
-      "publishedAtISO": "2026-12-04T10:05:00.000Z",
-      "date": "2026-12-04",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): China Sets Up State Firm to Break Japan's Photoresist Grip Seoul Economic Daily",
       "verification": "feed-metadata"
     },
     {
@@ -87,6 +87,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-2384efe545bef8f7abff",
+      "title": "Mitsui Chemicals aligns company split with $8.8 billion JSR acquisition",
+      "sourceName": "Rubber News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWW1tMzJBckc3b09IVXZ6ZFhkbm51Wi16eWlOeVpCRjJHWm5PZGhsbzZhLXZkMXlYblpObjNONjBmMUxiRTRqZmU1Q1ItYjZZeFBrRkh3emxyWjFLTExoYmhvamU1NkVxTW5iSDlfZV9lZ25nS3RjSFJFR3ZNZ2FLRUw5dU0wUW1VYTVqVFEzQWZucER3MEtwZXc3Zm1qUFhERjVzenRBSUMyWkRiR1Fj",
+      "publisherUrl": "https://www.rubbernews.com",
+      "publishedAtISO": "2026-12-03T22:06:00.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals aligns company split with $8.8 billion JSR acquisition Rubber News",
       "verification": "feed-metadata"
     },
     {
@@ -202,87 +216,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-bb2bba1c2071756731f6",
-      "title": "Nishimura advises Japan’s Mitsui Chemicals on $11.6 bln JSR acquisition",
-      "sourceName": "| Asian Legal Business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbnA5TENfaWsxczUtbG1qLWpacHAxbkdKVm9XTnZvZVBwd0RaMlRyTkNHMGlQR2JudWR4TlNpYmFzeFVySjlnSjh2TGN0V1dmWGp0V3VPam5WaURUdUxZZ29obHR1WDhmeVRVbnJBLUplRmpWT3lWWVpybDNBR1VuamNqZFNONXRKeUE5OWI0QVoxUVQ2WG9TcEtYMTBBUHJ5Nm53dklJejJsT3NaQ0NiN2pveE1QQQ",
-      "publisherUrl": "http://www.legalbusinessonline.com",
-      "publishedAtISO": "2026-12-01T12:00:00.000Z",
+      "id": "news-e63a3029991828457cbd",
+      "title": "Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion",
+      "sourceName": "digitimes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3c4YmtUeHd0eTRiZW42MXQyUGxMYjJ2NWtMU29Bc2lFZTdMbFF2R1VEMm1PQzhYeGdDV2xuYzNaSzh6bEVJRDViNks3eW0zZ2xxX0R0Y2F5V0JYdzJiQ3BfMGQzTjhwd1hpU2ZxV3JIbkZ1NGp5Mk5DUTdtR1ozMFRuaFFrVEtlamN3a0dhWFBfSGFpUURoTlR4RkhrY2xsS1paMFZkNTI",
+      "publisherUrl": "https://www.digitimes.com",
+      "publishedAtISO": "2026-12-01T05:55:22.000Z",
       "date": "2026-12-01",
       "companyIds": [
         "ncchem"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nishimura advises Japan’s Mitsui Chemicals on $11.6 bln JSR acquisition | Asian Legal Business",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-46443f0399fd6877d74a",
-      "title": "JSR Photoresist Lead Times Reportedly Stretch to 4 Months, Raising Supply Risk for China's Advanced Chipmaking",
-      "sourceName": "XenoSpectrum",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JQnFKWnRpYVpBZUdqbHpuOE5kTnJIM1pYejVKOWZGLUY3Mk00c3RhNjZoNFlQMnM5WmFRblJoU2poOV9tMlpBdHJHeG92RUExdnpPZEc2YllBWk9IcjNZQU8wM2JwMC1vbmdhX293",
-      "publisherUrl": "https://xenospectrum.com",
-      "publishedAtISO": "2026-12-01T07:47:00.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): JSR Photoresist Lead Times Reportedly Stretch to 4 Months, Raising Supply Risk for China's Advanced Chipmaking XenoSpectrum",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-1528bfa17d43bfb26b3d",
-      "title": "Photoresist Constraints Could Limit China’s Chip Expansion",
-      "sourceName": "www.tokenpost.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sZVZfVWRKVkhuVlVBV0JNeV9mdmZTWG15RDRDdUZ4Q2FwN1pzMXF4YXMzOFZuSnN6SFBCWlRqRnJCVTVhbkVsTzZpN2l2eUU5ckxmeU8yQ3Y5bzA",
-      "publisherUrl": "https://www.tokenpost.com",
-      "publishedAtISO": "2026-12-01T03:40:00.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Photoresist Constraints Could Limit China’s Chip Expansion www.tokenpost.com",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-4face251f574f38cf0e5",
-      "title": "Photoresist Lead Times Stretch as Prices Climb",
-      "sourceName": "Wisevoter",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRWtyTWh6Ni1Gc1BuOTlod2JWbmpwOVNFMDdOWi0tandudlY4bjNVcmdmQVFSVUp3LXpPNnJwZGVjaU9xbmI1bUwwa3RPVmk1N1J4ZExBN2loYzdJUGU1LXFkdF9nNWc3eHBRTGFjcFFRVG15WURDTkNMakg5dXQ3bUFLeFlBMU9Sam8wU1RLNA",
-      "publisherUrl": "https://wisevoter.com",
-      "publishedAtISO": "2026-12-01T03:13:49.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Photoresist Lead Times Stretch as Prices Climb Wisevoter",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-fc14b298d17e516905eb",
-      "title": "Mitsui Chemicals Advances Split-Off Review Linked to Planned JSR Acquisition",
-      "sourceName": "TipRanks",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVFySUlNRkZDXzk2aUdSQXJMVWJvV0RHbXVEVGZTZWNaSWJwQXljRWdjSFB3eDJ1a3BtOUxKNTZhMFZOSlhPck5Vc0s3UGd0YkJ4cG5BaHFTYWFuQnp3aC1NOHBkNTd1MkgyT2JLVi1WLUpOUzExMlVmZDNlN2p2X1ZhWFRZZkt6cVpyNXdBcDBhWW1zTWhMUDhoZWc3VHJoVTJzT2xpNFZERmR2NHB5Nnd3bmN5bGNKLWdCWVZQcjd0dUFET2c0",
-      "publisherUrl": "https://www.tipranks.com",
-      "publishedAtISO": "2026-12-01T00:59:04.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals Advances Split-Off Review Linked to Planned JSR Acquisition TipRanks",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-9db94b90dc03a910cd72",
-      "title": "[Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months",
-      "sourceName": "TrendForce",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUhEc21WcjVnYVNjblJ0eXM5MVhPSm00enVhOXRiZU9mb2ZyS0ZiclF4MG9Sd2FRdmVPc0RuNTBrcHdmSjRld3IyLXZvYkFBTnppaTF2cjJSbWtLaF9tdXkyNWpVbjRXVFhWT29QNC1KUE0wTXRGZVY5bzI5NkVfSGVpazFXMkw1VS1wWU9uQzRnNWdZcEEwNkJNWUFCRm1KUGlhUlhxVjZuWDFwbDJabU9zV3gyZ05PaUxJcHRCRWFxNHE0T3hjRFl2X3VQQXdLUUxZb2dFTVkzQXZURzdEVURyWG45Q0hKSFJPcVdR",
-      "publisherUrl": "https://www.trendforce.com",
-      "publishedAtISO": "2026-12-01T00:56:26.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): [Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months TrendForce",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion digitimes",
       "verification": "feed-metadata"
     },
     {
@@ -314,20 +258,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-058d2e635ddf40d714f8",
-      "title": "Flotek Deploys Surfactant Technology for HighPeak Energy in Permian Basin",
-      "sourceName": "marketscreener.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2E2eERDU1MyOURWVXJmVFJXSi0wZWZpMkVSU08xUnctNkVSZjVMa1NBVHhQZWl4ZkVvcGE2Vi10bFFBbFVMVmVTMHk5bl9HVzgxakpRU01qc3JyV2hLd3FRdHJDdkFzMFFRQXNrb0VOMjRVaVVwb1hrblVyd1NMVXNrc1VCclYya1lLZzhMenA5Tk9OY3lPUkMzUHZOQjJKS1ZfNkV0WjB2SlU2S1l2UktuSmZocHEzZUI1ckpqMEdpbjJ0",
-      "publisherUrl": "https://www.marketscreener.com",
-      "publishedAtISO": "2026-11-30T21:28:15.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Deploys Surfactant Technology for HighPeak Energy in Permian Basin marketscreener.com",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-c1c58ae5f0bd94eb16a4",
       "title": "Flotek deploys surfactant tech with HighPeak in Permian Basin",
       "sourceName": "Investing.com",
@@ -356,17 +286,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-a13bef6979c75be3eab2",
+      "id": "news-12b161d8126e0ae3359d",
       "title": "Flotek Partners with HighPeak Energy on Advanced Surfactant Deployment",
-      "sourceName": "PR Newswire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWRSTEFiRnM3aFpZc1NKWk9TOEIwdHFXRjRKZjhvVDhaTFVhSFoxMmlad0hjV1FocUpfYnQ2SnM4OWV0bWFSTWdOMENDSVNQNVhWQVI1NlRoeFF5TzI4MVhQNENQb2NWUGthSGE0OXUzcWZ5b1htN0tHMGpWamdvTHpfb1dZVVRNS0ZkOS16WjJlSUtHVHRTcFFaREFHRUxzRmthcm1lOEIzRDdlYUJRQWhXc0RWby1KNWVmVVV6anpLMnpR",
-      "publisherUrl": "https://www.prnewswire.com",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSDdDZVBtQml3VEJ0VkJFWkJuYUhDaHZ5aklsLXlyb0JZOEc3b1NQLUsyTUlzY3VHbEZLTk9VMmNZSUlfSHQwOWQxMWZvc1JsYmpWdnYxTFY3WjUzNmREOW4xbFZ4amtIdXRXal85R2VrVVMybXQyTjZybnREWkZWMjlYOUtTVXBQQjNlc1dTSVdMYzQxYkQ5Y3pDRG8tUQ",
+      "publisherUrl": "https://finance.yahoo.com",
       "publishedAtISO": "2026-11-30T21:06:00.000Z",
       "date": "2026-12-01",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Partners with HighPeak Energy on Advanced Surfactant Deployment PR Newswire",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Partners with HighPeak Energy on Advanced Surfactant Deployment Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -395,20 +325,6 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Clariant to buy US specialty chemicals maker Ashland for $4.7B Manufacturing Dive",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-54876948dc8f0730d5d0",
-      "title": "Nouryon Opens Tianjin Innovation Center",
-      "sourceName": "Coatings World",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc3FOYmpvSmtTOFJuYkZkSml0VTZtejh6UG5NNDRadGlSTVRHWkdpTXBsdEFpMGgxbVRvb2JRVVpLSno5NTlrbXB5Z3cxelo5cWJya2ZfQ1VvMlN4YU9NWkNhMVMzcG45Zk5YRnBEZkw0bmk3Z2VRUWEta1Y3NFJITW1McUNWcFlzVDZQSQ",
-      "publisherUrl": "https://www.coatingsworld.com",
-      "publishedAtISO": "2026-11-30T15:02:31.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Opens Tianjin Innovation Center Coatings World",
       "verification": "feed-metadata"
     },
     {
@@ -510,31 +426,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-8e82173a5f5f994bb998",
-      "title": "Chemical incident reported at Lubrizol manufacturing plant in Deer Park, officials say",
-      "sourceName": "ABC13 Houston",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1RORVI1RXdEdmJaN2YxeklnNnpheWsyOHlXWGRCRHMybU84ejlIUmE2WE5BSDhMaW5MakhjMk5wN3BTWG1RSWpTWTlsTXpIUHFtWDBzTmJkRTJQbjY2TjlDY01pOXpaUEpJaEFlbHFYYWV2QmFBZ05jOEo1aHZhSDZzRUlRUlNSSVVIV2REUWR1Unk3VnhJN1JVYXMtcGhRUExBSXlPanZDS2FFSlRvY1dB0gG3AUFVX3lxTE5rUldvTHBvVC0yNm1VcVZ2a2FOXzNYclVjUWZZUFlxTkdCWnhseTYtVUJSMkxKNU5FWnUzOTJuQjIwT2FSV1R1RGhkYU1YM0JGSWtPQmJWekdVRk5QUnlMOHpZTkkwNUtpSEE1UUlaVER5M280cC16QXMtSU1WS0xzemF3V2xwdHBGR1NEd2lVbkhablItd3JlZzVwdkM0ZWM5Y2lObGVTRHZkSGZYcDFIdDFQckJKYw",
-      "publisherUrl": "https://abc13.com",
-      "publishedAtISO": "2026-11-24T18:37:56.000Z",
+      "id": "news-78ed596daa466491f9b9",
+      "title": "Ranked Comparison: Electronic-Grade Chemical Suppliers for Photoresist Monomers",
+      "sourceName": "IndyStar",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd3hnMWpfZU5OekZJSHU0Y0FzWXg3U3ZFYXRHcWpUdzJfMzZNdGJEZVZ3Uzl1TExMSUM4eE4yYnMyUFNmMF9rSXBlM1Y2cXYxWHFHMDBTVlVXcmFJUjg4QkJYNERfb1NtOVdkbG4tdkRtX05KNHpqVy1FdzA4WUY0QTdvcC1aRVI4dVluNWZTb3RmV08taUk3LUdIVkR4RkpZaWo5Y2VZSU5xMVh4b3YyaG1YVkFnalluOTcwVTV3VHdsLUtpOEQ2STJBbw",
+      "publisherUrl": "https://www.indystar.com",
+      "publishedAtISO": "2026-11-24T17:20:11.000Z",
       "date": "2026-11-25",
       "companyIds": [
-        "kci"
+        "ncchem"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Chemical incident reported at Lubrizol manufacturing plant in Deer Park, officials say ABC13 Houston",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-923a66ac73b858fc1fa5",
-      "title": "Traces of chlorine detected outside Lubrizol plant in Deer Park, city says",
-      "sourceName": "Click2Houston",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTVJdk44TWRiTW94aXZIeERIR2tSWkZWRzB0djU5UDNIVXpCVTE1bGVRbWloU08xMFZsX3ZCeVEyOHNTY3BSM3d3MW5CbnQwQk5idFdScFljSUNqTjN5amRDVlVyR1J0NFVwSUdxR2ZMX1BxUGY0N19EdGNwZ3pHd0R5UnQwSUdrS2gzMzdfSzBYNUJ3WnBkd0E2OWh1X0tuX1AxVXlGWVEzYzBVWkY3NTltbjNiWm1EWC1qNHNvVkNaNEdJZkhkVEhB",
-      "publisherUrl": "https://www.click2houston.com",
-      "publishedAtISO": "2026-11-24T16:51:45.000Z",
-      "date": "2026-11-25",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Traces of chlorine detected outside Lubrizol plant in Deer Park, city says Click2Houston",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Ranked Comparison: Electronic-Grade Chemical Suppliers for Photoresist Monomers IndyStar",
       "verification": "feed-metadata"
     },
     {
@@ -543,12 +445,26 @@
       "sourceName": "South China Morning Post",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVjc0R1k5cjdkNHJrYVhOMHBYekQ5bHUtUWVRb1BjVE0wdlBXRjVSVmNKZi1ySTVHNjREcUMyWTRMdjhxb1I5aXAxY0JnM2ROWnhfMi1WcDQzcFUyM1V5YTNraTgzbktRTVZ5YzZJSzBpQkFNRkJnaDZ2R01ZN3JmVVJWbVYwTFVxdzdwbXYzZDJ0b25WYjA1d0l6c2NNQU5jSWlQQWM0TlZVaVlxc2NpZ3lyZkV4S1Q2MFhOcHNzQVFsOGZrT3VNZl9TbG1lMDJJbnJfV3BLZnVIZjDSAdsBQVVfeXFMUGIzV215aGRYUzZNb3poZjNqNzNTMEp5YnBDRlF4Q2dTREFwdXUybmV1cnBhbzVId3BGZVlWcDBjVFR0aFVUNTdzTXVxd0Y4OXBseWFnbTNoWnIzNktPR0lXOHRIRG11TjNjZEFITWF5enVvMHlBOE0xOC1TMjFUbXJmXzVSblZUcWk0T1g3TUpjNW44X1FwYWZaNGlBS05zTTNrWlFia3JHc09sWF9ZV2lzeE5lMS0xT0hVNmQ5YUJ1Z2JLZU1NX0V6Ym4xWWdjQlRfUUZSMzhUM2VV",
       "publisherUrl": "https://www.scmp.com",
-      "publishedAtISO": "2026-11-24T08:00:07.000Z",
+      "publishedAtISO": "2026-11-24T08:00:00.000Z",
       "date": "2026-11-24",
       "companyIds": [
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): China races to develop home-grown chip photoresists to break Japan’s grip South China Morning Post",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-923a66ac73b858fc1fa5",
+      "title": "Traces of chlorine detected outside Lubrizol plant in Deer Park, city says",
+      "sourceName": "Click2Houston",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTVJdk44TWRiTW94aXZIeERIR2tSWkZWRzB0djU5UDNIVXpCVTE1bGVRbWloU08xMFZsX3ZCeVEyOHNTY3BSM3d3MW5CbnQwQk5idFdScFljSUNqTjN5amRDVlVyR1J0NFVwSUdxR2ZMX1BxUGY0N19EdGNwZ3pHd0R5UnQwSUdrS2gzMzdfSzBYNUJ3WnBkd0E2OWh1X0tuX1AxVXlGWVEzYzBVWkY3NTltbjNiWm1EWC1qNHNvVkNaNEdJZkhkVEhB",
+      "publisherUrl": "https://www.click2houston.com",
+      "publishedAtISO": "2026-11-24T08:00:00.000Z",
+      "date": "2026-11-24",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Traces of chlorine detected outside Lubrizol plant in Deer Park, city says Click2Houston",
       "verification": "feed-metadata"
     },
     {
@@ -678,6 +594,48 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-161a4fdaa43359b4534e",
+      "title": "JIC Exits JSR Stake with Over ¥900 Billion Gain; Mitsui Chemicals Takes Over at ¥1.84 Trillion",
+      "sourceName": "BigGo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9leWhoa0s2Z0l3SElFTWR0N3AyMzNTSEoyY2gzazEzMkFrM3VTTjRnRUxWNFRWQmNrZnptblhCYUt1ZW8wX2k4Q3h2T3ZfRVF3NUYtMUR1ckZRU1NWVlA2eWlDaFl1VGFjRzdua3hPVTl2VG9Ra2c",
+      "publisherUrl": "https://finance.biggo.com",
+      "publishedAtISO": "2026-11-16T08:00:00.000Z",
+      "date": "2026-11-16",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): JIC Exits JSR Stake with Over ¥900 Billion Gain; Mitsui Chemicals Takes Over at ¥1.84 Trillion BigGo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-a791059433b148ccd3e5",
+      "title": "JSR's operating profit more than doubles on chip materials as Crown Bioscience sale falls through",
+      "sourceName": "Tokyo Brief",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVjJyQlFacy0tS3gwYy1NWXpUVmkxUlNaaUZoeUJ6VmxqY3B4N09DNHVwWUZKUjdMcGV4aEh2cDh3UnFqQXF1dUdtbnlUSURjMk5HWlV2QlhMZVIzVk0ycV92bERyZGtNeVFUMjI3cHhHa1lKNFRSVEZWZHhYTFVXUEtmVkJCZlM3RWlSVlFwenZ0a3E5NEdBSXoweXFTVTU1",
+      "publisherUrl": "https://tokyobrief.com",
+      "publishedAtISO": "2026-11-16T08:00:00.000Z",
+      "date": "2026-11-16",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): JSR's operating profit more than doubles on chip materials as Crown Bioscience sale falls through Tokyo Brief",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-c08d069abe9fde2abbc1",
+      "title": "Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals",
+      "sourceName": "MarketWatch",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNlZNVm9PZzBpbmpibU5OVDhYcUJlMGpPdTJHbkhHaURkOW5ZUy1XOXJPb3pQRERxRGdFX0JsUTNhVm4xeWhRZkVlaW9ITjRvbmdHY2w2T181ZGtGaGtTNDcyVG14c29xX0h4alJoUDRSQ0tKZ2J1eE9qZklKdW8yV1lNdFlBcUdOVWZ3R1lMWXpJcmtqX2FvaExLU0dNN2tFcWJVOVJUbWRsNFRGM29ydHlWUExsRUVySjc4Z1ZfRHNDOEFPOTJyQ2FRTDRjVmdwVkZhNFFSVWxkaWN4V09KUkJDTDFQRDNfVW9pSzNEdXlsQQ",
+      "publisherUrl": "https://www.marketwatch.com",
+      "publishedAtISO": "2026-11-16T08:00:00.000Z",
+      "date": "2026-11-16",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals MarketWatch",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-e3bb5f84acd0a0147e15",
       "title": "BASF expands bio-based surfactants production in North America",
       "sourceName": "Oils & Fats International",
@@ -692,6 +650,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-8fa3c747352503674e3e",
+      "title": "Galaxy Surfactants Partners With LG Electronics To Develop Eco-Friendly Cleaning Solutions",
+      "sourceName": "Sahi",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmNkbzFBVUh0T3o3TkxTalQ1aXpaei1HbERvX1h1TUxUVWFkQ25xdGo4a0tUZlFsOXdNVDAxYkdmamxUZGtrMHVTelB1eERGemFPWkdkcGk5c1FqX1U3Q0daRnVoeGJWZ2diY2hrMWhGMXZBNkhDaEx6TFBKd3VBbFczWlZBalNzMXh3UE1tXzIxLWFJcndnTG0zSktHOTdCNk4zMVMzd0Rhc0RTSUVTRzRJN3A0TnM",
+      "publisherUrl": "https://www.sahi.com",
+      "publishedAtISO": "2026-11-14T08:00:00.000Z",
+      "date": "2026-11-14",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants Partners With LG Electronics To Develop Eco-Friendly Cleaning Solutions Sahi",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-4c774ab782acc29e1282",
       "title": "Lubrizol Corp. H₂S Release",
       "sourceName": "ArcGIS StoryMaps",
@@ -703,20 +675,6 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Lubrizol Corp. H₂S Release ArcGIS StoryMaps",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-af80bf9971cbd328ca28",
-      "title": "Turner Selected for Lubrizol Global Headquarters Modernization in Ohio",
-      "sourceName": "Turner Construction Company",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWZJNDBkQmFlUllUN3oyVU9OY3ZGWV96NTZjY3JQeHpyUTFaV0EwTUFzck1rMXY3R3UtcFI2ZnQyUTdmbkxQMG5id045a0xOUUJpSXQ0V2Q3Ulc5ZmJ3b04zQThfbTlmTWNkeGp1MG9qWTZwaFUwLTFHT2JhMXVVN3FfMDhYcWp5ZEJlRmxPRHdSNjRxN0J3eE1HVjh3QW55OXd0M1BuT2lwUG81RW1IZV91RUc",
-      "publisherUrl": "https://www.turnerconstruction.com",
-      "publishedAtISO": "2026-11-13T08:00:00.000Z",
-      "date": "2026-11-13",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Turner Selected for Lubrizol Global Headquarters Modernization in Ohio Turner Construction Company",
       "verification": "feed-metadata"
     },
     {
@@ -844,32 +802,69 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals, DBJ to acquire JSR for $11.6 billion electronics.economictimes.indiatimes.com",
       "verification": "feed-metadata"
+    },
+    {
+      "id": "news-026074d88a49f5a4a7f1",
+      "title": "Japan's Mitsui Chemicals Faces Ballooning Debt From JSR Deal: CFO Vows to \"Talk in Terms of Capital Efficiency\"",
+      "sourceName": "BigGo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GQnQ3bVRXc29feWlfRmRzZmpYYUVFei1BWnRWdFp0OXpCZFNId0JlbW5JMVBqR05wcGNNNlR2VzJHQ3lQYjdpQ1EwYkVCYnQyQVhodXhzTGNPZTZHMjExZnM4dTh3ZzdYeEdNTXlaS2hJc1B5R3c",
+      "publisherUrl": "https://finance.biggo.com",
+      "publishedAtISO": "2026-11-10T08:00:00.000Z",
+      "date": "2026-11-10",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Japan's Mitsui Chemicals Faces Ballooning Debt From JSR Deal: CFO Vows to \"Talk in Terms of Capital Efficiency\" BigGo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-67cb0ddb7d081b988537",
+      "title": "City of Deer Park lifts shelter-in-place order following release of hydrogen sulfide from Lubrizol facility",
+      "sourceName": "Click2Houston",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbVloRFZZX1h1cGp6NkhOT2xGWDY4TWRWWW9SZktia25zb0VxRVZuMWRROWg0Uk5hN3ZKeVp1WV84YTFzeHVFdWZ0bmZPRGhpam85RkNwZTgyOXk2cllIbmdTdi1QcTdJUmFYaktBVmRheHg0MlNoR2tPdThHSWN6bm9PWmpSNjQ3TzBtT2lIWkJvSW1HRV91T0hrX0dYTlZWeURTWVZaQzgxb2RNYWZhZng5WXM3dlQ4UW5yWlpCYy03Q0dLOTQ2aXBVSlJaYnNjMkdoNGdUSFhkODZJaE53WF93",
+      "publisherUrl": "https://www.click2houston.com",
+      "publishedAtISO": "2026-11-10T08:00:00.000Z",
+      "date": "2026-11-10",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): City of Deer Park lifts shelter-in-place order following release of hydrogen sulfide from Lubrizol facility Click2Houston",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-90ece056a534d9c3a3e5",
+      "title": "Deer Park Shelter in Place lifted: All clear given after gas release involving H2S gas at Lubrizol Deer Park",
+      "sourceName": "FOX 26 Houston",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDNESlFoYk1xbm9vMkhtcnYxU1Azd2JYRDJzVUZZbFZIRUNMdHNZR0w2UGExTV96RGpHX2NjYVR6elJoVTExc2JxM29ic2g2N2JoWWRrZUpFRV9qWlZXcWtCcHRqVlFqc3lGLWpxemxKWUs2cUhOZkpRMlU3LUN6ZDV1QmxnTEFxM3lWLXV6NEJfal9ZVW95Mm9pNF9vOFI4bWpnWUtB",
+      "publisherUrl": "https://www.fox26houston.com",
+      "publishedAtISO": "2026-11-10T08:00:00.000Z",
+      "date": "2026-11-10",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Deer Park Shelter in Place lifted: All clear given after gas release involving H2S gas at Lubrizol Deer Park FOX 26 Houston",
+      "verification": "feed-metadata"
     }
   ],
   "sources": [
     {
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "itemCount": 0,
-      "error": "RSS 서버 응답 HTTP 429."
+      "status": "ok",
+      "itemCount": 58
     },
     {
       "companyId": "kci",
       "url": "https://news.google.com/rss/search?q=%28%22conditioning+polymers%22+OR+polyquaternium+OR+%22hair+care+ingredients%22+OR+%22Samyang+KCI%22+OR+Ashland+OR+Lubrizol+OR+Inolex+OR+%22Croda+Beauty%22+OR+%22Evonik+Care+Solutions%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
-      "status": "error",
-      "itemCount": 0,
-      "error": "RSS 서버 응답 HTTP 429."
+      "status": "ok",
+      "itemCount": 14
     },
     {
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 81
+      "itemCount": 82
     }
   ],
-  "errors": [
-    "ncchem: RSS 서버 응답 HTTP 429.",
-    "kci: RSS 서버 응답 HTTP 429."
-  ]
+  "errors": []
 }
