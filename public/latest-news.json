@@ -1,10 +1,24 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-06T03:39:52.228Z",
-  "updatedAtISO": "2026-12-06T03:39:52.228Z",
-  "lastSuccessfulAtISO": "2026-12-06T03:39:52.228Z",
+  "attemptedAtISO": "2026-12-07T03:57:40.308Z",
+  "updatedAtISO": "2026-12-07T03:57:40.308Z",
+  "lastSuccessfulAtISO": "2026-12-07T03:57:40.308Z",
   "status": "ready",
   "items": [
+    {
+      "id": "news-ad120a84c4bf3a4f2098",
+      "title": "Fujifilm puts JPY18B into photoresist R&D, begins sampling film-type polyimide for AI chip packaging",
+      "sourceName": "digitimes",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1hpTFg2R3hRbS1ZdXMzaFZTbW9zYVlQTVZLbkE0ZnNsdTdqdV9hWHBkQzJaUUd0TmEtaEdGMFE1VVpVZmVSSFEwNENIQ1E3U2JLNTRwQmpuN2RCVHBqb05FNTJUSVlEYWFLNTlybGVBZE1sWHJDMzZzaExIUF9MMnFNMF9yR0tQeVJxaE1nNUpuTUM2dTZXYVd6QWdPZw",
+      "publisherUrl": "https://www.digitimes.com",
+      "publishedAtISO": "2026-12-07T00:58:44.000Z",
+      "date": "2026-12-07",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Fujifilm puts JPY18B into photoresist R&D, begins sampling film-type polyimide for AI chip packaging digitimes",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-5713c91d259ad6b4bc68",
       "title": "Textile Processing Surfactant Blends Market in Australia: Size, Trends and Forecast to 2035",
@@ -31,6 +45,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Kobay to sell 30pct stake in Innospec to Foxconn-linked Ennoconn for RM6mil NST Online",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-4ea3724efe2655b382bb",
+      "title": "Innospec Inc. (IOSP) Stock Price, News, Quote & History",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wbUl3TjJYUHV0QTBpY3VfYlhQY0NCM0NJUHB5VjZyR3hnaDlLYzVjdmRaVlBTZEoyell3TDRUd1pyLXlhbXNuNXRNZ25HdTYyZkE",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-04T11:10:03.000Z",
+      "date": "2026-12-04",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Price, News, Quote & History Yahoo! Finance Canada",
       "verification": "feed-metadata"
     },
     {
@@ -62,31 +90,31 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-cae9fc30c068b1783330",
-      "title": "Indian Emulsifiers Signs Surfactant Distribution Deal With ₹93.34 Crore Annual Potential; Shares Rise 3.39%",
-      "sourceName": "HDFC Sky",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5PTmpNOHZSRnhodUxwMFF4UExNRXZZU0RBT1o4RGwwY1ZIdm9xell2TUhKaDRVMzVPd2ZqMXQxNFhQV0lxZUxOTFJCSEFWQnJjTF8ycFdOdmJqcnZHeE1nck84NzhJX0hQRG9raDF2eHNkUkJzcnBBY1l2RF8",
-      "publisherUrl": "https://hdfcsky.com",
-      "publishedAtISO": "2026-12-04T05:31:42.000Z",
+      "id": "news-a5fcbaed6132b2d0d961",
+      "title": "Agricultural Surfactants Market in Australia: Size, Trends and Forecast to 2035",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcEo3Z19tS1BTc0VVV0tNaWNxQjlScklBTlljdTVPRVp5RDFhOEx5YnlSUmR3OW1kQjk5ZHNVWFBudXRSTTNTSG5JRktOd2RUUEEwM21JZlZPLTVZZzFGSjB0TllCNEhySU1GSlVQZ2ZsTzRmYnBhLUh5c1NUeVZONk4xSFJZdnZFVGN4MmFLWUxZbTB3YU5YY1hvS0pDSlpiMXVwZzFlLXVEYXBUQlo0RUNjTjRPQQ",
+      "publisherUrl": "https://www.indexbox.io",
+      "publishedAtISO": "2026-12-04T08:00:00.000Z",
       "date": "2026-12-04",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Indian Emulsifiers Signs Surfactant Distribution Deal With ₹93.34 Crore Annual Potential; Shares Rise 3.39% HDFC Sky",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Agricultural Surfactants Market in Australia: Size, Trends and Forecast to 2035 IndexBox",
       "verification": "feed-metadata"
     },
     {
-      "id": "news-4ea3724efe2655b382bb",
-      "title": "Innospec Inc. (IOSP) Stock Price, News, Quote & History",
-      "sourceName": "Yahoo! Finance Canada",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wbUl3TjJYUHV0QTBpY3VfYlhQY0NCM0NJUHB5VjZyR3hnaDlLYzVjdmRaVlBTZEoyell3TDRUd1pyLXlhbXNuNXRNZ25HdTYyZkE",
-      "publisherUrl": "https://ca.finance.yahoo.com",
-      "publishedAtISO": "2026-12-04T00:26:52.000Z",
+      "id": "news-0f3cdbf232c97f29a97e",
+      "title": "Aarti Surfactants Share Price - Live NSE: AARTISURF Stock Price & Chart",
+      "sourceName": "Upstox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3NTduaW5hSzBMTnpDaE9xMC0zZUdGN2RlbTBJMTVaOFFyR2drY3V1RDFJRmNmYjNBVFZzY0VqbFhMTUpidEduMHI0MG9oMENwZWVkM3JvSE1JelJOQzhpU2dicDJyalVHUTNZYlZkVkp5QQ",
+      "publisherUrl": "https://upstox.com",
+      "publishedAtISO": "2026-12-04T08:00:00.000Z",
       "date": "2026-12-04",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Aarti Surfactants Share Price - Live NSE: AARTISURF Stock Price & Chart Upstox",
       "verification": "feed-metadata"
     },
     {
@@ -160,6 +188,34 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-7001f6d1f44ff76ec652",
+      "title": "An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome",
+      "sourceName": "Nature",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xNEtacXdXbGE3QzllN1FyM3RCTDJMZGM1R0FIRGRDcUx3X1lDT29jSWRKbW1YM0o0QjdkQmRndVF5R0taMkRVazI0SkpzbUd1ZXYycFAxbWkxYWhIcW1B",
+      "publisherUrl": "https://www.nature.com",
+      "publishedAtISO": "2026-12-03T09:25:35.000Z",
+      "date": "2026-12-03",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome Nature",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-2054e186638c3493272c",
+      "title": "Galaxy Surfactants (NSEI:GALAXYSURF) - Stock Analysis",
+      "sourceName": "Simply Wall St",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ25lVlRFTmhwdldIZHloVTdHRkkyNzdMSTNCMzNDak5lTDM1NDlmYnBaX0REZWFrV3RiNkdPYTFrTnNkcnNRZHJubHJlajlEWTF4emd0NU1hMWV4UURZQ3JnUEpldVE0ZEc1d1BQalJqVmtTSzlnZExFUi1CelF3WkNsblhTTFZqeWc",
+      "publisherUrl": "https://simplywall.st",
+      "publishedAtISO": "2026-12-03T08:00:00.000Z",
+      "date": "2026-12-03",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants (NSEI:GALAXYSURF) - Stock Analysis Simply Wall St",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-e963ca73c598e09f441f",
       "title": "Innospec Inc. (IOSP) Stock Forecasts",
       "sourceName": "Yahoo! Finance Canada",
@@ -199,6 +255,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Forecasts Yahoo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-aa6ce64788e21e1b9702",
+      "title": "Review of 16 trials finds no clear advantage between two newborn surfactants",
+      "sourceName": "Bioengineer.org",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWWlic1cwT3Q2MXlDWTE5TXFfUmZKWk5GRkIwZTRVcVpycEh0bmZ2UDhQY1VSZzhxcjVqVGx6b3lHdDVzUmdFdVU5YTJ6LWRfTzRIaDFOV19mN2VlU1g2d2RLUXRzN2trb1JPMm9lZjU3V2pDbjRsdklyRzN5aW14aEw4OEJjQUNfRTZaMjQtSXJPbmpRZnBFRjFieTJna3BtcTVF",
+      "publisherUrl": "https://bioengineer.org",
+      "publishedAtISO": "2026-12-02T09:43:25.000Z",
+      "date": "2026-12-02",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Review of 16 trials finds no clear advantage between two newborn surfactants Bioengineer.org",
       "verification": "feed-metadata"
     },
     {
@@ -286,17 +356,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-12b161d8126e0ae3359d",
+      "id": "news-a13bef6979c75be3eab2",
       "title": "Flotek Partners with HighPeak Energy on Advanced Surfactant Deployment",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSDdDZVBtQml3VEJ0VkJFWkJuYUhDaHZ5aklsLXlyb0JZOEc3b1NQLUsyTUlzY3VHbEZLTk9VMmNZSUlfSHQwOWQxMWZvc1JsYmpWdnYxTFY3WjUzNmREOW4xbFZ4amtIdXRXal85R2VrVVMybXQyTjZybnREWkZWMjlYOUtTVXBQQjNlc1dTSVdMYzQxYkQ5Y3pDRG8tUQ",
-      "publisherUrl": "https://finance.yahoo.com",
+      "sourceName": "PR Newswire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYWRSTEFiRnM3aFpZc1NKWk9TOEIwdHFXRjRKZjhvVDhaTFVhSFoxMmlad0hjV1FocUpfYnQ2SnM4OWV0bWFSTWdOMENDSVNQNVhWQVI1NlRoeFF5TzI4MVhQNENQb2NWUGthSGE0OXUzcWZ5b1htN0tHMGpWamdvTHpfb1dZVVRNS0ZkOS16WjJlSUtHVHRTcFFaREFHRUxzRmthcm1lOEIzRDdlYUJRQWhXc0RWby1KNWVmVVV6anpLMnpR",
+      "publisherUrl": "https://www.prnewswire.com",
       "publishedAtISO": "2026-11-30T21:06:00.000Z",
       "date": "2026-12-01",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Partners with HighPeak Energy on Advanced Surfactant Deployment Yahoo Finance",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek Partners with HighPeak Energy on Advanced Surfactant Deployment PR Newswire",
       "verification": "feed-metadata"
     },
     {
@@ -381,20 +451,6 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Swiss chemical maker Clariant acquires Ashland for $4.7bn SWI swissinfo.ch",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-26070ba6c27ee186a2a5",
-      "title": "Mixed Surfactant Extraction Yields Plant Extracts With Apparent Colorectal Cancer Cytotoxicity",
-      "sourceName": "Bioengineer.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUEp0R0xGcERfOWNtTUMxTFBFa1lRaThRMEY0ME4yNW9URlpTeU5jZ3owU285bFY2OGQ4Ym5yV0lGc1V2NURsbzQ4TUpuUDFpTnZtRHV4Sl9yRmdRVDJ2SGJrVDlUR2psX25FOVRVeng5Qk95dFhkdHRSWGJsbm5ldDlHeHI3UDBJSTZOdDFqNUNCT0Q3eWFEUUpDU0l6T29NS0tKRVhUOFFMUHh6VVRTTkYyNHlUWkhSbWdF",
-      "publisherUrl": "https://bioengineer.org",
-      "publishedAtISO": "2026-11-30T04:28:47.000Z",
-      "date": "2026-11-30",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mixed Surfactant Extraction Yields Plant Extracts With Apparent Colorectal Cancer Cytotoxicity Bioengineer.org",
       "verification": "feed-metadata"
     },
     {
@@ -498,7 +554,7 @@
     {
       "id": "news-014396938926d2f3e744",
       "title": "Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland",
-      "sourceName": "Bloomberg.com",
+      "sourceName": "Bloomberg",
       "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1Jkb0laczJEZFkwcFZlOUpOVHhVMjhBSlNqd2NSN3hzMWIyNXIyYmMzRXZTUXlJd2xwX1JkaVcyZU1adTl4RTNCMERaR2J4MkhrODhWVjQ5Y1ctdHQ2ejZCVVEtN3pNVEYxc3h1TXAzamdwc2owQ29BeUJqSWU0aDdVQUR5MG1iZGhFc2tjSXp0ekw0cmZkNU5QSjgtRG83QkhfUV9XYWxmOHZXSXQ3dA",
       "publisherUrl": "https://www.bloomberg.com",
       "publishedAtISO": "2026-11-22T08:00:00.000Z",
@@ -506,7 +562,7 @@
       "companyIds": [
         "kci"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland Bloomberg.com",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland Bloomberg",
       "verification": "feed-metadata"
     },
     {
@@ -571,26 +627,12 @@
       "sourceName": "AZoM",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04SWRZTzlyWTYyM3JIRUotdHRpaTRkZDl0dDlENjFoSEotcFR6NnhmMWMwYS1lQ3RoU0hYRm5xblNzUVVQLXk3dmFPcHFYRlY3Mjk2YWFKUndMUkpCWHc",
       "publisherUrl": "https://www.azom.com",
-      "publishedAtISO": "2026-11-18T10:13:50.000Z",
+      "publishedAtISO": "2026-11-18T08:00:00.000Z",
       "date": "2026-11-18",
       "companyIds": [
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Improving Thermal Stability in Photoresist Lift-Off AZoM",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-5030903212cc8369dd70",
-      "title": "Galaxy Surfactants and LG Electronics join hands to develop next-generation sustainable cleaning solutions",
-      "sourceName": "Indian Chemical News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdS1SUC1oNVRMbFNrenFOT2ZHcTZRVU41NFN0NXNYWmtQRHpDaHhsdlhqdmVOYlBfZjZGOVdNOTBQZzNpc1AzTnpNS0lvM0hWS2Y0TFlJQnFmRUhNUkVYNVBQREZxZF9uS0Jxb05pNHZQZkgtcUd4VWNfdTRRUTBRT1p6UW1zd2xBRnV5dDRYQmxHd2RiLWkwWUJKalJ5VllZNEFMcWVETlF0QUlvNzlmMW84U0tmalhnNUhhQTVfZFQyS3N3TjIyLWxwaWpzQ2ZmZ3pXdUZmOEFmdy10UmxMNU54V0RhbGszZUdKUdIB8wFBVV95cUxOcFdRMWJxdDFKNi1DSjJYYVlPb0VveS1UNHZoaGdXOVR6c3l3aUloYXZ1TFNlaEpzRTNiVHVrQXM3TWtQZzQxYVQyQVYxQmpOeTlHR3NkTnplemlVNU0yalJzWmJibU9VSEExRG1kd2VTc3VUUlhTa1BhMFVidUJzeTR4OHE1T1hDcmppUlFXVFJ3VkU5cXY0Qk1RZWJWRkh6Q2NOWmhiQ21CMVVlZE5OMUVEWE9nTUtvRXRlMWdld2Q0UGVqU0VhWHB0Y0YwSVRsV2pZZmF3cWJkQTJMQjROTzhvYUgtRjFpM0lSdlpzNktYbms",
-      "publisherUrl": "https://www.indianchemicalnews.com",
-      "publishedAtISO": "2026-11-16T10:22:49.000Z",
-      "date": "2026-11-16",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants and LG Electronics join hands to develop next-generation sustainable cleaning solutions Indian Chemical News",
       "verification": "feed-metadata"
     },
     {
@@ -633,34 +675,6 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals MarketWatch",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-e3bb5f84acd0a0147e15",
-      "title": "BASF expands bio-based surfactants production in North America",
-      "sourceName": "Oils & Fats International",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbk00bzBIWnNnYlV5eEh4aDZsZ0I0WFBnZWRVRmNvQTFNMzRtNGQwbTdaODJYUW9seGxEd3B3alJORk5KS05mRV9ELVIwR0RVb283dEVpUDZxd3NCdnVPcEg5YXNjaGhRWWs3MUl1U3lxNTB0S21qQlhpLVlXeTgxSnJaOGJDRXBCV0I0YWtSZEdwWE5OSzFwSEVqSQ",
-      "publisherUrl": "https://www.ofimagazine.com",
-      "publishedAtISO": "2026-11-16T08:00:00.000Z",
-      "date": "2026-11-16",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): BASF expands bio-based surfactants production in North America Oils & Fats International",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-8fa3c747352503674e3e",
-      "title": "Galaxy Surfactants Partners With LG Electronics To Develop Eco-Friendly Cleaning Solutions",
-      "sourceName": "Sahi",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVmNkbzFBVUh0T3o3TkxTalQ1aXpaei1HbERvX1h1TUxUVWFkQ25xdGo4a0tUZlFsOXdNVDAxYkdmamxUZGtrMHVTelB1eERGemFPWkdkcGk5c1FqX1U3Q0daRnVoeGJWZ2diY2hrMWhGMXZBNkhDaEx6TFBKd3VBbFczWlZBalNzMXh3UE1tXzIxLWFJcndnTG0zSktHOTdCNk4zMVMzd0Rhc0RTSUVTRzRJN3A0TnM",
-      "publisherUrl": "https://www.sahi.com",
-      "publishedAtISO": "2026-11-14T08:00:00.000Z",
-      "date": "2026-11-14",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants Partners With LG Electronics To Develop Eco-Friendly Cleaning Solutions Sahi",
       "verification": "feed-metadata"
     },
     {
@@ -830,20 +844,6 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): City of Deer Park lifts shelter-in-place order following release of hydrogen sulfide from Lubrizol facility Click2Houston",
       "verification": "feed-metadata"
-    },
-    {
-      "id": "news-90ece056a534d9c3a3e5",
-      "title": "Deer Park Shelter in Place lifted: All clear given after gas release involving H2S gas at Lubrizol Deer Park",
-      "sourceName": "FOX 26 Houston",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTDNESlFoYk1xbm9vMkhtcnYxU1Azd2JYRDJzVUZZbFZIRUNMdHNZR0w2UGExTV96RGpHX2NjYVR6elJoVTExc2JxM29ic2g2N2JoWWRrZUpFRV9qWlZXcWtCcHRqVlFqc3lGLWpxemxKWUs2cUhOZkpRMlU3LUN6ZDV1QmxnTEFxM3lWLXV6NEJfal9ZVW95Mm9pNF9vOFI4bWpnWUtB",
-      "publisherUrl": "https://www.fox26houston.com",
-      "publishedAtISO": "2026-11-10T08:00:00.000Z",
-      "date": "2026-11-10",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Deer Park Shelter in Place lifted: All clear given after gas release involving H2S gas at Lubrizol Deer Park FOX 26 Houston",
-      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -851,7 +851,7 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 58
+      "itemCount": 59
     },
     {
       "companyId": "kci",
@@ -863,7 +863,7 @@
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 82
+      "itemCount": 78
     }
   ],
   "errors": []
