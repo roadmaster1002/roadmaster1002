@@ -1,10 +1,122 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-10T11:00:01.134Z",
-  "updatedAtISO": "2026-12-10T11:00:01.134Z",
-  "lastSuccessfulAtISO": "2026-12-10T11:00:01.134Z",
+  "attemptedAtISO": "2026-12-11T11:53:13.914Z",
+  "updatedAtISO": "2026-12-11T11:53:13.914Z",
+  "lastSuccessfulAtISO": "2026-12-11T11:53:13.914Z",
   "status": "ready",
   "items": [
+    {
+      "id": "news-5fd4d8ad59f58ac6a044",
+      "title": "Photoresist Materials Negative Tone Market To 2035: EUV Adoption Fuels Expansion - News and Statistics",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPczFRSW1MMG04d3hwUC1oaVhEVE9Ca1Bhc1I3OEtnMEljVXktd0VhWGVxbmY2NW9EMkhvYnUtcjIwSW9reUowdG9MQzdUanlwZEZYQWI5ODdZbk9Za0JNc0tKbHd2TXlSZFJPMmNKVzlYdFZJcGgwWVRFb1JXLW0yX3Vud0xuQlRROFItMTFRMldod0I2eTlJSl90UzF2SlZKQXVaelpBZzRPY1RIWWMwZkhUakRhcnhGamxQNGowSllpVXREaTRJ",
+      "publisherUrl": "https://www.indexbox.io",
+      "publishedAtISO": "2026-12-11T10:26:07.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Photoresist Materials Negative Tone Market To 2035: EUV Adoption Fuels Expansion - News and Statistics IndexBox",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-2ba243c29f4318fe0604",
+      "title": "Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals",
+      "sourceName": "electronics.economictimes.indiatimes.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObHY5cHR5SnNtVC1ybGFQaE1yMm9TTkZia2tpUmNWVUhYOUpYZWkxSXN5dmd5Uk9Za0pEMVVDVmtYLVQ2UURoNWpJdmJzZGFzSnlfZTYxRmJJSW9TSFJEdFhrckxCSGg3SXJpY200VU8ybVR1OTR3YnN0cTZJRnVudm84blVVUlJMa2JrY0UyamNmbnpXMzRHRGJCTFBZbi1sYm0yV1IyQ1ZwRDRMTUNjMGw1blpOTE45b3pEU01OWi1DRHdnWFRzWUFtYlJRVWx1aXFmTGZIckhIRFRtN0QyUXZlMFQzSndqcWZJRk1na2xaa18zMzVz0gH8AUFVX3lxTE1QZ0NhVEQxMDdSN0pZemR1Tkw1Q3RzcUhyekZDMDJUaDM2WnZ0YldkS3ZXWUV5dnd6eHJzLUl0STNDWW1Ya1BBY2RzaTI3Q2tiQ0F0TDJpRGpIWjVEcFN1UzVLdlVhQ2pfaTk1YmJwZk4xVEczMFFNZG5Oeno3d19KbHltS0l2YUVkd2ZGNzExWmlUOFlQTndZUlp4Uk5uRUhFOEstSFVnMTRaTDhCdDZEa19NeXBiMmZoXzlkcjVkdFpvaDZIcGdnbFdpSjFxNWhDc3U5Y1VnWnhpS0NuR3RieldfdWw1d3dyWjFXaUJCdWhqSEVkUl9FUzdyXw",
+      "publisherUrl": "https://electronics.economictimes.indiatimes.com",
+      "publishedAtISO": "2026-12-11T06:56:55.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals electronics.economictimes.indiatimes.com",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-ac79c7e44c55cf0cea22",
+      "title": "Fatty Acid Monoethanolamide Surfactants Market Forecast to 2035, Driven by Electronics Cleaning Demand",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPamtyUGZ6Q28tNE5qLVZFbm1UbUJjUWxBaGNzVUF3eGgyRVVlbU01S2lsX3VUYnhTakxldW9oRUxCeGFaT1BXdHdvR3dZeXdqTTN3LTZPYlhvY19Ma2FPYnJIZmdPVFJkZHlsUk5wWVE1UnctLUI4ZmVUV2dMUFUyVWdaWm9kc1N3Sll5aXJBeVlPZFFsMG02UGNST0F2bmJWR0F3eUFmVWJrOEpieGROeF9ZZUMxdXM3RkRjdHhRb3VXNEdRdHN1ZzZibw",
+      "publisherUrl": "https://www.indexbox.io",
+      "publishedAtISO": "2026-12-10T16:56:10.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Fatty Acid Monoethanolamide Surfactants Market Forecast to 2035, Driven by Electronics Cleaning Demand IndexBox",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-f36807bb3669bf1c3c5c",
+      "title": "Wood-pulp surfactant maker Dot Ingredients raises $1.89M seed round",
+      "sourceName": "Dealroom",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNei01TVd0bkNmWnE5X1dvQ2gzcFJaZFlvcDZLd3F5YWxHV0piLUlyN0k1YTlSRWdXWTRKZ1kyMXdpVkNqbmR1cTYtc2dHY2pzSFhnVl95QlY0RU1HT3BvZlVMejd2UV9lZHhZTDJxbmJhVWw3Z29CV004Tk9fRmxlUGFsMEIzY1h4UHU5aFhmQ3BicmFHdFRldXhqWmZRMDZCekE",
+      "publisherUrl": "https://app.dealroom.co",
+      "publishedAtISO": "2026-12-10T16:30:19.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Wood-pulp surfactant maker Dot Ingredients raises $1.89M seed round Dealroom",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-c44b8895f348dc49eea4",
+      "title": "Dot Ingredients raises $3.5m to scale up production of surfactants",
+      "sourceName": "BusinessDesk",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVFBteFVRVERSUjRLNmcxU3RnMVFfSWdUVm1MWlFMTF9pTHV4VzRLTE9oaE9zNi0tblVwbWNnc0pBLXhISXlTOEhtVjRUS05aM2xLVGtBRGpUbzVkdUR3X2JlYVE3R0pGMlJCbmVpWVdHVjdocGVzUlRCenRDQjBCNHpobDgwa1I1WlJ4dW5pOWZUMG5Pd0huOXFzcUZlajFPV0dPcGFPNmNuV3B6RnFCMmtLcUZjbVhBU1FrNnRoQkV2NVFOOWVtNWZQaVFsbV9raDBEeE0yRE5lUQ",
+      "publisherUrl": "https://www.businessdesk.co.nz",
+      "publishedAtISO": "2026-12-10T16:04:27.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Dot Ingredients raises $3.5m to scale up production of surfactants BusinessDesk",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-cae73e05f6b70d6a16d4",
+      "title": "Aarti Surfactants files CESTAT appeal against Customs duty order",
+      "sourceName": "scanx.trade",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeTFDTHY3SW02cUdkRW5QeWg5Z1dkejJPblIxUEZtRkFPb3M5b29mZUJReVUwMnNfWkVaVlZ3ekozNkpCR2dXeDJqU1ROOWdHRGpRamV1SWJ0SjY0bWpOVFdOQzJ6VHpNMkJublg1bFpVUGFIbUUzbXBaWDloNVVXc3Bfdy0xMkZXX3N2bjZTYlBOcTVIb1l0X0ZJZC02WGxSR2h2VTBvdWEyRWl0alZnaVBXbGZxRGZvZWZXX2ZB",
+      "publisherUrl": "https://scanx.trade",
+      "publishedAtISO": "2026-12-10T13:37:32.000Z",
+      "date": "2026-12-10",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Aarti Surfactants files CESTAT appeal against Customs duty order scanx.trade",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-e2862ac5a2823d535d25",
+      "title": "Galaxy Surfactants announces first-ever 1:5 stock split; Motilal Oswal sees 17% upside - check target...",
+      "sourceName": "Moneycontrol.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUW9LT2dpYVA2WklWc3dSUjB5cEVDemdRU2ZBNzNWUjJPUFRPLXN0U24wOFgwWjNTd1lnNW9wNVNQOUpYWFFJT3VOVmV6SUN5NGN5OE44WTRnSTJhcGpPS25Oa1RiRDRUZnlJQzgwM3NBdXlWQV9SeEkzUjJVWFRHQ2g5ZUZxRjczTVZpd2tPcklMc2tpUk84WHBzYnUxUEV2QWtyVHp4UnFPRFlSR09NWGc1c2U0UUNmWFRRa2F6M0dLdUFYbnJOOHcwLUJzUHc4VHNKbV95cmRrT19qWUdwR2RRWXVkd01KM25ZM2lBSEVITXlYR2VKN1R1LVfSAYICQVVfeXFMTW5jUU1lRkM5VWN1OXJXZlE2YXJyX1RRTzV2SGdyNTU4TFBTU05BcXN3aFlIcmtHaENqdDEzVHRyWW9xTzl6aFBrTjlfTzR1OUl4Rlo0b0ltSnRKNzg1QUhmQnB2R2ZIZ3J3eGx3LVQtQ0prbzVWV2pvY3VOUWcxam9yUUZCakppUEltNDlmNHcwcWFPVTVIdkJNb1RpSjlwRVVHOFNMZXZGYm1WbEJFb3RmLUFEam5Rcm1GUFFxWndmT09kd2VHb0NNMXJxS2xZX29NMm9qNC1oS05HWTdyUHhLT1FfajNTbTQwOUUzbjRZMWZuUWxwSlpVN0tCSWpRWFZR",
+      "publisherUrl": "https://www.moneycontrol.com",
+      "publishedAtISO": "2026-12-10T11:55:56.000Z",
+      "date": "2026-12-10",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants announces first-ever 1:5 stock split; Motilal Oswal sees 17% upside - check target... Moneycontrol.com",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-2efe04b0e034df8eff7c",
+      "title": "New Inolex Sensory Enhancer Delivers Cushiony Feel and Visible Radiance",
+      "sourceName": "Cosmetics & Toiletries",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMWFQdW5GMDRWVmk3dGhudU1YZ0NuYXVKZjRPS2huNUN0THc2VWc5SDFwU0VVWElQZUxtbjZ2djdQbDZIYmlmNWhFQVlNel9vX0NOWVowRDcwMTB1MWNHLWJKNzdFaUdjcGMwbVBWeTNTY1A3akFJaHBSMXFiQ2I2LWdrQy1hSHpjQUJNb0F4bXpvOEtDbkU5WWw2OEFvQmpKZ2ZpRWZwZ2w5Vl9mY0JUNzAwU2Z2MEVRS1RKVEtRS2hPTm9XNVc3TzI1N3NFUkR2M2l3bndLd1VZQlpZZW9CZ0N2UTBZTmZpR1oxdVhWdGdiU1E4cENDdnBreHpMeXBoYXV1dWN1bw",
+      "publisherUrl": "https://www.cosmeticsandtoiletries.com",
+      "publishedAtISO": "2026-12-09T16:52:15.000Z",
+      "date": "2026-12-10",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): New Inolex Sensory Enhancer Delivers Cushiony Feel and Visible Radiance Cosmetics & Toiletries",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-d9cfcc258eaf74cd00f9",
       "title": "Nouryon Launches Three Adjuvants for Crop Protection Applications",
@@ -17,6 +129,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Launches Three Adjuvants for Crop Protection Applications Global Agriculture",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-56cb8c1eac06cd6a26a5",
+      "title": "Electronic Chemicals Market to Hit USD 62.4 Billion by 2034 as Photoresist Supply Tightens: Maximize Market Research",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2xJVHhpYzV2ZXBTcDZ0cWNpeUNOUUZ4cER5V2lGRWtJNzdLQWwycjM3Y0JUUW9YSkU0TGlLQ20zUmV6NmpkRkJUOWgzdWJfSnZ5dGxFVkpxemlHYXgwcElRWGIxNHZEMDlYd1pvbzBrWnFGMnA1Z2xNSS1Fa1R5aVI3a0lkSkpid1ZLc2NIQjZpRV9reFVaVnE3MTI",
+      "publisherUrl": "https://finance.yahoo.com",
+      "publishedAtISO": "2026-12-09T16:00:00.000Z",
+      "date": "2026-12-10",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Electronic Chemicals Market to Hit USD 62.4 Billion by 2034 as Photoresist Supply Tightens: Maximize Market Research Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -90,20 +216,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-23c68018ce9aaa0d9f18",
-      "title": "Biosurfactant maker Holiferm raises £27.7m to expand production",
-      "sourceName": "Business Matters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNVR1ZS1CM0tnZzl5ZGtkVnpnT1NtX2xzVTM3bUVLSFJ3ZWxpR2owdjhpRWIxeW5xTDcxLXJ4cUhKQmV1MHUtTTFMWjBSOWhBNVMzb3dLalM4UEVOQ0NWWFlsX011QVpwMnZOU09PZjBfWno1VUxkcUNBSXRZbmJjMmVwQzQ",
-      "publisherUrl": "https://bmmagazine.co.uk",
-      "publishedAtISO": "2026-12-08T08:34:19.000Z",
-      "date": "2026-12-08",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant maker Holiferm raises £27.7m to expand production Business Matters",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-dc0256fc79d92caebd94",
       "title": "Biosurfactant firm raises £27.7m to scale production and commercialisation",
       "sourceName": "Insider Media Ltd",
@@ -146,6 +258,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-1638ba6cb1e2bc80d0a5",
+      "title": "Holiferm Raises £27.7m to Scale Biosurfactant Production",
+      "sourceName": "Mirage News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRTeDJnZVh5YkNYaGtMTlJZbVNaVHY2cjlGcmhTdHV0U0tYSml2VXZmRG5TWGpJTkpRRHQ2a1Rxb3oxQThyamFMLWhTVS1KWHJqajkyWldHbW5jcFdrYXpkajFvZEFIMzVXZHU2c2RWSmN0RWJ4TWhSSVJFNEtsTGV0REFLVTA",
+      "publisherUrl": "https://www.miragenews.com",
+      "publishedAtISO": "2026-12-07T16:24:00.000Z",
+      "date": "2026-12-08",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Holiferm Raises £27.7m to Scale Biosurfactant Production Mirage News",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-84df9a3552ee1134313a",
       "title": "Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray",
       "sourceName": "The Manila Times",
@@ -157,20 +283,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray The Manila Times",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-aed8ee68b049bd12f114",
-      "title": "Manchester spin-out Holiferm raises £27.7m to scale biosurfactant production and commercialisation",
-      "sourceName": "The University of Manchester",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUXJjQ1owYkR4OWhJaVZlRWgtb21KRi1XQzFJUEtBRkl0MEZVNVItblRBUXUwNVQtNlNqSVJ1d0duRERIcFJMWU5mNVBDWWVGS2ZfTXp0VEI1OVMyV0k2UmV5YlUwRG5Ubl93YUhjcWNueVNvRnlvN3FQUE9tYVE0ZE1kcVZlQmxlaW9uQXZoV1JELWtZVmdyQXVEM2ZmVHRhdnhYOG8yNWNRNkFyaGJzZ0t2U1N1NENmRHEwSWpnNl8wbUhRdDVWcjdvWmZ3Z0ZVRWxj",
-      "publisherUrl": "https://www.manchester.ac.uk",
-      "publishedAtISO": "2026-12-07T12:41:00.000Z",
-      "date": "2026-12-07",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Manchester spin-out Holiferm raises £27.7m to scale biosurfactant production and commercialisation The University of Manchester",
       "verification": "feed-metadata"
     },
     {
@@ -202,20 +314,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-ad120a84c4bf3a4f2098",
-      "title": "Fujifilm puts JPY18B into photoresist R&D, begins sampling film-type polyimide for AI chip packaging",
-      "sourceName": "digitimes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd1hpTFg2R3hRbS1ZdXMzaFZTbW9zYVlQTVZLbkE0ZnNsdTdqdV9hWHBkQzJaUUd0TmEtaEdGMFE1VVpVZmVSSFEwNENIQ1E3U2JLNTRwQmpuN2RCVHBqb05FNTJUSVlEYWFLNTlybGVBZE1sWHJDMzZzaExIUF9MMnFNMF9yR0tQeVJxaE1nNUpuTUM2dTZXYVd6QWdPZw",
-      "publisherUrl": "https://www.digitimes.com",
-      "publishedAtISO": "2026-12-07T00:58:44.000Z",
-      "date": "2026-12-07",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Fujifilm puts JPY18B into photoresist R&D, begins sampling film-type polyimide for AI chip packaging digitimes",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-daa81f082f38b1848f19",
       "title": "Specialty Surfactants For Cleaning Market in Brazil: Size, Trends and Forecast to 2035",
       "sourceName": "IndexBox",
@@ -230,17 +328,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-da15edd30f0f9188b21f",
+      "id": "news-92703680c4abedb545ce",
       "title": "Kobay to sell 30pct stake in Innospec to Foxconn-linked Ennoconn for RM6mil",
-      "sourceName": "KLSE Screener",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDFBakM2UkpGdEVOSzNEQldYQ2tYWmpOVHRPMk01dGg5bjVsQ0xmejlZd3BMZUh6MDV0NGVWdXhBQWFmbDhwYW5ZR1pyeWlYUGplaUdzZ1NoUWFtSUdjdGxFV3lCZ0pQZ3JCeDBkeHotektNVzJjLWZ3REozdVBPX1FSOUJfOC1Scmp2WUpBSE1pZmZfczExUmRnNlE4V1VRRjRXYU9GOG9wRm1fc19tZzhKOVBuVndrRE9vbjNEVnhhbk0",
-      "publisherUrl": "https://www.klsescreener.com",
+      "sourceName": "NST Online",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdHdwYS0yU0xwOWJiNzcwWTVWa1ctMmExZkRmTUpNOXVSNzB0c3VFR2dwajNMU1gxRzdyTXdkZXN3eENzUFlxY1NySlFKTThJZ1F6aUs3azZtRmR5dHJVVzdJUEZzdWFEX0hLRlhTVlJlWmVmaUtZdGdFMHpaTkVMLVJTbnd1R1l6eXJKNURSRmpQZnZzRU1tNXJyajh2US10V1ZrdXpSQ1NLNmF0THU5Yko2a2RmcUxsV0xtZdIBwgFBVV95cUxPcnN5aHoyZ0ZjeU1xa0dEU3JIWmR4Mm9ZWkZEeW9uckJpSDk2c1lONlNRbVRBMENvOUxDQzNkT2RNekZZYmN2MmpoZ0ZKbWItRzV6VnZKVTkyZjl6dUszN2lPOWlPRlhfUDViZkhibUlLT0lVQlJNTnk1QUM0QTZmTVBJNmVpYzdSdFNEci14aTBwdDJzMm9MNUFoeEFrdzA4RVRibE4wRzJsVUdNZk9MX2FqYzA3dUd1R29HMGVXdXctdw",
+      "publisherUrl": "https://www.nst.com.my",
       "publishedAtISO": "2026-12-04T12:32:19.000Z",
       "date": "2026-12-04",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Kobay to sell 30pct stake in Innospec to Foxconn-linked Ennoconn for RM6mil KLSE Screener",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Kobay to sell 30pct stake in Innospec to Foxconn-linked Ennoconn for RM6mil NST Online",
       "verification": "feed-metadata"
     },
     {
@@ -342,62 +440,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-e63a3029991828457cbd",
-      "title": "Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion",
-      "sourceName": "digitimes",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa3c4YmtUeHd0eTRiZW42MXQyUGxMYjJ2NWtMU29Bc2lFZTdMbFF2R1VEMm1PQzhYeGdDV2xuYzNaSzh6bEVJRDViNks3eW0zZ2xxX0R0Y2F5V0JYdzJiQ3BfMGQzTjhwd1hpU2ZxV3JIbkZ1NGp5Mk5DUTdtR1ozMFRuaFFrVEtlamN3a0dhWFBfSGFpUURoTlR4RkhrY2xsS1paMFZkNTI",
-      "publisherUrl": "https://www.digitimes.com",
-      "publishedAtISO": "2026-12-01T05:55:22.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Sumitomo Chemical bets on AI chips with JPY50 billion photoresist expansion digitimes",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-d33e9a43171e6fb42b68",
-      "title": "Booster backs wood-pulp surfactant startup Dot Ingredients in ~$136K seed deal",
-      "sourceName": "Dealroom",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOGN4VHhlZ0lxU28zRVh3Z293R3NUY3FaemxfdVFuUEJNVHlsSl9aM2Z4a3dlNG5zRlJTMk5iMXlqRGJnQTlaSUVPSTdNSEhveEJEZVAySmVZLWkzNVhOaFE3SzFmYVI4d2Z3eS1zTjV3dGhsaWNzNXVJTUthTThpa3Nkdm85aUdGQlhCOW5FRUZxYmE3NHNDZDlOUmktdHVXVEVvQ3Q3NjJSWUVua2U4",
-      "publisherUrl": "https://app.dealroom.co",
-      "publishedAtISO": "2026-11-30T22:59:06.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Booster backs wood-pulp surfactant startup Dot Ingredients in ~$136K seed deal Dealroom",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-c1c58ae5f0bd94eb16a4",
-      "title": "Flotek deploys surfactant tech with HighPeak in Permian Basin",
-      "sourceName": "Investing.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOUMyUUR0X2JUMU5HQ0hnMnZaS1h1bzFZQW1DdnVFb2FQUXJZUXhWbTU0blA2MmFvUXlZR1VxTWZIWm1RUGtESzNzVlZCT3pDMHh3dlQ2cFpGWVF0bVZzWkJZM0xVTF9LTW5QOTJUeFAxZVJERDB2VkRTck1KbUFsTFUxdXVab09GRElDTUlpXzF3UG9scGJCQUUzbXkzbkkwb1U4OUdYbmx5cFAtdHdyZml0cWJzX0I5MlE",
-      "publisherUrl": "https://www.investing.com",
-      "publishedAtISO": "2026-11-30T21:25:51.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Flotek deploys surfactant tech with HighPeak in Permian Basin Investing.com",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-5ba8efca57d32b78ea63",
-      "title": "Chemicals maker Ashland bought for $4.7 billion",
-      "sourceName": "Axios",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53cGFxcHVRTUt1X1dfOHBvNllrQy1ueV9HVU1RVTZnMDhfR2hSNF9Ua3kzNkgzaDBPNGM3dTBFalJONjdnOVRiTHMwQmxET3hUbWY3UHBlMjBoVGtqWTlVYUUyaVJwaWRKMTJqNnoyQ2s",
-      "publisherUrl": "https://www.axios.com",
-      "publishedAtISO": "2026-11-30T14:39:52.000Z",
-      "date": "2026-11-30",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Chemicals maker Ashland bought for $4.7 billion Axios",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-01740b3445329c401f60",
       "title": "Fungi Turn Pineapple Peels and Cooking Oil Into Effective Biosurfactants",
       "sourceName": "Bioengineer.org",
@@ -482,6 +524,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-da506bddf92d262a61e2",
+      "title": "Japan’s Mitsui Chemicals buys JSR in landmark USD11.5bn deal",
+      "sourceName": "Law.asia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4wUUZWYklQSGs0VktiV0t3SDRsVEotTlM0eU54N2ZNTnpwaC00ZTdRbVVQd0VOdWd5OC1DVW1qYzdMSDJRenpMY2lJbUxWTDdwdkNUWC0zOWp4STdOTGhuSEVybTJBZlo0NkVoV051QQ",
+      "publisherUrl": "https://law.asia",
+      "publishedAtISO": "2026-11-25T08:00:00.000Z",
+      "date": "2026-11-25",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Japan’s Mitsui Chemicals buys JSR in landmark USD11.5bn deal Law.asia",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-58e2c73085f3948f4e29",
       "title": "Nouryon opens Tianjin innovation center to bring polymer product development closer to customers in China",
       "sourceName": "Yahoo Finance",
@@ -493,6 +549,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon opens Tianjin innovation center to bring polymer product development closer to customers in China Yahoo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-6e3670e5392ab47fae5f",
+      "title": "Biosurfactant innovation progressing",
+      "sourceName": "Speciality Chemicals Magazine",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SS2JrNm9ZSjB2TElHRG5ESzFyUEV2QkJtMzJSU0pfak4zenFHZDNWeEJCZ00tTlAzMVpVWU9yaVlxeGN6Ulc4Nng1ZElERVVWYmpzWWhBeHBZcS1uTl9vX2NBNmdqalIzclpUZUxMLVlwM3ZRRGw0cElLYlA",
+      "publisherUrl": "https://www.specchemonline.com",
+      "publishedAtISO": "2026-11-24T16:05:35.000Z",
+      "date": "2026-11-25",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant innovation progressing Speciality Chemicals Magazine",
       "verification": "feed-metadata"
     },
     {
@@ -535,6 +605,20 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Chemical incident reported at Lubrizol manufacturing plant in Deer Park, officials say ABC13 Houston",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-923a66ac73b858fc1fa5",
+      "title": "Traces of chlorine detected outside Lubrizol plant in Deer Park, city says",
+      "sourceName": "Click2Houston",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTVJdk44TWRiTW94aXZIeERIR2tSWkZWRzB0djU5UDNIVXpCVTE1bGVRbWloU08xMFZsX3ZCeVEyOHNTY3BSM3d3MW5CbnQwQk5idFdScFljSUNqTjN5amRDVlVyR1J0NFVwSUdxR2ZMX1BxUGY0N19EdGNwZ3pHd0R5UnQwSUdrS2gzMzdfSzBYNUJ3WnBkd0E2OWh1X0tuX1AxVXlGWVEzYzBVWkY3NTltbjNiWm1EWC1qNHNvVkNaNEdJZkhkVEhB",
+      "publisherUrl": "https://www.click2houston.com",
+      "publishedAtISO": "2026-11-24T08:00:00.000Z",
+      "date": "2026-11-24",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Traces of chlorine detected outside Lubrizol plant in Deer Park, city says Click2Houston",
       "verification": "feed-metadata"
     },
     {
@@ -613,54 +697,12 @@
       "sourceName": "scanx.trade",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb3hjcktmUTZfa3YzZ19lME5ReGxNZ0hBR3pvUGQyYVlqRHBYNmFrdmFsU1hIa0RQTGtlTHA1UlJYX245MmktWG5BMWpkSWZ4a2lTank5N3MzaThVaF9ncVhOdFZVR2xOWnozSjZ3NWNubTR5dFJpd3RTdTFXd01XTkFQN0owRHlvcFlwQzd5TEQ5VFQ5YmRUY3B0VFFfV1A2aGtDUWJfSWJFR0FmcUYzMlRHb2lkZw",
       "publisherUrl": "https://scanx.trade",
-      "publishedAtISO": "2026-11-21T12:20:45.000Z",
-      "date": "2026-11-21",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Aarti Surfactants receives customs order for ₹1.27 crore demand scanx.trade",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-715dedce1fc635d85978",
-      "title": "Aarti Surfactants Q2 Results FY27: Date and Expectations",
-      "sourceName": "Univest",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONW5sVnMyeGFYOVd2UkJXV0tqY2dnc2ZTN0RrcEt1SzJqUzQ2M1JmdTJ3NHd4aUxkc2poT09YZWs1YVZYSmQ5RVBkVkc1bmt5OThqMF8tRThqMG5PdlFIczA5OE9KZVlqZkpuRmtXLUFNY215V1AyY3VtRFhReFlrTTAxUHItUy15OHNHYQ",
-      "publisherUrl": "https://univest.in",
       "publishedAtISO": "2026-11-21T08:00:00.000Z",
       "date": "2026-11-21",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Aarti Surfactants Q2 Results FY27: Date and Expectations Univest",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-fb29fb4dcf008f3e90fe",
-      "title": "Soil Bacterium Yields Optimized Biosurfactant Production in Laboratory Testing",
-      "sourceName": "Bioengineer.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmdMb3Fad0VpbFFPWjR5aGw4b05XWjhzRm44QzdYWldfTFVYaVk3eUNfbkN2bWoyQVVfV1JCVjN6dWJieEZvY1RxbTBQNHBNNlEyTTJIeEVmNjU0dS1aa09lN2xDY3dpVzVVY2ZXWGNQSVdURTN0Y3V2QVNpdVVIR2RrbktUR0NKQ040V1VOOEY4RjRoZW5JTFFTam56ZjFwbjIzSU9B",
-      "publisherUrl": "https://bioengineer.org",
-      "publishedAtISO": "2026-11-20T08:00:00.000Z",
-      "date": "2026-11-20",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Soil Bacterium Yields Optimized Biosurfactant Production in Laboratory Testing Bioengineer.org",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-e2443461de254a662540",
-      "title": "What Are Surfactant, Agri-Chemical and Crop Protection Stocks?",
-      "sourceName": "Univest",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1VKUTFLWnl5cEpqVHdKbWNBNnZKaG1GZ0NfTzM5ZWI0aWhnbUx4aUQ0bFB1S1dNVjlUV09vb1V1X1l5M2IwWnFQdVZSTFBDOGdkOTBOXzVkSmstZHRFMERFODA0Z0YtNmVfLWIzVThuUGlBU1ZVNG5EQzc5dFlPeF9JYXB2dmhaRlJEVkJvQ0lWSWJVdVk4aWR3",
-      "publisherUrl": "https://univest.in",
-      "publishedAtISO": "2026-11-20T08:00:00.000Z",
-      "date": "2026-11-20",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): What Are Surfactant, Agri-Chemical and Crop Protection Stocks? Univest",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Aarti Surfactants receives customs order for ₹1.27 crore demand scanx.trade",
       "verification": "feed-metadata"
     },
     {
@@ -675,6 +717,20 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): China's Shengjian Technology Falls Short of Fourth Straight Limit-Up After Clarifying Its Electronic Chemicals Business Does Not Include Photoresist BigGo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-1489dc3cc4c8ba16f5b0",
+      "title": "Inolex unveils plant-based hair care ingredient for curl control and scalp comfort.",
+      "sourceName": "Personal Care Insights",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONTJHcUZTTFkzRFFCZTFMWkxUY20zWElWcHV4akRLeDBvTUhwYm82TGZURllWNE8yLWFhbEN4RjhBSGNrbk9scjJoYVZmeEVCUlFkLUl6YXVNU2JTOGtrdGp5bzNnV2IxYWl2UGVZb2NDeDdlZmtRMmRZRjVVNFZKODdHM3lTSndpNVIxbUlBbmNNUV95VTR5Mnc1RFZ5dkcwV0pMLWNvdFB6ZXNFd200THFwcmJlRXRBZHk0YzhRdVhwcDBrZVZoNg",
+      "publisherUrl": "https://www.personalcareinsights.com",
+      "publishedAtISO": "2026-11-19T08:00:00.000Z",
+      "date": "2026-11-19",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Inolex unveils plant-based hair care ingredient for curl control and scalp comfort. Personal Care Insights",
       "verification": "feed-metadata"
     },
     {
@@ -703,6 +759,20 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Improving Thermal Stability in Photoresist Lift-Off AZoM",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-fca32a5427db99f5753b",
+      "title": "Inolex Introduces ProCondition Satin for Hair Applications",
+      "sourceName": "Cosmetics & Toiletries",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWFBpMVVvTXNJQlAtNE1acjdvUU9NMVR2WjRBZ1lhZ09hNlRta1Rva3c1SEtFU2hUUDlVeWIxNUhoWnpUcWk1YkdQcl9xTmJpMFJvelBBdjNYa0VyWGc3VUx6eXhRQU4xc1FpY04tU0RXWHM2U09GaFdIZ0NiMnZYZE55RDY5OEtScGxSUGdFMGM3U3ZZaUd3am1FVnhxcTVCa0hMcDdSSXhwaUR2TEtfM2xGSVZYbEhkdFdkZVc2WlE4Mm1Da2hDRXF5N2pocVhJT2ZPRDlhY0thSEV1Z3Q4bTJqbndTN1RFbXpsLU1VNktQZw",
+      "publisherUrl": "https://www.cosmeticsandtoiletries.com",
+      "publishedAtISO": "2026-11-18T08:00:00.000Z",
+      "date": "2026-11-18",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Inolex Introduces ProCondition Satin for Hair Applications Cosmetics & Toiletries",
       "verification": "feed-metadata"
     },
     {
@@ -774,76 +844,6 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Turner Selected for Lubrizol Global Headquarters Modernization in Ohio Turner Construction Company",
       "verification": "feed-metadata"
-    },
-    {
-      "id": "news-fc243743207cfe0b1375",
-      "title": "Mitsui Chemicals invests $11.6 billion in chip materials with JSR deal",
-      "sourceName": "Manufacturing Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTmgtY05MdVQxYzR5bXdicGptSWJQdlhEQ2ZPRWlLU012c1h3UlBFYnBnWEtVOWJYMGtid0xTY195YmVCbkZSOXRVTDREQ2JaN01XY004eS1qUTdaaEp2aFlxcXFmT1NyUlZYVmh2c3M1dU1McUkwWG9IcEVkemhYUFFLMzNpQjhxRE9oM05wZnBvOVNKb2NZTENoMDJoVXh2ZFlmY055V2o1X1U",
-      "publisherUrl": "https://manufacturing-today.com",
-      "publishedAtISO": "2026-11-12T08:00:00.000Z",
-      "date": "2026-11-12",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals invests $11.6 billion in chip materials with JSR deal Manufacturing Today",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-6e8ce2ac311bcb43b6c9",
-      "title": "$11.6 bn Mitsui Chemicals–JSR deal signals global consolidation in semiconductor chemicals",
-      "sourceName": "ET Chemicals",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaHFTcWdUcE9wd2pENncwS3AtZ2Z2TDh2VXdxdFNEWHNhWVVlN0NpSlJpYVo4UGgya1JmZ2ZoOG9KOGhTYzVRU2VYQTExTFFMZ1VGaGNvbHIyM1c1SVVhU0RhMjhiZVJSY3UtZ0JZczhaZHZlZElUNUVuZWxKM2t2aGk0OHQ0X2trbUxXVk1IemZVM1d6Ni1vTlpmbjNwVFR5LWtJa1RPcGtfbnMzNU9tcTRIdW9fS09WekRkV285MGdnMmNnUzdvNHNMVVJDeS1VeF9sbU5RbHQ3NjRFZmJTemFGelJONXZVN1lhNWNtRmhEQmFDd3JtWHROZFYtc2_SAYQCQVVfeXFMTS02eDVpZzlJOUFmVTZadFI0N0stRklNY2ZvZzhWSmgyMjBKZXdrWVZXUktZY0RSMHlmTGZNSUpsR2lvOW02RkVQcDN1bmdLc0ktZ2RSWTV0NUFBSnBzbEpadlJtLVJSSGZ3TFNVN1RjSHQzX1dUQTBFQ29tVUh0dXROZnlxX29TWGdKbWs3ZnFndW4xTm9MdFJWcnF2Ukd4bW01bkk0aXhqbFRMdF8tdTVZUThuRGRLSnd1eEtUU2twUnN1cXVCVXprelRhaFJVR2diVzgzNVN3czBHUnFYU0hRbnUySlVBZVB3Z2JyS0JVWWVKNTlXUmFrTDlnRzVfSzRVSTU",
-      "publisherUrl": "https://chemicals.economictimes.indiatimes.com",
-      "publishedAtISO": "2026-11-12T08:00:00.000Z",
-      "date": "2026-11-12",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): $11.6 bn Mitsui Chemicals–JSR deal signals global consolidation in semiconductor chemicals ET Chemicals",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-21de66e85d945c637ac4",
-      "title": "Mitsui Chemicals (TSE:4183) Stock Could Be 42% Undervalued On Its JSR Deal",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTBrWkp2c0UtREFBUlpzZWNUbkZIU1ZHbjV2bXlqUC1sLXlCbXFRdGlmbWxQdERLa3duOVJTLVJLcHVEYXhpeEN2bWd4VUNtTUQwWjNPTGRGLVhRaGczWDk2cGtPT2UwcWxWNnd4MUVlcDdwSGxJN1ZyZjFNM0FnQlBGNFFxQjNsZWphWVFSOUV5dXZ6UmJKS25kQlo",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-11-11T08:00:00.000Z",
-      "date": "2026-11-11",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals (TSE:4183) Stock Could Be 42% Undervalued On Its JSR Deal Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-fda26e9d35f9577c8079",
-      "title": "Mitsui Chemicals to Acquire JSR in Record 1.84 Trillion Yen Deal",
-      "sourceName": "THE ELEC, Korea Electronics Industry Media",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JRERtdzFaLVUzYmtQb0VleWtEQm9yNGVIX1JoZUZfb1BzU01yUGNRRGlSMHZYRmF2T3JvMkE5MzZlcmdfcS1XVmdoTi1obWtZUjFBZXNzTTBDeC1iY3VaTGRFQ1VxYmM",
-      "publisherUrl": "https://www.thelec.net",
-      "publishedAtISO": "2026-11-11T08:00:00.000Z",
-      "date": "2026-11-11",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to Acquire JSR in Record 1.84 Trillion Yen Deal THE ELEC, Korea Electronics Industry Media",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-7489bd610650261f6302",
-      "title": "Mitsui Chemicals Strikes $11.6 Billion JSR Deal in Japan’s Biggest Chemical Acquisition",
-      "sourceName": "ChemAnalyst",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSFB6MlBBMXZEN2QxWEhJNGZIbGpfTkhyUXA1YTU1dGpfc1ZjSnRwTjNvSzduOE8yRmxWTWlLUVcwMEtuS0x3MEh0U01oWS1zb3RTbXloSHJvQ01rTHBCWHBocWRyemNkcDdjY3NLREcxekc4UV9EN21aZnZIQkliOE5RdXVxRWp5THBONHJKWVhZY2hBeWtnYWtuWkFYMDhzQklMVDZHNXltclQ4RWxmVTAzWkk5VEUzQ0dIWHlZV2tCbWVhOGZyajdsejNhRkVqcEFJa0g2X3htQVk",
-      "publisherUrl": "https://www.chemanalyst.com",
-      "publishedAtISO": "2026-11-11T08:00:00.000Z",
-      "date": "2026-11-11",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals Strikes $11.6 Billion JSR Deal in Japan’s Biggest Chemical Acquisition ChemAnalyst",
-      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -851,7 +851,7 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 58
+      "itemCount": 63
     },
     {
       "companyId": "kci",
@@ -863,7 +863,7 @@
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 76
+      "itemCount": 80
     }
   ],
   "errors": []
