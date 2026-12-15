@@ -1,22 +1,64 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-14T10:24:21.287Z",
-  "updatedAtISO": "2026-12-14T10:24:21.287Z",
-  "lastSuccessfulAtISO": "2026-12-14T10:24:21.287Z",
+  "attemptedAtISO": "2026-12-15T16:21:43.490Z",
+  "updatedAtISO": "2026-12-15T16:21:43.490Z",
+  "lastSuccessfulAtISO": "2026-12-15T16:21:43.490Z",
   "status": "ready",
   "items": [
     {
-      "id": "news-03a29a8c17a66c36900a",
-      "title": "Bio-Based Surfactants For Detergents Market in Canada: Size, Trends and Forecast to 2035",
+      "id": "news-1eb192d514cc505b5f5c",
+      "title": "Surfactant Shell Market Growth to 2035 Supported by Demand for Mild, Bio-Based Personal Care Ingredients - News and Statistics",
       "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcUhYdnNjMkFaYnVMSmpTT0Nudnplaktma0FJazVOLWFTbHFmWklacnlONHM3UzUzZHc0SHdXRjI4MmxHblNFX0dkdEkyX2d4bkJ0VldFWEg4OE5kQVpHdlZLOGZJTXU5NGdqVEgtRGlLMUI5S25OaEFIb3NuNzhQSFM1dUd6aUtVRjllQnVBbDR3ODYtVThwTHByWHJkMnVwRzEwTVB4bGtqN1hkZ1I3MXoxbm5NV1ZOVm5MaW91dllJZw",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOGpqMmRMMEJ3T2lDTzFuSTFvaTliLXRpUGJkSk9XNFdJX09rczFyclN5MjBUa0pHa0ZuM3ZIMWdVTzN1SUpGNnZuck9oMmgyVFRubTRjbkh0TkMyU0pmRG5aQmc0S0NsZnNIZDFqVHROT1ZCaTZjQkxIdWZRY0g2S2R0eVNQbUJWMTM4cEhwZXBGaFRIMFZaRXBqRVhubFZhRUtfZlNRNXFReHhXT3ExMF9tOVlEZUhvbllFUkhQWFlEXzFlcXRvNXFYcEZXLUFPT2N0TThPQUlQWTQwQVhLS2pjaXpBZw",
       "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-13T18:27:37.000Z",
+      "publishedAtISO": "2026-12-15T12:51:07.000Z",
+      "date": "2026-12-15",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Surfactant Shell Market Growth to 2035 Supported by Demand for Mild, Bio-Based Personal Care Ingredients - News and Statistics IndexBox",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-a8aa18a20768f3836aa9",
+      "title": "Photoresist shortage and new restrictions raise supply risks for China",
+      "sourceName": "Sourceability",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlF2eWc4UUg4Y0NPNWNiYjcxRDNTUFFSOFlyZk55LXp6eXFHcm03dEh0TGZuZlBqMWVuWlpJYzN0TURCUkRJWW1hM0lKY29XZDlqZUN6S3RvWlpMSE9UTHo4VllBRnRVSXZETXdQRjhXYWZwVjRSbFZDTkkzbWtVbkw5VndfcmFZbEg2b2F1YW9BSENpakt4bkowWC1zRzRrbl9F",
+      "publisherUrl": "https://sourceability.com",
+      "publishedAtISO": "2026-12-14T23:23:23.000Z",
+      "date": "2026-12-15",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Photoresist shortage and new restrictions raise supply risks for China Sourceability",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-061300fab9463d7dcfec",
+      "title": "Nouryon earns EcoVadis Gold rating and CDP B scores for climate change and water security",
+      "sourceName": "GlobeNewswire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPZjlmMy1sSmszempNYURUZ25aa2N4WV9ZXzhXcnNWSzMzRjNGTUlnUzZkUHlHdTNIbHlMT1FBRlZvRHRqV21Rc1FUQUtLWE9CMHF2Rmo2YUpjQldkZzZTYUgyc2pfay12YlU4anlpeFliNDE0STJJMWJYMC16b3JZVUM4cXhheFJ4dVFmcEJVRUpaLTRuaTFLeHFqb0hnMEhHLUVUdEVibDR1M3VNYXRUZFUxXzI3by1Zb3pVMThGUGVKcVB3OWlfYzE5a3FudGJjTE9sX3Z4UnBkb3RTclBKRGJQYVBvOUF2ZkhNTnhmN2lyOXc",
+      "publisherUrl": "https://www.globenewswire.com",
+      "publishedAtISO": "2026-12-14T15:00:00.000Z",
+      "date": "2026-12-15",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon earns EcoVadis Gold rating and CDP B scores for climate change and water security GlobeNewswire",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-0b2781e56f104071ee37",
+      "title": "Nonionic And Anionic Surfactant Blends Market in Mexico: Size, Trends and Forecast to 2035",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeVFhSGk3bGx4ajhjVWdQNl96RXYyQV9JeE1MU0dhU1F6VTBwa01PVGlFU1pTb1FMUVhMczJzUmpPZTJRYkxoZVd5NXgtd1BQbVliTUhmWGhhLTF3TXBXZU1lbmp2ZWtQRU1lVW9jOWNqQmxTTWN3b212ZnlqWmN2MWNlUjA1LTJrMzlpLXg1cEhGTWdvY01URGY3VjZJSXFmVFJmNDFUdWlGa095aDcxMnhOVThuSndhcUZuUDVTUTlNSUxp",
+      "publisherUrl": "https://www.indexbox.io",
+      "publishedAtISO": "2026-12-14T13:58:02.000Z",
       "date": "2026-12-14",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Bio-Based Surfactants For Detergents Market in Canada: Size, Trends and Forecast to 2035 IndexBox",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nonionic And Anionic Surfactant Blends Market in Mexico: Size, Trends and Forecast to 2035 IndexBox",
       "verification": "feed-metadata"
     },
     {
@@ -62,6 +104,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-ceb3c15ec8243c224ef6",
+      "title": "Bio-Based Surfactants For Detergents Market in Italy: Size, Trends and Forecast to 2035",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXpEV045WjNVbWtBVFFPd0FjZ29ack9lbEFMTjJIS29vSXBmenFFSk95ek5Uc280N0dNcUxZTVVYR0xhSmxwelBkUUZkdWRqeFhuUDVtZFE2THhaYmxaU1NMZzBxZkx6RjNYMzhtNzNEN2JlQ0ZHTElGNlpyUXZnN21VX2lGNGwtdk5VcW13SEQ0d196cUFZQnhxOVRKelVScG1FS1h6cWUzYjM3eWtQMTVsRmItR2U2SDFWSURDUDk",
+      "publisherUrl": "https://www.indexbox.io",
+      "publishedAtISO": "2026-12-13T08:00:00.000Z",
+      "date": "2026-12-13",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Bio-Based Surfactants For Detergents Market in Italy: Size, Trends and Forecast to 2035 IndexBox",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-ed0f19f1a919ca7d6c85",
       "title": "Amphoteric Surfactants For Cleaning Market To 2035: Mildness Demand Supports Forward Growth - News and Statistics",
       "sourceName": "IndexBox",
@@ -73,20 +129,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Amphoteric Surfactants For Cleaning Market To 2035: Mildness Demand Supports Forward Growth - News and Statistics IndexBox",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-7d2a06dfebc16cd7851d",
-      "title": "Biosurfactants Market To 2035: Green Detergent Mandates Drive Forward Growth - News and Statistics",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUy13YlE2V2lqdXVCSGY5Rk9Rd2hhVWNvREd4UnNmbTNLYjBxbVNNNV9laVJZQUIyS0F1OFZVNFhUM1BoMS1Uak5LRURlOWJ6cmxuOG10Y1UxelJDd2tQWXI0SUxrLUp4MU1qLUNiT3lwbF9jQXVFeHEzemNkbUZxWEtyV2xtRWswZmNZdGl6ZGR3b2ZUbERxSzMtMzNNTkVJa0pOTnJQT0F0THEwWEJzYUdHN2Ribzl6Tm1QWjliQkR1OHBGZWc",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-12T23:06:24.000Z",
-      "date": "2026-12-13",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactants Market To 2035: Green Detergent Mandates Drive Forward Growth - News and Statistics IndexBox",
       "verification": "feed-metadata"
     },
     {
@@ -104,20 +146,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-c9f5a495559d9d3c62e8",
-      "title": "One Polish Treatment Plant Removed Most Measured Wastewater Surfactants",
-      "sourceName": "Bioengineer.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUjVEaGRxbWRLQldCV3NYLTlUa3NPRWFsa2NpalAtejUtclBneGFQMlNzUjBpUGc3OGlUOEIyNkRlQlJqbG5VUFhDUlpDWjdaLXFsd0t0NDhwb1BVT0RnaFU4Y1RHT0tNdjhDdXZxNEs2akRGWjM2d3kyNGhwRWJ3RHBHRU95UXVISmRrWVlKYXZidGx3Wm5pQW0xZXg",
-      "publisherUrl": "https://bioengineer.org",
-      "publishedAtISO": "2026-12-12T00:43:41.000Z",
-      "date": "2026-12-12",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): One Polish Treatment Plant Removed Most Measured Wastewater Surfactants Bioengineer.org",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-d6856c059db48e2a8649",
       "title": "Surfactant co-assembly regulates the absorption and transport of agrochemicals",
       "sourceName": "EurekAlert!",
@@ -129,6 +157,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Surfactant co-assembly regulates the absorption and transport of agrochemicals EurekAlert!",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-bb8cd877afb6dc2c5e1a",
+      "title": "Stepan Company Stock Price Forecast. Should You Buy SCL?",
+      "sourceName": "StockInvest.us",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JcHI3QXlkbl9YTzl1VmVMTS1LMEVHUDhhNDl3blBQWTBiQlVSc2ZsLU9vVG9aVnFKcUpNQy1UOHhGazFTbEJz",
+      "publisherUrl": "https://stockinvest.us",
+      "publishedAtISO": "2026-12-11T22:53:17.000Z",
+      "date": "2026-12-12",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company Stock Price Forecast. Should You Buy SCL? StockInvest.us",
       "verification": "feed-metadata"
     },
     {
@@ -171,6 +213,62 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Quadrise (LSE:QED) Slumps After Nouryon Lets Its Emulsifier Deal Lapse Kalkine Media",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-cc0348b476ee372c6104",
+      "title": "Surfactants In Oil Production: Early Results From Permian & Montney",
+      "sourceName": "Enverus",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX3FnRENsTHg5a1ZpYWxzbEI5b2dhajBGMWg1ZW1MMTdRS3NYcncwMk55UnJKYzdMczZlNng3eUtyRHU2VVFFWU5fZzF6VFhXbmVUcGtaMXQ5VDc1N2hJUHdpQTVnOENCN0QzNWFSdVA4akZhUDdZRlUyV0lnVEZqczQyRGFoLVZod0ZEclNkZHZkeUFia2NsYWExU1BKRVhrSWFrbEMzTE1CZw",
+      "publisherUrl": "https://www.enverus.com",
+      "publishedAtISO": "2026-12-11T14:00:00.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Surfactants In Oil Production: Early Results From Permian & Montney Enverus",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-2d02493578e528ef0691",
+      "title": "Shilpa Pharma Mulls To Produce Semiconductor Chemicals For Fujifilm",
+      "sourceName": "Electronics For You BUSINESS",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRV8tUUthX0YwNnMtSTc2M1dzSlRqYm5ORlJaMENWZXhDSVJXNExJV0Q2UDFSY2NhSjRKM3dOaUVLNk1uckNwdko2UmJIOURhenQzdXlCMjFNc2w4ODctSDN3Wk0ydF9JVm5KcklrMk5PYW5TVi1ORDFBQWh1TllmMlprQ3NRdXhJc3hfR0w1eWFOcXNwZFB2MlAydnJ5RjRVSE81N3JWY2o0aU4weGd1RzZKaUR2N1k",
+      "publisherUrl": "https://www.electronicsforyou.biz",
+      "publishedAtISO": "2026-12-11T13:04:50.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Shilpa Pharma Mulls To Produce Semiconductor Chemicals For Fujifilm Electronics For You BUSINESS",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-2ba243c29f4318fe0604",
+      "title": "Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals",
+      "sourceName": "electronics.economictimes.indiatimes.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObHY5cHR5SnNtVC1ybGFQaE1yMm9TTkZia2tpUmNWVUhYOUpYZWkxSXN5dmd5Uk9Za0pEMVVDVmtYLVQ2UURoNWpJdmJzZGFzSnlfZTYxRmJJSW9TSFJEdFhrckxCSGg3SXJpY200VU8ybVR1OTR3YnN0cTZJRnVudm84blVVUlJMa2JrY0UyamNmbnpXMzRHRGJCTFBZbi1sYm0yV1IyQ1ZwRDRMTUNjMGw1blpOTE45b3pEU01OWi1DRHdnWFRzWUFtYlJRVWx1aXFmTGZIckhIRFRtN0QyUXZlMFQzSndqcWZJRk1na2xaa18zMzVz0gH8AUFVX3lxTE1QZ0NhVEQxMDdSN0pZemR1Tkw1Q3RzcUhyekZDMDJUaDM2WnZ0YldkS3ZXWUV5dnd6eHJzLUl0STNDWW1Ya1BBY2RzaTI3Q2tiQ0F0TDJpRGpIWjVEcFN1UzVLdlVhQ2pfaTk1YmJwZk4xVEczMFFNZG5Oeno3d19KbHltS0l2YUVkd2ZGNzExWmlUOFlQTndZUlp4Uk5uRUhFOEstSFVnMTRaTDhCdDZEa19NeXBiMmZoXzlkcjVkdFpvaDZIcGdnbFdpSjFxNWhDc3U5Y1VnWnhpS0NuR3RieldfdWw1d3dyWjFXaUJCdWhqSEVkUl9FUzdyXw",
+      "publisherUrl": "https://electronics.economictimes.indiatimes.com",
+      "publishedAtISO": "2026-12-11T09:09:04.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals electronics.economictimes.indiatimes.com",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-986953eb113eaa3d6ffa",
+      "title": "One Rock-backed Kensing buys Evonik's amphoteric surfactants unit",
+      "sourceName": "PEI Private Equity",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3JtOVVvdW9fR3U1TC0wUzRrejliRjRneFVNd19mMGNEanA0NEdBTjFlcmdMRmVpS2g1aUhEbzdPeGFqUG1aaE5NbFlpU0JMNGlickpXb1RNQndLbXpWUTRacmhwUHowc2Z2b3RiOGg4eWZvT3JJdW8wQkZITEpVZzVOOGpndnNGYnNOM1BzSXZ5RU5PMTVKTkwzVWxaY2FFM0xUSU5WUFNzejhB",
+      "publisherUrl": "https://www.privateequityinternational.com",
+      "publishedAtISO": "2026-12-11T08:00:00.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): One Rock-backed Kensing buys Evonik's amphoteric surfactants unit PEI Private Equity",
       "verification": "feed-metadata"
     },
     {
@@ -230,20 +328,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-bb8cd877afb6dc2c5e1a",
-      "title": "Stepan Company Stock Price Forecast. Should You Buy SCL?",
-      "sourceName": "StockInvest.us",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JcHI3QXlkbl9YTzl1VmVMTS1LMEVHUDhhNDl3blBQWTBiQlVSc2ZsLU9vVG9aVnFKcUpNQy1UOHhGazFTbEJz",
-      "publisherUrl": "https://stockinvest.us",
-      "publishedAtISO": "2026-12-10T08:00:00.000Z",
-      "date": "2026-12-10",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company Stock Price Forecast. Should You Buy SCL? StockInvest.us",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-2efe04b0e034df8eff7c",
       "title": "New Inolex Sensory Enhancer Delivers Cushiony Feel and Visible Radiance",
       "sourceName": "Cosmetics & Toiletries",
@@ -269,6 +353,20 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Electronic Chemicals Market to Hit USD 62.4 Billion by 2034 as Photoresist Supply Tightens: Maximize Market Research Yahoo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-e01e211a6242873cf02c",
+      "title": "Innospec Inc. (IOSP) Stock Forecasts",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOFhOM2lzdDBOLXZlMEc1YUI4Y1BxMDRHTi12Z0pKaVczNXc4SWt1dlNTS0ZvRmpvS1FVWUhZRGpYbFVHZExlbDNCZHFIYjhzVWM1LVFGMllXODJiWHhtVmxneE5HelNIR1hCbUJEcHFfS0c4dXRPQWliZG5KUHh0Nk5GNWV5UWtzVGp3X1VxWQ",
+      "publisherUrl": "https://finance.yahoo.com",
+      "publishedAtISO": "2026-12-09T08:00:00.000Z",
+      "date": "2026-12-09",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Forecasts Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -300,20 +398,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-dc0256fc79d92caebd94",
-      "title": "Biosurfactant firm raises £27.7m to scale production and commercialisation",
-      "sourceName": "Insider Media Ltd",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHp4QXExczhzVDAwNFV4WHBGcVl0ZGZ5UkFWc3VRemx5YmtRRU5JSnE5b0t1SF9DT3FWZEV2SUFnQzNCVFlCQUs3SzJvc0JGLWJRZ0p0QWRlekV6WXI5LVFGR0FJTjhhMGtHTVkyZHRQWTdWVE5yQ1FnVUxzN2Mybnlja0ZkUEQwdFdDRk9TVWZHQlZBOFdpR0VIT1h1VnVTbHRtOFphRzliQnhReEdZMl8wT1VTVGRJZ3c",
-      "publisherUrl": "https://www.insidermedia.com",
-      "publishedAtISO": "2026-12-08T08:21:47.000Z",
-      "date": "2026-12-08",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant firm raises £27.7m to scale production and commercialisation Insider Media Ltd",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-85f55535a90caf4c58ea",
       "title": "Innospec (IOSP) Stock May Trade At A Discount On Cash Flow",
       "sourceName": "Yahoo Finance",
@@ -342,20 +426,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-1638ba6cb1e2bc80d0a5",
-      "title": "Holiferm Raises £27.7m to Scale Biosurfactant Production",
-      "sourceName": "Mirage News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSnRTeDJnZVh5YkNYaGtMTlJZbVNaVHY2cjlGcmhTdHV0U0tYSml2VXZmRG5TWGpJTkpRRHQ2a1Rxb3oxQThyamFMLWhTVS1KWHJqajkyWldHbW5jcFdrYXpkajFvZEFIMzVXZHU2c2RWSmN0RWJ4TWhSSVJFNEtsTGV0REFLVTA",
-      "publisherUrl": "https://www.miragenews.com",
-      "publishedAtISO": "2026-12-07T16:24:00.000Z",
-      "date": "2026-12-08",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Holiferm Raises £27.7m to Scale Biosurfactant Production Mirage News",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-5da323efe09c636aafa1",
       "title": "Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray",
       "sourceName": "Yahoo Finance UK",
@@ -367,6 +437,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray Yahoo Finance UK",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-b5cf00a45c8dcc2f31a2",
+      "title": "Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray",
+      "sourceName": "GlobeNewswire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOeGhjVlpMNHN0WkwxbWM3NHBFU0s5cUhSa0UyQUpqY1FiUXU0UnRncEhJNDA2VWRsbEZWU2RCbWJFdEU4SW5OcHRmSnBDWHVvcFppSHNxYWxySkVVOV9aMGlsMXlPdFFPQlNRWVpfSm5qZWk5UWxRcHlCTU9ZbjBxcUpSQXBubXNUMEdnbDVhbk13bFQtOEx0STZkNUdvRWhJbDUwSXBFcEJsbGZVeWk3MV9rOUVJTWJiRjVTVERicV9MTTNfQ0VNTzUyUUR4MFRuR0RJX1RqSEEzMmU1Z25zdGVMVm1lc1NEc245czFhTm03bk9ZT2hyQ01maXQzWDlWekVtTnZYdjd5OTM4",
+      "publisherUrl": "https://www.globenewswire.com",
+      "publishedAtISO": "2026-12-07T14:00:00.000Z",
+      "date": "2026-12-07",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray GlobeNewswire",
       "verification": "feed-metadata"
     },
     {
@@ -412,20 +496,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-92e2daed35fd57e66111",
-      "title": "Nonionic Surfactant: Types, CMC and Lab Use",
-      "sourceName": "CASRAI",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xaXNfLXF6V2lpWWZOVnVNT1dfVk5Yb2g0TWh6ZU5aVkdyZHNURmg4VnZYT2sxcWNScC1NRXd5czNRUEJCaW45eVM2ZUVuUXFNdHZvQWJmSVE",
-      "publisherUrl": "https://casrai.org",
-      "publishedAtISO": "2026-12-03T15:29:28.000Z",
-      "date": "2026-12-04",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nonionic Surfactant: Types, CMC and Lab Use CASRAI",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-7001f6d1f44ff76ec652",
       "title": "An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome",
       "sourceName": "Nature",
@@ -451,48 +521,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Why Is Innospec (IOSP) Down 1.7% Since Last Earnings Report? Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-161c9c21aed6f26f670f",
-      "title": "Innospec: SGS validation strengthens evidence behind Octamar™ fuel-efficiency benefits",
-      "sourceName": "Manifold Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmdFelNILTJ6VG41TUlLeUdJelZzNEJaWUdLaS1teGhFWHBrbkhTNHRqNjVRSF9oV28yTlg0dXg3TWdFOURONHlRNU5FcHFDMTdyYkFSd0ZON3YyNGlORGRORTZKQ2pFWGNhT21tNjU4N2diSTI5cXppRDNjZlVyN3BfZDEyM2hORTV4QlpyR0lYSUp6cmM2LUVGOXRqV2tSbnl1bERqZGxnV1lSeVNULUtIR1R0cnJKeFZ5NQ",
-      "publisherUrl": "https://www.manifoldtimes.com",
-      "publishedAtISO": "2026-12-03T04:46:13.000Z",
-      "date": "2026-12-03",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec: SGS validation strengthens evidence behind Octamar™ fuel-efficiency benefits Manifold Times",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-5ba8efca57d32b78ea63",
-      "title": "Chemicals maker Ashland bought for $4.7 billion",
-      "sourceName": "Axios",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53cGFxcHVRTUt1X1dfOHBvNllrQy1ueV9HVU1RVTZnMDhfR2hSNF9Ua3kzNkgzaDBPNGM3dTBFalJONjdnOVRiTHMwQmxET3hUbWY3UHBlMjBoVGtqWTlVYUUyaVJwaWRKMTJqNnoyQ2s",
-      "publisherUrl": "https://www.axios.com",
-      "publishedAtISO": "2026-11-30T14:39:52.000Z",
-      "date": "2026-11-30",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Chemicals maker Ashland bought for $4.7 billion Axios",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-01740b3445329c401f60",
-      "title": "Fungi Turn Pineapple Peels and Cooking Oil Into Effective Biosurfactants",
-      "sourceName": "Bioengineer.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ1NjMVhkYlduTWNEa3dUSnpwLTNCa3BObDJQRWF2UkRrYVVyTTRva3hDcHg5MUF2MW8xd3M1cUI0SEJaVzFGWTQweFBPVU9ISDRxclcxR0huLVJYRTA1VXNrMGNOdU1BNl9uUHZGQ3F0ckpCelpMV1pqZEtYTTRHM05CZ18yeDluSlEtYkZGR3ZkMVlMaVdlQVZyMjhOdw",
-      "publisherUrl": "https://bioengineer.org",
-      "publishedAtISO": "2026-11-30T12:35:58.000Z",
-      "date": "2026-11-30",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Fungi Turn Pineapple Peels and Cooking Oil Into Effective Biosurfactants Bioengineer.org",
       "verification": "feed-metadata"
     },
     {
@@ -524,6 +552,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-5ba8efca57d32b78ea63",
+      "title": "Chemicals maker Ashland bought for $4.7 billion",
+      "sourceName": "Axios",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53cGFxcHVRTUt1X1dfOHBvNllrQy1ueV9HVU1RVTZnMDhfR2hSNF9Ua3kzNkgzaDBPNGM3dTBFalJONjdnOVRiTHMwQmxET3hUbWY3UHBlMjBoVGtqWTlVYUUyaVJwaWRKMTJqNnoyQ2s",
+      "publisherUrl": "https://www.axios.com",
+      "publishedAtISO": "2026-11-30T08:00:00.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Chemicals maker Ashland bought for $4.7 billion Axios",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-45692386e6dcc5c2dc72",
       "title": "Swiss chemical maker Clariant acquires Ashland for $4.7bn",
       "sourceName": "SWI swissinfo.ch",
@@ -543,7 +585,7 @@
       "sourceName": "THE ELEC, Korea Electronics Industry Media",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HWmFaLXVpNmF4NDVjWGZPQ0s2cUI3cElyX3NrQVd4NW9aaEtDTk9zajQ2akhmM0tiS19Jd252UVV4SWVjYVJSaEIybEVPbWs2d0x0MXZGd182NmVWSXBfcE13dnBBek0",
       "publisherUrl": "https://www.thelec.net",
-      "publishedAtISO": "2026-11-29T11:38:51.000Z",
+      "publishedAtISO": "2026-11-29T08:00:00.000Z",
       "date": "2026-11-29",
       "companyIds": [
         "ncchem"
@@ -622,20 +664,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-923a66ac73b858fc1fa5",
-      "title": "Traces of chlorine detected outside Lubrizol plant in Deer Park, city says",
-      "sourceName": "Click2Houston",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTVJdk44TWRiTW94aXZIeERIR2tSWkZWRzB0djU5UDNIVXpCVTE1bGVRbWloU08xMFZsX3ZCeVEyOHNTY3BSM3d3MW5CbnQwQk5idFdScFljSUNqTjN5amRDVlVyR1J0NFVwSUdxR2ZMX1BxUGY0N19EdGNwZ3pHd0R5UnQwSUdrS2gzMzdfSzBYNUJ3WnBkd0E2OWh1X0tuX1AxVXlGWVEzYzBVWkY3NTltbjNiWm1EWC1qNHNvVkNaNEdJZkhkVEhB",
-      "publisherUrl": "https://www.click2houston.com",
-      "publishedAtISO": "2026-11-24T08:00:00.000Z",
-      "date": "2026-11-24",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Traces of chlorine detected outside Lubrizol plant in Deer Park, city says Click2Houston",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-8e82173a5f5f994bb998",
       "title": "Chemical incident reported at Lubrizol manufacturing plant in Deer Park, officials say",
       "sourceName": "ABC13 Houston",
@@ -650,17 +678,31 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-43fd6cfd3e6df4837ff3",
-      "title": "Clariant confirms interest in acquiring personal care rival Ashland",
-      "sourceName": "Personal Care Insights",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSGxVbWRCa1I3dUlvUHRMRm5OQ3ZfOFBsak82ZkZMWkQ1T3g4MkxiaTVRWTdnTDJIXzVWc0FXcDRJbVNScmFhMnZHX1Z2NFZxbWFjR21PU19xN2pFN1hlMTg4TE8xR0NQMEYyb3FNZVBUbEo0MHlqTG5ib21nMVZ2Q2VOMW1NMmhR",
-      "publisherUrl": "https://www.personalcareinsights.com",
+      "id": "news-923a66ac73b858fc1fa5",
+      "title": "Traces of chlorine detected outside Lubrizol plant in Deer Park, city says",
+      "sourceName": "Click2Houston",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTVJdk44TWRiTW94aXZIeERIR2tSWkZWRzB0djU5UDNIVXpCVTE1bGVRbWloU08xMFZsX3ZCeVEyOHNTY3BSM3d3MW5CbnQwQk5idFdScFljSUNqTjN5amRDVlVyR1J0NFVwSUdxR2ZMX1BxUGY0N19EdGNwZ3pHd0R5UnQwSUdrS2gzMzdfSzBYNUJ3WnBkd0E2OWh1X0tuX1AxVXlGWVEzYzBVWkY3NTltbjNiWm1EWC1qNHNvVkNaNEdJZkhkVEhB",
+      "publisherUrl": "https://www.click2houston.com",
       "publishedAtISO": "2026-11-24T08:00:00.000Z",
       "date": "2026-11-24",
       "companyIds": [
         "kci"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant confirms interest in acquiring personal care rival Ashland Personal Care Insights",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Traces of chlorine detected outside Lubrizol plant in Deer Park, city says Click2Houston",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-fadbd34e1a6bbe8b7a06",
+      "title": "Normal operations resume after 'process upset' at Lubrizol Deer Park",
+      "sourceName": "FOX 26 Houston",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVF9XdUxXcnNyYkIyU2JYU3FyZGR5WF9vLW9XOUUtMFpUblNDd0V1MHh2M3NoM1ZjWG5HRGppRVhGMDBDN3FvQkZsdzcwMTJ1ZnllbkljYVpOU1Q1VmtNZFZsV2NsY0dxMW5lMmg0RkNDbHlfZEJrUV9XYzFOemRHdA",
+      "publisherUrl": "https://www.fox26houston.com",
+      "publishedAtISO": "2026-11-24T08:00:00.000Z",
+      "date": "2026-11-24",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Normal operations resume after 'process upset' at Lubrizol Deer Park FOX 26 Houston",
       "verification": "feed-metadata"
     },
     {
@@ -675,6 +717,20 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Chlorine detected outside Lubrizol facility in Deer Park; officials say no threat KHOU",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-072663f6ad389bdeb416",
+      "title": "UPDATE: Lubrizol Deer Park resumes normal operations following chemical incident",
+      "sourceName": "Baytown Sun",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcmlrSVNiNGo4RnBoeXpTZlJYS1RINUlFaHB4ZlEydFFkN05HczlTRlZBY3FjZkdQVE1Ua3kwZlRyNG81Ml94LUJfeFFBbVZhUHF4SHF6V2FwazFaWm1IWnNPX0FrOENBQ3RFMEZmcTM4RXk0N3o5cThkSEVDZDE1UkRyeFZ0YVFqOTNPdXVjTmREMjlkc3NwLVZoM3VyYXktcE9ZZFhYTm8tdnJRSTJLR2NjY1hTcnRrcGVCWlZIV2FrRnlDVUJtVFZZQWRkTmNHWS03bVRSRE9PTzFzMlFsYkhDTlZzM2VWSy1kTkxOOA",
+      "publisherUrl": "https://baytownsun.com",
+      "publishedAtISO": "2026-11-24T08:00:00.000Z",
+      "date": "2026-11-24",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): UPDATE: Lubrizol Deer Park resumes normal operations following chemical incident Baytown Sun",
       "verification": "feed-metadata"
     },
     {
@@ -703,6 +759,20 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland Bloomberg.com",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-1ed66d2860e858b60234",
+      "title": "Boone Health opens bigger primary care clinic in Ashland",
+      "sourceName": "KOMU 8",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRmZtM29FX19DOUlLVU1xT1o4R1FYSm9qUGMtQk1oTVRRLTcyQ1FDTjFMR3FXcE1vMFYtdndRQTZDc3dUWTVPLVVFUE5QcHRfUVZaWVJRZjV6clRsRktSdE0tUERLVlJNT1BaN1pIdG1iV21Da3pSaTZMRjRNNkVLOEZFd0FBYUhSMW5wVDJmbGlOMTRFMXNHZk02MnYwa0hmVnhBd01HWHpQTHZpQUhVR2xoVWZPY3dyWjcyUHVybVlQYzVpMjEwaGtVOGtXQzRmSTR3VQ",
+      "publisherUrl": "https://www.komu.com",
+      "publishedAtISO": "2026-11-19T08:00:00.000Z",
+      "date": "2026-11-19",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Boone Health opens bigger primary care clinic in Ashland KOMU 8",
       "verification": "feed-metadata"
     },
     {
@@ -774,76 +844,6 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals MarketWatch",
       "verification": "feed-metadata"
-    },
-    {
-      "id": "news-4c774ab782acc29e1282",
-      "title": "Lubrizol Corp. H₂S Release",
-      "sourceName": "ArcGIS StoryMaps",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYXFWTW5RUnN2LXFKT0h4T0F1UVg5Sy12eHE1UmxoUnVzMDJFZ0dtd0N6THB1ZmZFYm4xXzBNN0xLMTA5NWYwaGx1a2VrOTlHWDBfR2YzcTg3VkVpTDVKN0JCSUJ4bVVrbTVDZ2pfb3NfWnJrcWNlY25rOUV6QXd6MU5oWVptcHFIZW1KTklGcjF1WWdJaW84",
-      "publisherUrl": "https://storymaps.arcgis.com",
-      "publishedAtISO": "2026-11-13T08:00:00.000Z",
-      "date": "2026-11-13",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Lubrizol Corp. H₂S Release ArcGIS StoryMaps",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-af80bf9971cbd328ca28",
-      "title": "Turner Selected for Lubrizol Global Headquarters Modernization in Ohio",
-      "sourceName": "Turner Construction Company",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZWZJNDBkQmFlUllUN3oyVU9OY3ZGWV96NTZjY3JQeHpyUTFaV0EwTUFzck1rMXY3R3UtcFI2ZnQyUTdmbkxQMG5id045a0xOUUJpSXQ0V2Q3Ulc5ZmJ3b04zQThfbTlmTWNkeGp1MG9qWTZwaFUwLTFHT2JhMXVVN3FfMDhYcWp5ZEJlRmxPRHdSNjRxN0J3eE1HVjh3QW55OXd0M1BuT2lwUG81RW1IZV91RUc",
-      "publisherUrl": "https://www.turnerconstruction.com",
-      "publishedAtISO": "2026-11-13T08:00:00.000Z",
-      "date": "2026-11-13",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Turner Selected for Lubrizol Global Headquarters Modernization in Ohio Turner Construction Company",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-fc243743207cfe0b1375",
-      "title": "Mitsui Chemicals invests $11.6 billion in chip materials with JSR deal",
-      "sourceName": "Manufacturing Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTmgtY05MdVQxYzR5bXdicGptSWJQdlhEQ2ZPRWlLU012c1h3UlBFYnBnWEtVOWJYMGtid0xTY195YmVCbkZSOXRVTDREQ2JaN01XY004eS1qUTdaaEp2aFlxcXFmT1NyUlZYVmh2c3M1dU1McUkwWG9IcEVkemhYUFFLMzNpQjhxRE9oM05wZnBvOVNKb2NZTENoMDJoVXh2ZFlmY055V2o1X1U",
-      "publisherUrl": "https://manufacturing-today.com",
-      "publishedAtISO": "2026-11-12T08:00:00.000Z",
-      "date": "2026-11-12",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals invests $11.6 billion in chip materials with JSR deal Manufacturing Today",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-6e8ce2ac311bcb43b6c9",
-      "title": "$11.6 bn Mitsui Chemicals–JSR deal signals global consolidation in semiconductor chemicals",
-      "sourceName": "ET Chemicals",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQaHFTcWdUcE9wd2pENncwS3AtZ2Z2TDh2VXdxdFNEWHNhWVVlN0NpSlJpYVo4UGgya1JmZ2ZoOG9KOGhTYzVRU2VYQTExTFFMZ1VGaGNvbHIyM1c1SVVhU0RhMjhiZVJSY3UtZ0JZczhaZHZlZElUNUVuZWxKM2t2aGk0OHQ0X2trbUxXVk1IemZVM1d6Ni1vTlpmbjNwVFR5LWtJa1RPcGtfbnMzNU9tcTRIdW9fS09WekRkV285MGdnMmNnUzdvNHNMVVJDeS1VeF9sbU5RbHQ3NjRFZmJTemFGelJONXZVN1lhNWNtRmhEQmFDd3JtWHROZFYtc2_SAYQCQVVfeXFMTS02eDVpZzlJOUFmVTZadFI0N0stRklNY2ZvZzhWSmgyMjBKZXdrWVZXUktZY0RSMHlmTGZNSUpsR2lvOW02RkVQcDN1bmdLc0ktZ2RSWTV0NUFBSnBzbEpadlJtLVJSSGZ3TFNVN1RjSHQzX1dUQTBFQ29tVUh0dXROZnlxX29TWGdKbWs3ZnFndW4xTm9MdFJWcnF2Ukd4bW01bkk0aXhqbFRMdF8tdTVZUThuRGRLSnd1eEtUU2twUnN1cXVCVXprelRhaFJVR2diVzgzNVN3czBHUnFYU0hRbnUySlVBZVB3Z2JyS0JVWWVKNTlXUmFrTDlnRzVfSzRVSTU",
-      "publisherUrl": "https://chemicals.economictimes.indiatimes.com",
-      "publishedAtISO": "2026-11-12T08:00:00.000Z",
-      "date": "2026-11-12",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): $11.6 bn Mitsui Chemicals–JSR deal signals global consolidation in semiconductor chemicals ET Chemicals",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-21de66e85d945c637ac4",
-      "title": "Mitsui Chemicals (TSE:4183) Stock Could Be 42% Undervalued On Its JSR Deal",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTBrWkp2c0UtREFBUlpzZWNUbkZIU1ZHbjV2bXlqUC1sLXlCbXFRdGlmbWxQdERLa3duOVJTLVJLcHVEYXhpeEN2bWd4VUNtTUQwWjNPTGRGLVhRaGczWDk2cGtPT2UwcWxWNnd4MUVlcDdwSGxJN1ZyZjFNM0FnQlBGNFFxQjNsZWphWVFSOUV5dXZ6UmJKS25kQlo",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-11-11T08:00:00.000Z",
-      "date": "2026-11-11",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals (TSE:4183) Stock Could Be 42% Undervalued On Its JSR Deal Yahoo Finance",
-      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -851,7 +851,7 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 53
+      "itemCount": 54
     },
     {
       "companyId": "kci",
@@ -863,7 +863,7 @@
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 73
+      "itemCount": 76
     }
   ],
   "errors": []
