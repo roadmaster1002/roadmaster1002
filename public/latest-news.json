@@ -1,10 +1,52 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-15T16:21:43.490Z",
-  "updatedAtISO": "2026-12-15T16:21:43.490Z",
-  "lastSuccessfulAtISO": "2026-12-15T16:21:43.490Z",
+  "attemptedAtISO": "2026-12-16T10:02:58.572Z",
+  "updatedAtISO": "2026-12-16T10:02:58.572Z",
+  "lastSuccessfulAtISO": "2026-12-16T10:02:58.572Z",
   "status": "ready",
   "items": [
+    {
+      "id": "news-e92e61f2b589da3abe59",
+      "title": "Nouryon Earns EcoVadis Gold Rating and CDP B Ratings for Sustainability",
+      "sourceName": "Chemical Industry Digest",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT05vUFBsVWZPV1M5N2JieTJsaElhcEZEYjczNGozYWpfQklsdlczMlNmX0F5ckswZmVsOWJZckFIME1oalVROW9ZSVpmbjZzYVIyV2RZdVdqNGJPaU93VFRkTFBqQnlxUUtPekhJWTNwQjJhVVNlYUJvY0J6cWtMMXNncTU3RENXU2JlZ3o4TzRlOHFVVTY0R1h5dEZuUQ",
+      "publisherUrl": "https://chemindigest.com",
+      "publishedAtISO": "2026-12-16T06:33:33.000Z",
+      "date": "2026-12-16",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Earns EcoVadis Gold Rating and CDP B Ratings for Sustainability Chemical Industry Digest",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-28014c35b29e05815522",
+      "title": "Photoresist Materials Positive Tone Market Advances Toward 2035 as Semiconductor Investment and EUV Adoption Lift Demand",
+      "sourceName": "IndexBox",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbm1YUTI5dWlOSmNIRThDRlBHZGtuQ3ZseHpHdzNjOGw0OERWcFVXWW5XdUZMcjZrSjNMemJFQ3puMUhfbkp2ck0wbVMwSUZEME9SQWJJX0Ruem1uSTU2aGdkeDNnU2tDSUZtb3BYWWVzOFFQMEdzUzF3dmEzTVpEa0UycU1GdVNSU25MOXJ2Z1g5WEViYTVxVkhtd282cVZma3dzR3ZzbnkwME91MUVUdEdISnp0dmxybVZSbkE5RUR2SDNPaVZqU1g2ZV9HX2VmMkFIemp1UmlIWFJ1ZVVJdENxTFY",
+      "publisherUrl": "https://www.indexbox.io",
+      "publishedAtISO": "2026-12-16T03:06:07.000Z",
+      "date": "2026-12-16",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Photoresist Materials Positive Tone Market Advances Toward 2035 as Semiconductor Investment and EUV Adoption Lift Demand IndexBox",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-8907567d17061ce6808a",
+      "title": "Innospec schedules Q3 2026 earnings release for November 3",
+      "sourceName": "scanx.trade",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUjNXR3ZfdHlwTy1MSWczUm92VkFVWVNoRk94MzR5MTl4X1NZRnBLLXFpdlo2OU5iNFlwbWVQSEE1Wkd3V1pjekZYWXdCZW1jUTI4ME51QlNrTVlpSUZvN3NiRldtaGpjMWZvdFpxamFGRmg4MV9jNEtrWTR0SU9ETFFaTnBHaDBrVFRlWDBlamlpUWRQaEJjdUJ2by1LNmpHWE8wU1lTZ0Y3cFpyMEFTaQ",
+      "publisherUrl": "https://scanx.trade",
+      "publishedAtISO": "2026-12-15T20:48:06.000Z",
+      "date": "2026-12-16",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec schedules Q3 2026 earnings release for November 3 scanx.trade",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-1eb192d514cc505b5f5c",
       "title": "Surfactant Shell Market Growth to 2035 Supported by Demand for Mild, Bio-Based Personal Care Ingredients - News and Statistics",
@@ -104,34 +146,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-ceb3c15ec8243c224ef6",
-      "title": "Bio-Based Surfactants For Detergents Market in Italy: Size, Trends and Forecast to 2035",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMXpEV045WjNVbWtBVFFPd0FjZ29ack9lbEFMTjJIS29vSXBmenFFSk95ek5Uc280N0dNcUxZTVVYR0xhSmxwelBkUUZkdWRqeFhuUDVtZFE2THhaYmxaU1NMZzBxZkx6RjNYMzhtNzNEN2JlQ0ZHTElGNlpyUXZnN21VX2lGNGwtdk5VcW13SEQ0d196cUFZQnhxOVRKelVScG1FS1h6cWUzYjM3eWtQMTVsRmItR2U2SDFWSURDUDk",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-13T08:00:00.000Z",
-      "date": "2026-12-13",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Bio-Based Surfactants For Detergents Market in Italy: Size, Trends and Forecast to 2035 IndexBox",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-ed0f19f1a919ca7d6c85",
-      "title": "Amphoteric Surfactants For Cleaning Market To 2035: Mildness Demand Supports Forward Growth - News and Statistics",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUVJGNmlhNGlTUHcxYTQ3UW9sUXJYY0J0ZHQxREgtcWtCUzZWV2theFV3RDJCaFd1dU5lOExiZVFES1dxeFZzYlFncGozRDZpSUpUeGx0TXVtLVBES2NQMDgtTHFkRnNvRTFNcUNHR1pMODRtbWFyaHFmRjVaWGFFVHdIcDhobE1EcjJxOGRZeFFHSWtrbmU2NW40UklQMTNWUTVubmN6REtsZHhCZlRUbVJrdDlXSk1HRmE4TVE4MkllT1JWOEVOX0JPNFZmZEEzTHZuTC1WM3pwOGU2Y0dZdW5jQ041QW9UQ19J",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-12T23:11:07.000Z",
-      "date": "2026-12-13",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Amphoteric Surfactants For Cleaning Market To 2035: Mildness Demand Supports Forward Growth - News and Statistics IndexBox",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-76840defa0971e7f9249",
       "title": "Nouryon: no collective bargaining agreement: Nouryon will submit a final offer",
       "sourceName": "De Unie",
@@ -143,6 +157,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon: no collective bargaining agreement: Nouryon will submit a final offer De Unie",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-c9f5a495559d9d3c62e8",
+      "title": "One Polish Treatment Plant Removed Most Measured Wastewater Surfactants",
+      "sourceName": "Bioengineer.org",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUjVEaGRxbWRLQldCV3NYLTlUa3NPRWFsa2NpalAtejUtclBneGFQMlNzUjBpUGc3OGlUOEIyNkRlQlJqbG5VUFhDUlpDWjdaLXFsd0t0NDhwb1BVT0RnaFU4Y1RHT0tNdjhDdXZxNEs2akRGWjM2d3kyNGhwRWJ3RHBHRU95UXVISmRrWVlKYXZidGx3Wm5pQW0xZXg",
+      "publisherUrl": "https://bioengineer.org",
+      "publishedAtISO": "2026-12-12T00:43:41.000Z",
+      "date": "2026-12-12",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): One Polish Treatment Plant Removed Most Measured Wastewater Surfactants Bioengineer.org",
       "verification": "feed-metadata"
     },
     {
@@ -171,20 +199,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company Stock Price Forecast. Should You Buy SCL? StockInvest.us",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-4efd645f454209ad6a0e",
-      "title": "In Wheat, Anionic Surfactant Aided Model Pesticide Entry With Less Retention",
-      "sourceName": "Bioengineer.org",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVVBnOEhhNTRfbXo5RWd5WThZMFBLcVk4YTFnVG45MzJFUFhlUXdGcUc0UFdJRUZoNVpiQnFjU3NvazVKd2FMT3BNS1JjbU1hX0xRQmFEbHlTTm9YWnEtNVdPVlpXcXBON0Q5YVlBeHhMQWpMbjMwS0NXdXM3N3JkdTNxWTZpWVNlSUM4MkdtYTNkWC1xd1NiM1lnYmxZcDBzdnc",
-      "publisherUrl": "https://bioengineer.org",
-      "publishedAtISO": "2026-12-11T22:33:41.000Z",
-      "date": "2026-12-12",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): In Wheat, Anionic Surfactant Aided Model Pesticide Entry With Less Retention Bioengineer.org",
       "verification": "feed-metadata"
     },
     {
@@ -426,20 +440,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-5da323efe09c636aafa1",
-      "title": "Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray",
-      "sourceName": "Yahoo Finance UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVUhVSnl4TlJnNTJvNVRCbnQ2Wjh4Wm1tSDRIenUyazRSMjNZVHcyMldNam9mLTJXMmNPTlhNME1DWEJUeldhdTNWU05CX3hUTWJQMm80am1WZS02MzNWTV9pSURWTm9TUGQ1ME1IdnRpVm5Dc2YtRHBiRmQtb2wxendFYUc1MEctUTg0TGpyQVhyUm8",
-      "publisherUrl": "https://uk.finance.yahoo.com",
-      "publishedAtISO": "2026-12-07T14:00:00.000Z",
-      "date": "2026-12-07",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray Yahoo Finance UK",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-b5cf00a45c8dcc2f31a2",
       "title": "Nouryon launches three agriculture spray additives to help growers get more from every crop protection spray",
       "sourceName": "GlobeNewswire",
@@ -496,20 +496,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-7001f6d1f44ff76ec652",
-      "title": "An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome",
-      "sourceName": "Nature",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xNEtacXdXbGE3QzllN1FyM3RCTDJMZGM1R0FIRGRDcUx3X1lDT29jSWRKbW1YM0o0QjdkQmRndVF5R0taMkRVazI0SkpzbUd1ZXYycFAxbWkxYWhIcW1B",
-      "publisherUrl": "https://www.nature.com",
-      "publishedAtISO": "2026-12-03T09:25:35.000Z",
-      "date": "2026-12-03",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome Nature",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-1d1ef584e4897a9cf571",
       "title": "Why Is Innospec (IOSP) Down 1.7% Since Last Earnings Report?",
       "sourceName": "Yahoo Finance",
@@ -521,6 +507,34 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Why Is Innospec (IOSP) Down 1.7% Since Last Earnings Report? Yahoo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-7001f6d1f44ff76ec652",
+      "title": "An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome",
+      "sourceName": "Nature",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xNEtacXdXbGE3QzllN1FyM3RCTDJMZGM1R0FIRGRDcUx3X1lDT29jSWRKbW1YM0o0QjdkQmRndVF5R0taMkRVazI0SkpzbUd1ZXYycFAxbWkxYWhIcW1B",
+      "publisherUrl": "https://www.nature.com",
+      "publishedAtISO": "2026-12-03T08:00:00.000Z",
+      "date": "2026-12-03",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): An early lung ultrasound score predicts the need for surfactant retreatment and long-term outcomes in neonatal respiratory distress syndrome Nature",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-161c9c21aed6f26f670f",
+      "title": "Innospec: SGS validation strengthens evidence behind Octamar™ fuel-efficiency benefits",
+      "sourceName": "Manifold Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmdFelNILTJ6VG41TUlLeUdJelZzNEJaWUdLaS1teGhFWHBrbkhTNHRqNjVRSF9oV28yTlg0dXg3TWdFOURONHlRNU5FcHFDMTdyYkFSd0ZON3YyNGlORGRORTZKQ2pFWGNhT21tNjU4N2diSTI5cXppRDNjZlVyN3BfZDEyM2hORTV4QlpyR0lYSUp6cmM2LUVGOXRqV2tSbnl1bERqZGxnV1lSeVNULUtIR1R0cnJKeFZ5NQ",
+      "publisherUrl": "https://www.manifoldtimes.com",
+      "publishedAtISO": "2026-12-03T08:00:00.000Z",
+      "date": "2026-12-03",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec: SGS validation strengthens evidence behind Octamar™ fuel-efficiency benefits Manifold Times",
       "verification": "feed-metadata"
     },
     {
@@ -549,6 +563,34 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Clariant to buy US specialty chemicals maker Ashland for $4.7B Manufacturing Dive",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-8dbefcd8d5b4b5ae25b5",
+      "title": "Ashland agrees to $4.7B acquisition with Swiss chemical company",
+      "sourceName": "Delaware Business Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pT2lDX3pzX2ZoRTJHdDIyRXpIdHNvT29qYVVZTHNjeEprZ2RSMkVWNDhoN2FzOGU1ZlV6aXBfdmpOS3hYTm5FWDBMenZXRXAycng3M0l3dFRFTDBvMHI5VEtGZGR3QW95UzZHdUgwamFrVmEzbmFB",
+      "publisherUrl": "https://delawarebusinesstimes.com",
+      "publishedAtISO": "2026-11-30T08:00:00.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Ashland agrees to $4.7B acquisition with Swiss chemical company Delaware Business Times",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-d9899d485fed6d67d1ba",
+      "title": "Breaking News: Clariant to acquire Ashland for US$4.7B in specialty ingredients shakeup.",
+      "sourceName": "Personal Care Insights",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNODJubXR3UVVpRVRZMHNRQjhvMG11dFFvckFPRkx4VFJTeEozSU9Fa29lblR6bHg4TDBXaWstX0hNTEh4bmx3YjVJVVp5Rk1OYTlPMWViM2FsUUNCeHItSzlzMFdnTVVlb1YyU194cGY2V0pOclJJTjVzdUktMWtyR1N5N3JEMmNPVEpVSjhOTHBHTXc",
+      "publisherUrl": "https://www.personalcareinsights.com",
+      "publishedAtISO": "2026-11-30T08:00:00.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Breaking News: Clariant to acquire Ashland for US$4.7B in specialty ingredients shakeup. Personal Care Insights",
       "verification": "feed-metadata"
     },
     {
@@ -605,20 +647,6 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Kao: K27 targets record profit, led by cosmetics and semiconductor chemicals, with rising dividends TradingView",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-21992c08bb050e0622b1",
-      "title": "Christmas care packages are prepared for shipment at Ashland VFW Post 1067.",
-      "sourceName": "Ashland County Pictures",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1dmS3lNaUJUSTRBNFhsdzFadWFUNDZzNl9TZTVBczZvaTE1Z1Q4SENzQzRiWFdSNWliaE1Yc3dDdnZVZlAyVkRlYlE0RnVZYXE4Z2drX080azhtU3AxX2VZNTRpbTJIZUtpM2I5aVVva0E0bVdIclVWRHpLZFlHWXFSWlM4WTFTZFM4b2dGTGtRellYQk5jVEtwUzFFTFZ2c2F4MkZyekpYN2FEb1E",
-      "publisherUrl": "https://ashlandcountypictures.com",
-      "publishedAtISO": "2026-11-26T08:00:00.000Z",
-      "date": "2026-11-26",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Christmas care packages are prepared for shipment at Ashland VFW Post 1067. Ashland County Pictures",
       "verification": "feed-metadata"
     },
     {
@@ -816,34 +844,6 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): JSR's operating profit more than doubles on chip materials as Crown Bioscience sale falls through Tokyo Brief",
       "verification": "feed-metadata"
-    },
-    {
-      "id": "news-161a4fdaa43359b4534e",
-      "title": "JIC Exits JSR Stake with Over ¥900 Billion Gain; Mitsui Chemicals Takes Over at ¥1.84 Trillion",
-      "sourceName": "BigGo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9leWhoa0s2Z0l3SElFTWR0N3AyMzNTSEoyY2gzazEzMkFrM3VTTjRnRUxWNFRWQmNrZnptblhCYUt1ZW8wX2k4Q3h2T3ZfRVF3NUYtMUR1ckZRU1NWVlA2eWlDaFl1VGFjRzdua3hPVTl2VG9Ra2c",
-      "publisherUrl": "https://finance.biggo.com",
-      "publishedAtISO": "2026-11-16T08:00:00.000Z",
-      "date": "2026-11-16",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): JIC Exits JSR Stake with Over ¥900 Billion Gain; Mitsui Chemicals Takes Over at ¥1.84 Trillion BigGo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-c08d069abe9fde2abbc1",
-      "title": "Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals",
-      "sourceName": "MarketWatch",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNlZNVm9PZzBpbmpibU5OVDhYcUJlMGpPdTJHbkhHaURkOW5ZUy1XOXJPb3pQRERxRGdFX0JsUTNhVm4xeWhRZkVlaW9ITjRvbmdHY2w2T181ZGtGaGtTNDcyVG14c29xX0h4alJoUDRSQ0tKZ2J1eE9qZklKdW8yV1lNdFlBcUdOVWZ3R1lMWXpJcmtqX2FvaExLU0dNN2tFcWJVOVJUbWRsNFRGM29ydHlWUExsRUVySjc4Z1ZfRHNDOEFPOTJyQ2FRTDRjVmdwVkZhNFFSVWxkaWN4V09KUkJDTDFQRDNfVW9pSzNEdXlsQQ",
-      "publisherUrl": "https://www.marketwatch.com",
-      "publishedAtISO": "2026-11-16T08:00:00.000Z",
-      "date": "2026-11-16",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Yomiuri: JIC Expects Capital Gain of Over 900 Billion Yen from Sale of JSR Shares to Mitsui Chemicals MarketWatch",
-      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -863,7 +863,7 @@
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 76
+      "itemCount": 75
     }
   ],
   "errors": []
