@@ -1,22 +1,50 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-21T01:46:35.709Z",
-  "updatedAtISO": "2026-12-21T01:46:35.709Z",
-  "lastSuccessfulAtISO": "2026-12-21T01:46:35.709Z",
+  "attemptedAtISO": "2026-12-22T03:39:22.856Z",
+  "updatedAtISO": "2026-12-22T03:39:22.856Z",
+  "lastSuccessfulAtISO": "2026-12-22T03:39:22.856Z",
   "status": "ready",
   "items": [
     {
-      "id": "news-d9534dff047c3e45c154",
-      "title": "Phosphate Ester Surfactant Compounds Market Outlook to 2035",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdUI1QWZyT2tYMzdrWkMzVl93UkM4bEhrUnlNMjlnYzRHS3JuRlh0UlRGcEVXb1ZNdzV1UWxuY21odnkzdTNaUURyN19KMzJmUjlHSjRvV0tQR0toODBqUGttMTZYR21IZTFjLTdJejE1djBOT2pnZEF0aS13QTczZ1FQVmhUWnJFWFJfbDVGX2pOVms",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-20T21:31:20.000Z",
+      "id": "news-33d3a13683facac42d1f",
+      "title": "Innospec: 3 Key Takeaways for Long-Term Investors",
+      "sourceName": "Nasdaq",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcVpDMkY4LWR5alhqdlNFRENNdXdYRUlnaWtZNzN6SDJYYkwtUEh4YVg5Vk9lR3R2cXZYWWNPcHNHMlVVUnJ0aGdsNEo3eFowZmIwZlp0QmVZdU1XVmhjRy1NRG5CTXlvcG1DTmt1alM1OHJRd250Tmp3UDk1WkNOQ2F3",
+      "publisherUrl": "https://www.nasdaq.com",
+      "publishedAtISO": "2026-12-22T00:50:00.000Z",
+      "date": "2026-12-22",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec: 3 Key Takeaways for Long-Term Investors Nasdaq",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-a0525b8572a7e75f87d9",
+      "title": "Nouryon boosts chromatography media production capacity in Sweden",
+      "sourceName": "ChemEngOnline",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOW5xaEtSeHJPQ1VDd1JjbGl6SlV4WGRjTVliYjZldC00dEx5R0czTWVmS2RpdW9rdjZQV0c0QUROb1RKX1lVNWtsTTJUcTdBSThhRjNnRy1KdkNpYk45X282OE1DWEE2aVFtc1ZuU0lta20wdmNSLWYtSmhBT0RyM1dHZDM3dDNmUWJrYTlVN1hwTklZNnAyQU12Wi0",
+      "publisherUrl": "https://www.chemengonline.com",
+      "publishedAtISO": "2026-12-21T16:10:38.000Z",
+      "date": "2026-12-22",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon boosts chromatography media production capacity in Sweden ChemEngOnline",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-3038aafb2d397bf20c8c",
+      "title": "Nouryon Expands Kromasil Production Capacity by 20% to Capitalize on Rising GLP-1 and Insulin Demand",
+      "sourceName": "ChemAnalyst",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONW1yTTFLZE82ZGNOU04zUjBxUFNic2tyaEdHOXo4SElrNmVfMzltUHgwRW13NVVkS0IxbEF1Uzl4b0pMcjBNcFNsNURqdEROWXlYUzRjY2NzTktsdm85clcybW1JWWo0cms0V3NIV3E4TE1sVHZjRC1vdnlKU0VKU0JSUGhhakh1czFpcVdrX3ktQ3M2eTZkbWJkVkxpT0xjZldzUTdLVDB5QnpCZk90WklSOGhxZ1BDM2ZGVTZjc3I",
+      "publisherUrl": "https://www.chemanalyst.com",
+      "publishedAtISO": "2026-12-21T13:22:53.000Z",
       "date": "2026-12-21",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Phosphate Ester Surfactant Compounds Market Outlook to 2035 IndexBox",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Expands Kromasil Production Capacity by 20% to Capitalize on Rising GLP-1 and Insulin Demand ChemAnalyst",
       "verification": "feed-metadata"
     },
     {
@@ -76,6 +104,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-bb8cd877afb6dc2c5e1a",
+      "title": "Stepan Company Stock Price Forecast. Should You Buy SCL?",
+      "sourceName": "StockInvest.us",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5JcHI3QXlkbl9YTzl1VmVMTS1LMEVHUDhhNDl3blBQWTBiQlVSc2ZsLU9vVG9aVnFKcUpNQy1UOHhGazFTbEJz",
+      "publisherUrl": "https://stockinvest.us",
+      "publishedAtISO": "2026-12-18T22:45:17.000Z",
+      "date": "2026-12-19",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company Stock Price Forecast. Should You Buy SCL? StockInvest.us",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-a6d1b9177b2f7f267d45",
       "title": "How do surfactants help soaps and detergents remove oily dirt from fabrics and other surfaces?",
       "sourceName": "Britannica",
@@ -118,31 +160,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-5dc1e7e5c452142616a6",
+      "id": "news-4ecfe7bf21d3c845e141",
       "title": "Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s",
-      "sourceName": "Yahoo Finance UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXdmVWVodUozNXhXYklZelhfZU1HektCVklHSWM1a0hxR0dic0cxd2RKc0VqYTRhdTA5b1Bjd3BXc3I3Yk9SNDJHVlZiSS16QkVCb0pKT0Rra29RR1dnZkdKaTBVVUY3YWRWQTFtQXNJeXBKR2M5QTFLRWFveXNuQy0wU0ZldWhtbXZFMURyaTNEM3F4eDIyeXNn",
-      "publisherUrl": "https://uk.finance.yahoo.com",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHlaYXl0MUk5a3dGaFpqZ09oZV9xSUMyMGJBel9NWlgydVMwZ3B0NjFiZFdUMjZpZzFJakpOTWQ1Z3FpQWpXeXhoMzRHNUs0VDN4TG5jVUVXRkRyY2RDSXNvb3ktcnhIXy1ULTZra3U3WGstUTJVc3dfT0VBaFp0Q3pfOTI4LWRfOWZUX1FWeU1LSWt0dTRxbk9RTnBkM25hZzg5Rk5EUWxVUQ",
+      "publisherUrl": "https://finance.yahoo.com",
       "publishedAtISO": "2026-12-18T14:00:00.000Z",
       "date": "2026-12-18",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s Yahoo Finance UK",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-158a82e08b9b0b2948c2",
-      "title": "Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s",
-      "sourceName": "GlobeNewswire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPN2NfTHh4bVdxdzRVZ0FURm9ndTdRbUgwWEctSmhEcXBrOS1wVHBsSG9pSnpRQjlqU2VqWnhQRnNGTy1yR3NCT0d1N1REQ3dHcEx6SV8xMUlzVV9nSVdVNUVaNXBsNTlGcGludmlJNVcwaTQ5SkhVZmVaR2lVM1FQTEV3LXh4d01iOGs4ZzU5emZWN3ZRZ0ZuTjI1T1QtS2VsLWNRVWNaTks1aUQ3MUE3TGhUVUtVVnpkelRiMURPNlRUbWV4NXlXMlV5MFhmX1N5OW83Wmtyc1JvSHZHaUlnSlFEX0NnZHp4TW13RjY4eUloa1gyZmlJaXBEZXI4eVF0eXlzYzlTeHowUzFmd0kxX0pkclA5X1c1c2s4cFZHS09XRmFkSXVyODlkdFJzdGo0S3F4Rm5xZVlwZXJDTnk5OE5VZm4",
-      "publisherUrl": "https://www.globenewswire.com",
-      "publishedAtISO": "2026-12-18T14:00:00.000Z",
-      "date": "2026-12-18",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s GlobeNewswire",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -328,20 +356,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-0f27e2e3d68a21a048b0",
-      "title": "Low Foam Surfactants Market in Spain: Size, Trends and Forecast to 2035",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMmxRRXlfSkZRTVlNNmoxQ2Rfdzc4YlMxY0ZoRi1GOHYwV2JPd3FtQ29VTzZBR1R0RGZxbXRGMXY1MmpJSk8xUHh0QXpVN1VYdlFYNjFYWVRxbHUxSzBlY3lUV2ltdlFLZkJDUjJsSnlQNkk0UnBUaWsxcDNCZlpiU01VdTFkYVNnZ0kyUUNGdURhQ1N3b0FFb2lqblZxblc3SUkzY3ZsTE13RW8",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-14T08:00:00.000Z",
-      "date": "2026-12-14",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Low Foam Surfactants Market in Spain: Size, Trends and Forecast to 2035 IndexBox",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-11fa861eb5eb36196bf9",
       "title": "Low Foam Surfactants Market in Russia: Size, Trends and Forecast to 2035",
       "sourceName": "IndexBox",
@@ -356,26 +370,12 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-97b964f25f2252cd1ec6",
-      "title": "Low Foam Surfactants Market in South Korea: Size, Trends and Forecast to 2035",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ2dTTXEyb1lsaDVVckVGNGV5WURxWVduWUxzRVVMaWRvaVdIN015SEtOVjZ3cXVQUll6SG9EQ2VXZXpHX1V2R3ZDNk5MQ2tIdnFXWWcydXcxZ2t6Y2t6SEpQV1NSd3B6ckdfX2M0Q0tZVHFRcFo4WDBXZDJOVDMxT2M1NEZXZVhIZFZKYm1keGV6cS10TXJuN2U0WnN0MktjZHpOTjNYX0V2aTNkeFl2cWd5UQ",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-13T08:00:00.000Z",
-      "date": "2026-12-13",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Low Foam Surfactants Market in South Korea: Size, Trends and Forecast to 2035 IndexBox",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-76840defa0971e7f9249",
       "title": "Nouryon: no collective bargaining agreement: Nouryon will submit a final offer",
       "sourceName": "De Unie",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONklKRk1SZ3E4alVuakZGbVYtaVFodThOcVE1Y1ZVZTc4MGs2a184MDUyZFdNdHIxeTVtVlB4dlVCOFFyalR5cUpxQjdzVjkwN2N4bE1mSW1YbGppS3JMaG9hc0ZiUjFVQ1MtWnMtOHdFWFJRaENVem44dVJFd3RuUklVVWQyTEFlZV9ab0RTcG8xWGtXOG96M1l6ZWlONXBqeFN3cmwwQm1BeHUwbVpobTdZSXRRQTZUVkZSVERYclZVcGdGN2J1U0NkbTNkUE40WElYRUQwZkNWc3dKOUoxU2t1TUlycDZNZWc",
       "publisherUrl": "https://www.unie.nl",
-      "publishedAtISO": "2026-12-12T11:03:45.000Z",
+      "publishedAtISO": "2026-12-12T11:08:14.000Z",
       "date": "2026-12-12",
       "companyIds": [
         "verdant"
@@ -423,6 +423,20 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Shilpa Pharma Mulls To Produce Semiconductor Chemicals For Fujifilm Electronics For You BUSINESS",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-ab8000990dd7264a91a8",
+      "title": "Ashland daycare worker sentenced to probation for child abuse charges",
+      "sourceName": "WOWT",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWnUxbE1hczlGemdfS0lGamN1ZDE1T3BZRmtfaHRjOWV6YW84eTRhVU5EeXdoc2c3c1o3dmJKUVVxeXAxdVM5NENqMklRbGpPTVJ3RU9Hd3loTU5Ib01QZ0ZXZDFqSkRLRlZEZ29kUkNXOTZJX2FYTWh4NXFDOG5VTk1SSUw4b044N2FDNGJfWG1tLXlDNHNCa2VHVdIBrwFBVV95cUxPU1VzZlRYeHl5bkp3U2s5VE9DR2NhZDVtRTI2LVZKZWVCeWMtc3RsTmZTSlNWemVIeXJ0VGszWkJPRHJUSlBoR0hFNkp2WHQ0cHltWXdUNVhZaWJHSGxFZzNlQ0dzbFFnb1pxYWVWdzJqcGVZNHdaNUJRcFBSeXc1ZFpEYTRLbU5WakVXYkZkZ1ZCaVNjNTZpeXNmNC0zRHEtS096dnZPRmwzREJnVVU4",
+      "publisherUrl": "https://www.wowt.com",
+      "publishedAtISO": "2026-12-11T08:00:00.000Z",
+      "date": "2026-12-11",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Ashland daycare worker sentenced to probation for child abuse charges WOWT",
       "verification": "feed-metadata"
     },
     {
@@ -487,7 +501,7 @@
       "sourceName": "Moneycontrol.com",
       "sourceUrl": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUW9LT2dpYVA2WklWc3dSUjB5cEVDemdRU2ZBNzNWUjJPUFRPLXN0U24wOFgwWjNTd1lnNW9wNVNQOUpYWFFJT3VOVmV6SUN5NGN5OE44WTRnSTJhcGpPS25Oa1RiRDRUZnlJQzgwM3NBdXlWQV9SeEkzUjJVWFRHQ2g5ZUZxRjczTVZpd2tPcklMc2tpUk84WHBzYnUxUEV2QWtyVHp4UnFPRFlSR09NWGc1c2U0UUNmWFRRa2F6M0dLdUFYbnJOOHcwLUJzUHc4VHNKbV95cmRrT19qWUdwR2RRWXVkd01KM25ZM2lBSEVITXlYR2VKN1R1LVfSAYICQVVfeXFMTW5jUU1lRkM5VWN1OXJXZlE2YXJyX1RRTzV2SGdyNTU4TFBTU05BcXN3aFlIcmtHaENqdDEzVHRyWW9xTzl6aFBrTjlfTzR1OUl4Rlo0b0ltSnRKNzg1QUhmQnB2R2ZIZ3J3eGx3LVQtQ0prbzVWV2pvY3VOUWcxam9yUUZCakppUEltNDlmNHcwcWFPVTVIdkJNb1RpSjlwRVVHOFNMZXZGYm1WbEJFb3RmLUFEam5Rcm1GUFFxWndmT09kd2VHb0NNMXJxS2xZX29NMm9qNC1oS05HWTdyUHhLT1FfajNTbTQwOUUzbjRZMWZuUWxwSlpVN0tCSWpRWFZR",
       "publisherUrl": "https://www.moneycontrol.com",
-      "publishedAtISO": "2026-12-10T11:55:56.000Z",
+      "publishedAtISO": "2026-12-10T08:00:00.000Z",
       "date": "2026-12-10",
       "companyIds": [
         "verdant"
@@ -535,20 +549,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Launches Three Adjuvants for Crop Protection Applications Global Agriculture",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-833a4405e6b71c094d31",
-      "title": "Clariant to buy US chemicals maker Ashland in $4.7 billion deal",
-      "sourceName": "Manufacturing Today",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFg4MmNBVzhvUFhDSlBsemRuRlk1LW0xODJIU1BFMnlwV0tGaUpGV3N4UDJ0Y25nSHhVcFNqRDZLNWNvVVV0UWE4Y3NtcjhmdW1Nd25FWERTOEg4dUlVakZvM0pXWXQxSjM2SnpFUzdlaVJaTDY3SmZGZGNjYmo5Sl95Q3pwdEFoM3pNNTVXMTdYOEFfVnAzSXptZThZOXhxUHc",
-      "publisherUrl": "https://manufacturing-today.com",
-      "publishedAtISO": "2026-12-04T13:58:56.000Z",
-      "date": "2026-12-04",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant to buy US chemicals maker Ashland in $4.7 billion deal Manufacturing Today",
       "verification": "feed-metadata"
     },
     {
@@ -851,7 +851,7 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 58
+      "itemCount": 60
     },
     {
       "companyId": "kci",
