@@ -1,10 +1,122 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-23T03:01:37.112Z",
-  "updatedAtISO": "2026-12-23T03:01:37.112Z",
-  "lastSuccessfulAtISO": "2026-12-23T03:01:37.112Z",
+  "attemptedAtISO": "2026-12-24T02:59:34.012Z",
+  "updatedAtISO": "2026-12-24T02:59:34.012Z",
+  "lastSuccessfulAtISO": "2026-12-24T02:59:34.012Z",
   "status": "ready",
   "items": [
+    {
+      "id": "news-043ced2ec2833ef30e37",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Price, News, Quote & History",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIVHNFVkd1eFJDSUpxUFlXQTNnbnZCRUIzcUlYd0hkN2dab1NCV0pkc0tjUEN2Y1o5Z1hqSzExNDVFY2FsVVpDWThmWkdTMkVodlE2YXNUd3Vwc1dBd3dmYnRiZw",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T11:47:48.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Price, News, Quote & History Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-996b0695f034ba8d18f6",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Recent Insider Transactions - Yahoo Finance",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFdTVmYmNKejRmelRHSUw3bHZxbmx1Zm5TVHRib3FzWGJjZXZJWWtpTnRxb28zUGRGbkRwT2dfb2p6ME9HaHZEUm1waFFkcENCZERTUUh6TlVIOUhXandHb1VKc1QwdEdRX0xyVlB0VQ",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T11:06:54.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Recent Insider Transactions - Yahoo Finance Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-31e2bd228a2571f5c184",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) insider ownership and holdings",
+      "sourceName": "Yahoo Finance Australia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zNnVGQUZaWjVBbU1nbGJJdVBPMjNwYjRnbllRYm15OE1sRU93WHpoNjUxN2ozdDNSUnptQ1hyZGFaX3RiSnFFaGMyZ215M25HZkIyZzAyNXpzMU4xbUVYdFQ3NmlLLXM",
+      "publisherUrl": "https://au.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T11:01:58.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) insider ownership and holdings Yahoo Finance Australia",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-825fee6dd594d4ca4f59",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Major Holders - Yahoo Finance",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IbnM5TFJKbnk4OFVYdWRTdGdUNEk2UW1Rc2FLa3ZkOHYxblp3d3QwT1ItdXI3VS1lOWI0S1ZIamFIS1B0WHBaWjVyVE5MRmxmWjlZM0RGUDc0eWlkR3c",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T10:21:27.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Major Holders - Yahoo Finance Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-34989bfdb64746d3bac7",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) latest press releases and corporate news",
+      "sourceName": "Yahoo Finance Australia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzWlU0UVJHVXhlRG0wZDh3YWEzQ2Z2ZnFJa2FKMjRfQ0hsOV9rZzhuUjNwQVpXWldpOHN1MGQzSmU2UHdTMVJyc2RGTWw2TzdXNEltTmZxc2dYWkpOSmpyR1lrSEZNUzg",
+      "publisherUrl": "https://au.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T10:20:48.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) latest press releases and corporate news Yahoo Finance Australia",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-81cb7c684cc12beb4853",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Historical Prices & Data - Yahoo Finance",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1eVVvV2EwZUs1TXJyZUYyQ2lsOXNhZlkxdVFQNkRXZWVGajh1UC1EenFaSDNxR1U2dGFPaGdQdmhUZzNDVUVjQzJMLTlkT09mQUdYXy0wZWo4NkJsVVE",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T09:37:28.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Historical Prices & Data - Yahoo Finance Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-32888feb5be689aa8d21",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Analyst Ratings, Estimates & Forecasts - Yahoo Finance",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1Tk9SdW1NVWQ0ZGMxQ1BaS3ZldHB0YURxdkVZVjgwMjdiQ0V6TWdYbHZuVGNiemx2ZEJyd3plTkRNTjR5TlgxSG9ESzAyVlRaV212ZmFibXBXQ043Nk93",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T09:34:00.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Analyst Ratings, Estimates & Forecasts - Yahoo Finance Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-694cdb47d41f6d251f9e",
+      "title": "Innospec Inc. Market Cap – FWB:OCT",
+      "sourceName": "TradingView",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwcHpjSU9XMXBudnRxTmx3Y005OXB3ZmZObzRyNFFwcERHaXN3eEE2b0ZkT2NNZ043RE1XNUQtb2dSdVY5QWR0TXJIV1FFdzhSakpxeDljVmhDeVhoaEZ5b3pYZWZRckxTTmdITDNWZ2NMNUxq",
+      "publisherUrl": "https://www.tradingview.com",
+      "publishedAtISO": "2026-12-23T05:24:12.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. Market Cap – FWB:OCT TradingView",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-39e56a0de164b816fb97",
       "title": "Tokyo Ohka Kogyo Co., Ltd. Market Cap – OTC:TOKCF",
@@ -17,20 +129,6 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. Market Cap – OTC:TOKCF TradingView",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-299e7e0e2f0a34ef3e41",
-      "title": "Belgium's AmphiStar opens pilot plant for waste-based biosurfactants",
-      "sourceName": "Fibre2Fashion",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQXJpc2F3dmF6QUZvdFA5UkZkNDk0MFRiRGhZZjNZZ0FhRnkyeVpNV0h3REVsRW9aSWlxVVNlekFwWXlKR0d6Zl82MWxtY200dVAwRmllRkpTWkh1NmkzWlR0bjlTbmlfTzZuTEVySUdEdTRrMkVMNmxYb3Y4N3dxMmdfZTcwWVBwbmVKUlI2emxZMTJUVERVZ0lQZ3BXZGFCalpteVFQZnlSQTBDeGFLZFNhX05MbDZZeHNwa0pCeHF4YU8tbEd6Y0NqenhKUWYtR2NnRmxQMA",
-      "publisherUrl": "http://www.fibre2fashion.com",
-      "publishedAtISO": "2026-12-22T11:40:02.000Z",
-      "date": "2026-12-22",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Belgium's AmphiStar opens pilot plant for waste-based biosurfactants Fibre2Fashion",
       "verification": "feed-metadata"
     },
     {
@@ -76,20 +174,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-a0525b8572a7e75f87d9",
-      "title": "Nouryon boosts chromatography media production capacity in Sweden",
-      "sourceName": "ChemEngOnline",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOW5xaEtSeHJPQ1VDd1JjbGl6SlV4WGRjTVliYjZldC00dEx5R0czTWVmS2RpdW9rdjZQV0c0QUROb1RKX1lVNWtsTTJUcTdBSThhRjNnRy1KdkNpYk45X282OE1DWEE2aVFtc1ZuU0lta20wdmNSLWYtSmhBT0RyM1dHZDM3dDNmUWJrYTlVN1hwTklZNnAyQU12Wi0",
-      "publisherUrl": "https://www.chemengonline.com",
-      "publishedAtISO": "2026-12-21T16:10:38.000Z",
-      "date": "2026-12-22",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon boosts chromatography media production capacity in Sweden ChemEngOnline",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-3038aafb2d397bf20c8c",
       "title": "Nouryon Expands Kromasil Production Capacity by 20% to Capitalize on Rising GLP-1 and Insulin Demand",
       "sourceName": "ChemAnalyst",
@@ -101,20 +185,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Expands Kromasil Production Capacity by 20% to Capitalize on Rising GLP-1 and Insulin Demand ChemAnalyst",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-d9534dff047c3e45c154",
-      "title": "Phosphate Ester Surfactant Compounds Market Outlook to 2035",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdUI1QWZyT2tYMzdrWkMzVl93UkM4bEhrUnlNMjlnYzRHS3JuRlh0UlRGcEVXb1ZNdzV1UWxuY21odnkzdTNaUURyN19KMzJmUjlHSjRvV0tQR0toODBqUGttMTZYR21IZTFjLTdJejE1djBOT2pnZEF0aS13QTczZ1FQVmhUWnJFWFJfbDVGX2pOVms",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-20T21:31:20.000Z",
-      "date": "2026-12-21",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Phosphate Ester Surfactant Compounds Market Outlook to 2035 IndexBox",
       "verification": "feed-metadata"
     },
     {
@@ -132,17 +202,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-0e14a9530693cfa53584",
+      "id": "news-3b1fe3648404dd688723",
       "title": "Nouryon boosts Kromasil production capacity by 20% to meet surging demand for GLP-1 drugs",
-      "sourceName": "Indian Chemical News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZUwtcFpfVm4xUExFc2ZTVjJNdDE4T0FVX3ZDSG1KZWZ5UXUtT1VZV2paQ21mYjR6MmhXczlZSVhyVkswZVRoekd1cjJZNUVaUy1saFlYdVM3b244ckZ0VzEwRUk4Um04aFNmWXJSYUltcUptWkV4Z2t3ZFh1Mk9teE9ERlpoOHBrcDJzdHN4RjI0RjNXWUtvLXB0Qjl2clJkTnN6Q1Y2ZnhXZldYUXJvMFN0MXJZSVlmR09POEpwOUV2UUg2TmpkSTRiLWFpb1VNV3NwNtIB2wFBVV95cUxOWlpzdVlGOHZQc1FGd3dTYXVNS3Y5Y3RrQTNZeE9rYkZtQnhjeENkcnRHWG1LRHZ5Y29TU0docW5MTHkydXFPdzlzOEZnN0JxT0xBWVNWdVJiR0dhd0xsZ3NyUnFPN01pVC1vcUxhaU1MZ01KckI4ZEp5cHdrNWpEYXVrNlhqZm1Rd3d6SDRWaGJpWG9Id1hYVzZMZjJtdXhyNUVpM1ZZY0lLU0ZaQWxvLW9uYS1mdnQ3U2tFeGpTbWZEN1VEVG12bk9LQ3ZQNHR6UmlLa0tjdFhsT1E",
-      "publisherUrl": "https://www.indianchemicalnews.com",
-      "publishedAtISO": "2026-12-19T05:07:05.000Z",
+      "sourceName": "Indian Pharma Post",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdGhNT1JrNjhlZktaZGkzT1dXSDlqQjlrYmlQX0JKVUJFYlhIWkZPQzJya3lubmc3b0xBZUdvUjRoUGJJbXB1aUJOVC02Y0xPc29yX0tad2xTMjJhNEVUNjNteDFuTGxKWGxEbE1taUZPVXBlRVdZanRGLU9vX2tZV1ZoQjg4dk5UQkdGZnBYMGxtOXJfeGdDclpNR2FkeXZoN3gteWl4UV83dTlaX3pTakQtZGhaS0lIN1Itc0FQaTg1LUpaZUlwWFphaFXSAdMBQVVfeXFMTTZaSDFQVVJDbW8wS2FpVHVscE9mWUx0Y1VCYmlfX3ZIRExQVElzMnVIWTl1d21sOG80bEpmbmlpY1lBajhqTnZPVExlVDVkZjBTd011dmg2Z0RiUjJFVHpnX3U2RHZpejh1b0xxZGR0NU5hWU5DbGNXaTk4YXotNDFLMUwxRkpTM3RkS251alBJbWVHYXFCWVpYZXlmbWdWVDdnVjM2TGtXeEMzaWF1SEJ4Y0Jrb1NVbDRIaElua2k4dnNGWmhUT0Q1SmMzQ0FYd1NuRQ",
+      "publisherUrl": "https://www.indianpharmapost.com",
+      "publishedAtISO": "2026-12-19T05:05:03.000Z",
       "date": "2026-12-19",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon boosts Kromasil production capacity by 20% to meet surging demand for GLP-1 drugs Indian Chemical News",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon boosts Kromasil production capacity by 20% to meet surging demand for GLP-1 drugs Indian Pharma Post",
       "verification": "feed-metadata"
     },
     {
@@ -188,31 +258,31 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-04543cfd075867eea5ec",
-      "title": "Nouryon Earns EcoVadis Gold Rating and CDP B Scores For Climate Change And Water Security",
-      "sourceName": "Global Agriculture",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSXNSTXoyUS1YUElBQ1d6cjBYWk10WEVlWWUwa0lNODRtZ0dtaXdJMHV4MDlZNUdJVk9sWExCQkQwdl9lVmk3akJzVndNazl5M1BMVm9uSlZ0Ym5yRGFZUERLaVNvaG1Gc1hXRVlyNjVTZnQ0UHpnQllWTnNJb0MtYjY0bnRYeVo3V190ckJxeUJsU0pxdk1LRVdQbEZuZ1hSWVdjMWtHX3AxN2gyN043aTZkc2JpWHQ2V1NBODQ0WVFJZUpzcUlmRklRaUlpS1JKVkdQd00zQXQ",
-      "publisherUrl": "https://www.global-agriculture.com",
-      "publishedAtISO": "2026-12-18T15:51:07.000Z",
-      "date": "2026-12-19",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Earns EcoVadis Gold Rating and CDP B Scores For Climate Change And Water Security Global Agriculture",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-4ecfe7bf21d3c845e141",
+      "id": "news-5dc1e7e5c452142616a6",
       "title": "Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHlaYXl0MUk5a3dGaFpqZ09oZV9xSUMyMGJBel9NWlgydVMwZ3B0NjFiZFdUMjZpZzFJakpOTWQ1Z3FpQWpXeXhoMzRHNUs0VDN4TG5jVUVXRkRyY2RDSXNvb3ktcnhIXy1ULTZra3U3WGstUTJVc3dfT0VBaFp0Q3pfOTI4LWRfOWZUX1FWeU1LSWt0dTRxbk9RTnBkM25hZzg5Rk5EUWxVUQ",
-      "publisherUrl": "https://finance.yahoo.com",
+      "sourceName": "Yahoo Finance UK",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXdmVWVodUozNXhXYklZelhfZU1HektCVklHSWM1a0hxR0dic0cxd2RKc0VqYTRhdTA5b1Bjd3BXc3I3Yk9SNDJHVlZiSS16QkVCb0pKT0Rra29RR1dnZkdKaTBVVUY3YWRWQTFtQXNJeXBKR2M5QTFLRWFveXNuQy0wU0ZldWhtbXZFMURyaTNEM3F4eDIyeXNn",
+      "publisherUrl": "https://uk.finance.yahoo.com",
       "publishedAtISO": "2026-12-18T14:00:00.000Z",
       "date": "2026-12-18",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s Yahoo Finance",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s Yahoo Finance UK",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-81233dd55d946d2f7bbd",
+      "title": "Nouryon manufacturing-line investment unlocks 20% more",
+      "sourceName": "GlobeNewswire",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPN2NfTHh4bVdxdzRVZ0FURm9ndTdRbUgwWEctSmhEcXBrOS1wVHBsSG9pSnpRQjlqU2VqWnhQRnNGTy1yR3NCT0d1N1REQ3dHcEx6SV8xMUlzVV9nSVdVNUVaNXBsNTlGcGludmlJNVcwaTQ5SkhVZmVaR2lVM1FQTEV3LXh4d01iOGs4ZzU5emZWN3ZRZ0ZuTjI1T1QtS2VsLWNRVWNaTks1aUQ3MUE3TGhUVUtVVnpkelRiMURPNlRUbWV4NXlXMlV5MFhmX1N5OW83Wmtyc1JvSHZHaUlnSlFEX0NnZHp4TW13RjY4eUloa1gyZmlJaXBEZXI4eVF0eXlzYzlTeHowUzFmd0kxX0pkclA5X1c1c2s4cFZHS09XRmFkSXVyODlkdFJzdGo0S3F4Rm5xZVlwZXJDTnk5OE5VZm4",
+      "publisherUrl": "https://www.globenewswire.com",
+      "publishedAtISO": "2026-12-18T14:00:00.000Z",
+      "date": "2026-12-18",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more GlobeNewswire",
       "verification": "feed-metadata"
     },
     {
@@ -272,20 +342,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-ce07ed94ad8375c85772",
-      "title": "Fujifilm invests ¥18 billion in photoresist development",
-      "sourceName": "Evertiq",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSkJxVWFfTmYzVHRYaTR0U0l1QnFLMVZJNGlUUGd0UlFiNEJLRjRieDN0dkN4Tko4bnhNSUpydVNSS2FmY1ZtbEJJWGVqeTBBakF1eXZucnBFeFhQWmhTTFZTV3RMdXo3SlhoR25OMGhteVllelJqQ18zM2hzM1VpMTlFWkp4Tnh4RHRtNlAzNVZxalVMcFJR",
-      "publisherUrl": "https://evertiq.com",
-      "publishedAtISO": "2026-12-16T12:06:00.000Z",
-      "date": "2026-12-16",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Fujifilm invests ¥18 billion in photoresist development Evertiq",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-5e1e0d8c4694d4f1b17b",
       "title": "Mitsui Chemicals to Accelerate Semiconductor Materials Development Through JSR Integration; Success of ¥1.8 Trillion Acquisition Hinges on R&D Investment",
       "sourceName": "BigGo Finance",
@@ -297,20 +353,6 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Mitsui Chemicals to Accelerate Semiconductor Materials Development Through JSR Integration; Success of ¥1.8 Trillion Acquisition Hinges on R&D Investment BigGo Finance",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-8eb6db1928931d830524",
-      "title": "$11 billion JSR deal raises concerns over Japan's semiconductor materials edge",
-      "sourceName": "Chosunbiz",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOb3R0N0JEYUp5QjR3LXN3M0pBTWcwMndnVHk1UlB5ZmVzRVdiY183WTFoX3gwR2NqQ2lSRmRWdXNSLUxaby0xWUJybkRLVWJGZ21uNXN0ZHJiZGtrbGlmMmtBYUZxNExCbjRHZFJqTHFEcDc3VEJMc3FDRUJuMi03NjBRZXFzaU9l0gGcAUFVX3lxTE1tTTF6Z041bzFzeGstVlU0eXFfME9aMGVUcWpiRUVNeE5lZ3FVUld5cmVEZksxYTYxQ1Y4bnpyYXQxQUViUTU2OTdOU3pKeVFDRGdHbmQ3NzlWbTdhSDhyQ1BuQkloQVdxVW10RjF3NU9hTmNUMmRBMUZpRlhlcUhla3A2SFg4Rk1fQ200VHVPTnN4TmVBclZPRmdrTA",
-      "publisherUrl": "https://biz.chosun.com",
-      "publishedAtISO": "2026-12-15T02:16:00.000Z",
-      "date": "2026-12-15",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): $11 billion JSR deal raises concerns over Japan's semiconductor materials edge Chosunbiz",
       "verification": "feed-metadata"
     },
     {
@@ -328,31 +370,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-6ee288daa19117302cdd",
+      "id": "news-0371f1bdc759c1af8d6e",
       "title": "Nouryon earns EcoVadis Gold rating and CDP B scores for climate change and water security",
-      "sourceName": "The Manila Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWXM5b0NLa081LUVoWDF2dnhTZ29xdlVWcHZMVzEwNUxjTGYtSV9YU2p0cTJpOE93WmduNWFKQXM0VlRQMVFYdTg5cTJpQWRFM2VyVVM5cU1PQ3hXMFdOMzdiRVJVMzAwaVNPSllUeG1OWThGaU1MaW1mbnZneGNrYkliMHpVQXVhNEFnNkNRZVBLa1p2X2hBYWd4NTdXcGtMZFZQdmNfSThxcENLQ05ITEJOT1JUM0NvRGpZR2NKUFliOUI1TjNqS25ndmpqb2h1U1NPOUdZNFBGYmNCdHM3ekxIZUVlNzR0c3hyS0k2UGo3MEd3NWfSAfsBQVVfeXFMT1MyaTV0cy03SkZwbTZSVEFUdURhbExjcFNGcDlFRXEwS2ZmTFJSM2owY0M0Sjdob2FuNmJYNVpzTy01c2w3a2RzcjIxSHhvQjgwRHFoX0dlWXJzNmY5cldsR2NidktlLVdVcV82WnNVaUdUTVdXclRSeFZpajdxYnNhOFVZTDZ2YThvOC05aWhJZlZxNF9rdUczSW90ZUp2dk1hNUZUSUNmbHlGS0hqbDlOMmx2QUo4TFlGcWNyc1JiZExHdGduTldjaE1QbmNuYzBzWVNPc2tlLWZQSlF1QzRUS01qOXJSZXdUblVqT0FqVXdVTWp4V1V3cVU",
-      "publisherUrl": "https://www.manilatimes.net",
-      "publishedAtISO": "2026-12-14T15:11:28.000Z",
-      "date": "2026-12-15",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon earns EcoVadis Gold rating and CDP B scores for climate change and water security The Manila Times",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-75123eb9706296ebd401",
-      "title": "Low Foam Surfactants Market in Italy: Size, Trends and Forecast to 2035",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOXzE2UW16OVQtQ0M1N0c4UXhxMktqQzhsaFBqMXlWMnZaWHhKdEs5X1ViZTdabUUtTWwwUlROSml3SDlqSFZjU1hDdGg3YndUTXYxZnZZcndpTVc4dGZDSGQ5VEplUWdfXzRDTXRVV0tNQnZySDFKdDUwTmh0MTNwSmFidjRNZFR5QW5ka0FwT0lfR0RsdU1sZ1ZKMlJLRVlRdnlxek5vTGd6S1U",
-      "publisherUrl": "https://www.indexbox.io",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmpHQjJjMWVjS1RwUWRGOGtmLUZqZXNhNlV4RDdsZTN2bzA5cUtMUGdpRGpNOWw2VmN6Tkp5eFlQb04yMlotM2tWVFhObl9QeTRHRFZfLXpzbnoydnRjc3hpQUV4RWxNb3ZTdnpoX0lLN29adU1KVW5kOVUwYTdjNFQyS05RSE1xdkowWnl4dDVsRUZDVFE",
+      "publisherUrl": "https://finance.yahoo.com",
       "publishedAtISO": "2026-12-14T08:00:00.000Z",
       "date": "2026-12-14",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Low Foam Surfactants Market in Italy: Size, Trends and Forecast to 2035 IndexBox",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon earns EcoVadis Gold rating and CDP B scores for climate change and water security Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -384,20 +412,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-2ba243c29f4318fe0604",
-      "title": "Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals",
-      "sourceName": "electronics.economictimes.indiatimes.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObHY5cHR5SnNtVC1ybGFQaE1yMm9TTkZia2tpUmNWVUhYOUpYZWkxSXN5dmd5Uk9Za0pEMVVDVmtYLVQ2UURoNWpJdmJzZGFzSnlfZTYxRmJJSW9TSFJEdFhrckxCSGg3SXJpY200VU8ybVR1OTR3YnN0cTZJRnVudm84blVVUlJMa2JrY0UyamNmbnpXMzRHRGJCTFBZbi1sYm0yV1IyQ1ZwRDRMTUNjMGw1blpOTE45b3pEU01OWi1DRHdnWFRzWUFtYlJRVWx1aXFmTGZIckhIRFRtN0QyUXZlMFQzSndqcWZJRk1na2xaa18zMzVz0gH8AUFVX3lxTE1QZ0NhVEQxMDdSN0pZemR1Tkw1Q3RzcUhyekZDMDJUaDM2WnZ0YldkS3ZXWUV5dnd6eHJzLUl0STNDWW1Ya1BBY2RzaTI3Q2tiQ0F0TDJpRGpIWjVEcFN1UzVLdlVhQ2pfaTk1YmJwZk4xVEczMFFNZG5Oeno3d19KbHltS0l2YUVkd2ZGNzExWmlUOFlQTndZUlp4Uk5uRUhFOEstSFVnMTRaTDhCdDZEa19NeXBiMmZoXzlkcjVkdFpvaDZIcGdnbFdpSjFxNWhDc3U5Y1VnWnhpS0NuR3RieldfdWw1d3dyWjFXaUJCdWhqSEVkUl9FUzdyXw",
-      "publisherUrl": "https://electronics.economictimes.indiatimes.com",
-      "publishedAtISO": "2026-12-12T08:00:00.000Z",
-      "date": "2026-12-12",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals electronics.economictimes.indiatimes.com",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-d6856c059db48e2a8649",
       "title": "Surfactant co-assembly regulates the absorption and transport of agrochemicals",
       "sourceName": "EurekAlert!",
@@ -426,17 +440,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-cc0348b476ee372c6104",
-      "title": "Surfactants In Oil Production: Early Results From Permian & Montney",
-      "sourceName": "Enverus",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX3FnRENsTHg5a1ZpYWxzbEI5b2dhajBGMWg1ZW1MMTdRS3NYcncwMk55UnJKYzdMczZlNng3eUtyRHU2VVFFWU5fZzF6VFhXbmVUcGtaMXQ5VDc1N2hJUHdpQTVnOENCN0QzNWFSdVA4akZhUDdZRlUyV0lnVEZqczQyRGFoLVZod0ZEclNkZHZkeUFia2NsYWExU1BKRVhrSWFrbEMzTE1CZw",
-      "publisherUrl": "https://www.enverus.com",
+      "id": "news-2ba243c29f4318fe0604",
+      "title": "Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals",
+      "sourceName": "electronics.economictimes.indiatimes.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObHY5cHR5SnNtVC1ybGFQaE1yMm9TTkZia2tpUmNWVUhYOUpYZWkxSXN5dmd5Uk9Za0pEMVVDVmtYLVQ2UURoNWpJdmJzZGFzSnlfZTYxRmJJSW9TSFJEdFhrckxCSGg3SXJpY200VU8ybVR1OTR3YnN0cTZJRnVudm84blVVUlJMa2JrY0UyamNmbnpXMzRHRGJCTFBZbi1sYm0yV1IyQ1ZwRDRMTUNjMGw1blpOTE45b3pEU01OWi1DRHdnWFRzWUFtYlJRVWx1aXFmTGZIckhIRFRtN0QyUXZlMFQzSndqcWZJRk1na2xaa18zMzVz0gH8AUFVX3lxTE1QZ0NhVEQxMDdSN0pZemR1Tkw1Q3RzcUhyekZDMDJUaDM2WnZ0YldkS3ZXWUV5dnd6eHJzLUl0STNDWW1Ya1BBY2RzaTI3Q2tiQ0F0TDJpRGpIWjVEcFN1UzVLdlVhQ2pfaTk1YmJwZk4xVEczMFFNZG5Oeno3d19KbHltS0l2YUVkd2ZGNzExWmlUOFlQTndZUlp4Uk5uRUhFOEstSFVnMTRaTDhCdDZEa19NeXBiMmZoXzlkcjVkdFpvaDZIcGdnbFdpSjFxNWhDc3U5Y1VnWnhpS0NuR3RieldfdWw1d3dyWjFXaUJCdWhqSEVkUl9FUzdyXw",
+      "publisherUrl": "https://electronics.economictimes.indiatimes.com",
       "publishedAtISO": "2026-12-11T08:00:00.000Z",
       "date": "2026-12-11",
       "companyIds": [
-        "verdant"
+        "ncchem"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Surfactants In Oil Production: Early Results From Permian & Montney Enverus",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals electronics.economictimes.indiatimes.com",
       "verification": "feed-metadata"
     },
     {
@@ -454,20 +468,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-f36807bb3669bf1c3c5c",
-      "title": "Wood-pulp surfactant maker Dot Ingredients raises $1.89M seed round",
-      "sourceName": "Dealroom",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNei01TVd0bkNmWnE5X1dvQ2gzcFJaZFlvcDZLd3F5YWxHV0piLUlyN0k1YTlSRWdXWTRKZ1kyMXdpVkNqbmR1cTYtc2dHY2pzSFhnVl95QlY0RU1HT3BvZlVMejd2UV9lZHhZTDJxbmJhVWw3Z29CV004Tk9fRmxlUGFsMEIzY1h4UHU5aFhmQ3BicmFHdFRldXhqWmZRMDZCekE",
-      "publisherUrl": "https://app.dealroom.co",
-      "publishedAtISO": "2026-12-10T16:30:19.000Z",
-      "date": "2026-12-11",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Wood-pulp surfactant maker Dot Ingredients raises $1.89M seed round Dealroom",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-e2862ac5a2823d535d25",
       "title": "Galaxy Surfactants announces first-ever 1:5 stock split; Motilal Oswal sees 17% upside - check target...",
       "sourceName": "Moneycontrol.com",
@@ -479,6 +479,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants announces first-ever 1:5 stock split; Motilal Oswal sees 17% upside - check target... Moneycontrol.com",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-c44b8895f348dc49eea4",
+      "title": "Dot Ingredients raises $3.5m to scale up production of surfactants",
+      "sourceName": "BusinessDesk",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNVFBteFVRVERSUjRLNmcxU3RnMVFfSWdUVm1MWlFMTF9pTHV4VzRLTE9oaE9zNi0tblVwbWNnc0pBLXhISXlTOEhtVjRUS05aM2xLVGtBRGpUbzVkdUR3X2JlYVE3R0pGMlJCbmVpWVdHVjdocGVzUlRCenRDQjBCNHpobDgwa1I1WlJ4dW5pOWZUMG5Pd0huOXFzcUZlajFPV0dPcGFPNmNuV3B6RnFCMmtLcUZjbVhBU1FrNnRoQkV2NVFOOWVtNWZQaVFsbV9raDBEeE0yRE5lUQ",
+      "publisherUrl": "https://www.businessdesk.co.nz",
+      "publishedAtISO": "2026-12-10T08:00:00.000Z",
+      "date": "2026-12-10",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Dot Ingredients raises $3.5m to scale up production of surfactants BusinessDesk",
       "verification": "feed-metadata"
     },
     {
@@ -510,6 +524,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-966456680398e32c2bcd",
+      "title": "Galaxy Surfactants expects higher earnings per tonne in FY27 despite rising costs: K Natarajan",
+      "sourceName": "CNBC TV18",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRlg2ZHN2aExUdEhja21qUGg2Rkh3OHZlWmUzam00TkdsaE9jRXJTeDYwNUx1VGpIT1VZdjFDS2JxaC0yS3hTQ3BYZFNhUkY2WEg2ZXBqdmxkQ0RwcjMyUzA3S0JzZHczcXdRSi1XWlBkaEw2X0JMR0RBN3pTTk1FTGlmZW9XWFRxSnhTVHNPOFUyT2dSbmhFSVNBOS0xYXJlNlhCdEtqdG5WSS1V0gGyAUFVX3lxTFBIcTQ3cVJCZmpoc1UtcUxuWnJsdldLaHNtOWhZWkFGN2dWdHJWTFFLeUZjekloNl9KYWZ4VkpLMTdxcEd4ekJtblJaNWx1amVHZVcyc2xQcVB5SkJYdVMxXzRMMzZhRUVwNW1uVnI2d3p4Y2tibjRZLUdyVXNGVXYtZHFUY0hlSXhCNVhDckpHSUlBRGE2S2MzSlg2UHFnbmZxZlNfWXRUUlNUR2JrYlRRb2c",
+      "publisherUrl": "https://www.cnbctv18.com",
+      "publishedAtISO": "2026-12-09T10:43:09.000Z",
+      "date": "2026-12-09",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants expects higher earnings per tonne in FY27 despite rising costs: K Natarajan CNBC TV18",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-56cb8c1eac06cd6a26a5",
       "title": "Electronic Chemicals Market to Hit USD 62.4 Billion by 2034 as Photoresist Supply Tightens: Maximize Market Research",
       "sourceName": "Yahoo Finance",
@@ -521,6 +549,48 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Electronic Chemicals Market to Hit USD 62.4 Billion by 2034 as Photoresist Supply Tightens: Maximize Market Research Yahoo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-d9cfcc258eaf74cd00f9",
+      "title": "Nouryon Launches Three Adjuvants for Crop Protection Applications",
+      "sourceName": "Global Agriculture",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYk13WFpUVFRicmdIR0stVTZHY3Z2OXoxNFJPVEVlNjdWMWE1U0J5bHFobGNzZkVsaUM1MVdlQl9SOXVvNzJMeFdmellXT2lLd1FzRTk2Z3BrZERlV19qUkUxS0ZveHFLSzdRdWRpNEYwMVg2SGUxYS0tdFVwd3I3TkhDQ2JqVk9sc1puRnhvNjdGU1NKdzVWamJzSkhnSnhOdUNaY21odzRWV1YxcExtVGhiM3ljdGlu",
+      "publisherUrl": "https://www.global-agriculture.com",
+      "publishedAtISO": "2026-12-09T08:00:00.000Z",
+      "date": "2026-12-09",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Launches Three Adjuvants for Crop Protection Applications Global Agriculture",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-a3b3d626e21b65da7cc1",
+      "title": "Holiferm lands £27.7M to scale biosurfactant production",
+      "sourceName": "Personal Care Insights",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeThpTk1QRDVwVl9wMmhWTFk3bUhrZmp6bXY3MGJJMGViTlBySXk2TUNpUnEzYnBZenVsTGQzcUdtWXBjcjBmRXlJSlp6UnJ2cjUxRmFUTEdCVFVhMjZZRkVCM3dKYkEyQmdNZ2tkdko2WXd6aHBwcHNoQ0pQQVpsR3BMaDRuaGNKbEFwSmtfaw",
+      "publisherUrl": "https://www.personalcareinsights.com",
+      "publishedAtISO": "2026-12-08T08:00:00.000Z",
+      "date": "2026-12-08",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Holiferm lands £27.7M to scale biosurfactant production Personal Care Insights",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-dc0256fc79d92caebd94",
+      "title": "Biosurfactant firm raises £27.7m to scale production and commercialisation",
+      "sourceName": "Insider Media Ltd",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHp4QXExczhzVDAwNFV4WHBGcVl0ZGZ5UkFWc3VRemx5YmtRRU5JSnE5b0t1SF9DT3FWZEV2SUFnQzNCVFlCQUs3SzJvc0JGLWJRZ0p0QWRlekV6WXI5LVFGR0FJTjhhMGtHTVkyZHRQWTdWVE5yQ1FnVUxzN2Mybnlja0ZkUEQwdFdDRk9TVWZHQlZBOFdpR0VIT1h1VnVTbHRtOFphRzliQnhReEdZMl8wT1VTVGRJZ3c",
+      "publisherUrl": "https://www.insidermedia.com",
+      "publishedAtISO": "2026-12-08T08:00:00.000Z",
+      "date": "2026-12-08",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant firm raises £27.7m to scale production and commercialisation Insider Media Ltd",
       "verification": "feed-metadata"
     },
     {
@@ -538,17 +608,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-af991740b1fb1887f895",
-      "title": "Lithography machine and photoresist concept stocks fluctuated and rose. Zhangjiang Hi-Tech rose and stopped in the afternoon. Dongfang Jiasheng previously closed the market. Wavelength Optoelectronics rose more than 18%, United Chemical rose more t",
-      "sourceName": "Webull",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52UGh3Wm5tOTZSTVZqTDc3aXBNc25UZW5aMHhadEVrS3FTd2NfN1BBMkZEalE2SndWZVZXNHVHY0QwQVZLODN2UlRhMjFGTTdndXFWUEZyN2s",
-      "publisherUrl": "https://www.webull.com",
-      "publishedAtISO": "2026-12-03T08:00:00.000Z",
-      "date": "2026-12-03",
+      "id": "news-9db94b90dc03a910cd72",
+      "title": "[Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months",
+      "sourceName": "TrendForce",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUhEc21WcjVnYVNjblJ0eXM5MVhPSm00enVhOXRiZU9mb2ZyS0ZiclF4MG9Sd2FRdmVPc0RuNTBrcHdmSjRld3IyLXZvYkFBTnppaTF2cjJSbWtLaF9tdXkyNWpVbjRXVFhWT29QNC1KUE0wTXRGZVY5bzI5NkVfSGVpazFXMkw1VS1wWU9uQzRnNWdZcEEwNkJNWUFCRm1KUGlhUlhxVjZuWDFwbDJabU9zV3gyZ05PaUxJcHRCRWFxNHE0T3hjRFl2X3VQQXdLUUxZb2dFTVkzQXZURzdEVURyWG45Q0hKSFJPcVdR",
+      "publisherUrl": "https://www.trendforce.com",
+      "publishedAtISO": "2026-12-01T08:00:00.000Z",
+      "date": "2026-12-01",
       "companyIds": [
         "ncchem"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Lithography machine and photoresist concept stocks fluctuated and rose. Zhangjiang Hi-Tech rose and stopped in the afternoon. Dongfang Jiasheng previously closed the market. Wavelength Optoelectronics rose more than 18%, United Chemical rose more t Webull",
+      "summary": "RSS 제공 요약(기사 본문 미확인): [Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months TrendForce",
       "verification": "feed-metadata"
     },
     {
@@ -563,34 +633,6 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nishimura advises Japan’s Mitsui Chemicals on $11.6 bln JSR acquisition | Asian Legal Business",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-9a5a914abd28292082d3",
-      "title": "Sumitomo Chemical commits over JPY50 billion to photoresist expansion as AI chip demand climbs",
-      "sourceName": "Crypto Briefing",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUnppNkpqX3prTnNsMDFtLUJTUkhGeEtUSUU4Zk5UTnV5TkhwMUdabWllNzgxX3psNWlocGsyam9qcmJqaXRMY0NxaXZmeEZPNW9GVTVOVFlEVXdIb2pobnJQclJVNHY5QURJdDRzdDlsMUhDX2FwZ2lheFcyRVltMlJR",
-      "publisherUrl": "https://cryptobriefing.com",
-      "publishedAtISO": "2026-12-01T06:06:53.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Sumitomo Chemical commits over JPY50 billion to photoresist expansion as AI chip demand climbs Crypto Briefing",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-9db94b90dc03a910cd72",
-      "title": "[Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months",
-      "sourceName": "TrendForce",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbUhEc21WcjVnYVNjblJ0eXM5MVhPSm00enVhOXRiZU9mb2ZyS0ZiclF4MG9Sd2FRdmVPc0RuNTBrcHdmSjRld3IyLXZvYkFBTnppaTF2cjJSbWtLaF9tdXkyNWpVbjRXVFhWT29QNC1KUE0wTXRGZVY5bzI5NkVfSGVpazFXMkw1VS1wWU9uQzRnNWdZcEEwNkJNWUFCRm1KUGlhUlhxVjZuWDFwbDJabU9zV3gyZ05PaUxJcHRCRWFxNHE0T3hjRFl2X3VQQXdLUUxZb2dFTVkzQXZURzdEVURyWG45Q0hKSFJPcVdR",
-      "publisherUrl": "https://www.trendforce.com",
-      "publishedAtISO": "2026-12-01T00:56:26.000Z",
-      "date": "2026-12-01",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): [Breaking] Photoresist Squeeze Threatens China’s Advanced-Node Push as JSR Lead Times Reportedly Hit 4 Months TrendForce",
       "verification": "feed-metadata"
     },
     {
@@ -661,6 +703,20 @@
         "kci"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Breaking News: Clariant to acquire Ashland for US$4.7B in specialty ingredients shakeup. Personal Care Insights",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-f48f2c5ea4fcb5f6c2bc",
+      "title": "Swiss Chemicals Giant Clariant Acquires Ashland In $4.7 Billion Deal",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFdQekR1X2NNaWFzbnBoUG9HMHNabGNLaVhmdF9EVllPdk1WZFlJRVpLVVA1UmNWemxHWlVaVnNaTTBlMUNSVlVmS2xNdWVlSkx3MmVyTV9XVTRUU2hjcTdDMk9kNDh3NGFBTFJJR0tiNEJmbTRzVl81ZnBqZUN6dThrckFZRFlERVFGTEc2STVNU2MtR0RRTkNjdXNhTHFXLVo0ZHhVZw",
+      "publisherUrl": "https://finance.yahoo.com",
+      "publishedAtISO": "2026-11-30T08:00:00.000Z",
+      "date": "2026-11-30",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Swiss Chemicals Giant Clariant Acquires Ashland In $4.7 Billion Deal Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -762,20 +818,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-f2087e76d5837caf6e1e",
-      "title": "Lubrizol Deer Park 'process upset': Mitigation efforts complete",
-      "sourceName": "FOX 26 Houston",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVF9XdUxXcnNyYkIyU2JYU3FyZGR5WF9vLW9XOUUtMFpUblNDd0V1MHh2M3NoM1ZjWG5HRGppRVhGMDBDN3FvQkZsdzcwMTJ1ZnllbkljYVpOU1Q1VmtNZFZsV2NsY0dxMW5lMmg0RkNDbHlfZEJrUV9XYzFOemRHdNIBhgFBVV95cUxQS19JNzloNkZXRkxZLV9uLW5iWWREbkd4bmNhaGtHNFFPbi1FMVZzMmtKTDFaMTZVM3ZXOUpJT09rVTU5b1NoRUhsWEF1RThueEZhbjFEak42N2FkU1MtYVd2a0RxQ0NuVlVpYjJKV0paOGhSUVQ1aGcyWlBMTTFpRVJ6cURDdw",
-      "publisherUrl": "https://www.fox26houston.com",
-      "publishedAtISO": "2026-11-24T08:00:00.000Z",
-      "date": "2026-11-24",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Lubrizol Deer Park 'process upset': Mitigation efforts complete FOX 26 Houston",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-7c83840a681bc709aa2d",
       "title": "Chlorine detected outside Lubrizol facility in Deer Park; officials say no threat",
       "sourceName": "KHOU",
@@ -802,48 +844,6 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Switzerland's Clariant, CD&R in talks to buy chemicals firm Ashland Reuters",
       "verification": "feed-metadata"
-    },
-    {
-      "id": "news-014396938926d2f3e744",
-      "title": "Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland",
-      "sourceName": "Bloomberg",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1Jkb0laczJEZFkwcFZlOUpOVHhVMjhBSlNqd2NSN3hzMWIyNXIyYmMzRXZTUXlJd2xwX1JkaVcyZU1adTl4RTNCMERaR2J4MkhrODhWVjQ5Y1ctdHQ2ejZCVVEtN3pNVEYxc3h1TXAzamdwc2owQ29BeUJqSWU0aDdVQUR5MG1iZGhFc2tjSXp0ekw0cmZkNU5QSjgtRG83QkhfUV9XYWxmOHZXSXQ3dA",
-      "publisherUrl": "https://www.bloomberg.com",
-      "publishedAtISO": "2026-11-22T08:00:00.000Z",
-      "date": "2026-11-22",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Clariant and CD&R Are in Talks to Buy Chemicals Firm Ashland Bloomberg",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-1ed66d2860e858b60234",
-      "title": "Boone Health opens bigger primary care clinic in Ashland",
-      "sourceName": "KOMU 8",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRmZtM29FX19DOUlLVU1xT1o4R1FYSm9qUGMtQk1oTVRRLTcyQ1FDTjFMR3FXcE1vMFYtdndRQTZDc3dUWTVPLVVFUE5QcHRfUVZaWVJRZjV6clRsRktSdE0tUERLVlJNT1BaN1pIdG1iV21Da3pSaTZMRjRNNkVLOEZFd0FBYUhSMW5wVDJmbGlOMTRFMXNHZk02MnYwa0hmVnhBd01HWHpQTHZpQUhVR2xoVWZPY3dyWjcyUHVybVlQYzVpMjEwaGtVOGtXQzRmSTR3VQ",
-      "publisherUrl": "https://www.komu.com",
-      "publishedAtISO": "2026-11-19T08:00:00.000Z",
-      "date": "2026-11-19",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Boone Health opens bigger primary care clinic in Ashland KOMU 8",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-da7976f93a7b80b54c80",
-      "title": "Boone Health celebrates new, expanded primary care clinic relocation in Ashland",
-      "sourceName": "Columbia Missourian",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPTEJZWmw4WWlWOTZwWnhJQkRxM0NPdXZfUmdxOG5UdU9JclQwUDlwTk9TMC1neUZacS1RRzBKM0ExYmI5SWJieWl6U0I3MmJQWi1uRTl4SWVzTWVoNkVwUDloVENhWFRHdzhKQTAzclRNa3VkbWpEdlp2cm8tNjIzbWFnbENnVHRqTG1ZWExrM0lGcVJxZXczbDNIQ1JuUW5mNV9VSnFYb1Z5YXhMa1NfNEpPb05veHRjdUJrTWkxQnNTVE5mWW1tVmlERExURjJMd3VnZ2JJMjFsYmgzbGg2T3hqMnZMNmhlM1RwOTA3bzNfYkVkeVI3d1ZTcVA4alp1Q1JsNkRn",
-      "publisherUrl": "https://www.columbiamissourian.com",
-      "publishedAtISO": "2026-11-19T08:00:00.000Z",
-      "date": "2026-11-19",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Boone Health celebrates new, expanded primary care clinic relocation in Ashland Columbia Missourian",
-      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -851,19 +851,19 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 60
+      "itemCount": 63
     },
     {
       "companyId": "kci",
       "url": "https://news.google.com/rss/search?q=%28%22conditioning+polymers%22+OR+polyquaternium+OR+%22hair+care+ingredients%22+OR+%22Samyang+KCI%22+OR+Ashland+OR+Lubrizol+OR+Inolex+OR+%22Croda+Beauty%22+OR+%22Evonik+Care+Solutions%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 14
     },
     {
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 82
+      "itemCount": 79
     }
   ],
   "errors": []
