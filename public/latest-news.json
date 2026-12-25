@@ -1,10 +1,38 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-24T02:59:34.012Z",
-  "updatedAtISO": "2026-12-24T02:59:34.012Z",
-  "lastSuccessfulAtISO": "2026-12-24T02:59:34.012Z",
+  "attemptedAtISO": "2026-12-25T02:52:11.570Z",
+  "updatedAtISO": "2026-12-25T02:52:11.570Z",
+  "lastSuccessfulAtISO": "2026-12-25T02:52:11.570Z",
   "status": "ready",
   "items": [
+    {
+      "id": "news-19b38d50344eb325d8fd",
+      "title": "Stepan Company Market Cap – NYSE:SCL",
+      "sourceName": "TradingView",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81YVNhVEphVWYya2tqOFpUVWM2U19lb0tGbjJwZklJS2ExcHdnTGRZSFk5N1c3NXl4VHNYeWRfTkxoUFFMR01YT09fc1p1b1BHZHhUX3VoSDNPcm45SG1ScTlmZFhPNWVjLXVUQmtGQ2Q3cFNabEE",
+      "publisherUrl": "https://www.tradingview.com",
+      "publishedAtISO": "2026-12-24T04:04:07.000Z",
+      "date": "2026-12-24",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company Market Cap – NYSE:SCL TradingView",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-cd5e41e977475f187bb1",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) stock price, news, quote and history",
+      "sourceName": "Yahoo Finance Australia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uVnI0a2xGOEg2blZraDFaNWZqbjZaU1c4T0hZYjhNUnNybFpDRnp4RkJGX3RwSTNSV05UZDFvSUF5UWQ0eVJ4UlZ3MDlTaEcyNE9BWkhRYzBOVVFobHBVbUZTUQ",
+      "publisherUrl": "https://au.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T11:48:41.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) stock price, news, quote and history Yahoo Finance Australia",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-043ced2ec2833ef30e37",
       "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Price, News, Quote & History",
@@ -90,6 +118,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-4d495a27631a56a587ac",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) stock major holders",
+      "sourceName": "Yahoo Finance Australia",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nYm5sMk9DQzU2aGNNMUxLSlFnbW1fRXN3YzdnN2FVLXVKd21tbWM1TzVESjJvZUE1ZjQtZ1NLb3U5NWJDNEhHR05xRG1VX2dhVVFlVExKUWNneVh5cVE",
+      "publisherUrl": "https://au.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T09:36:28.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) stock major holders Yahoo Finance Australia",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-32888feb5be689aa8d21",
       "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Analyst Ratings, Estimates & Forecasts - Yahoo Finance",
       "sourceName": "Yahoo! Finance Canada",
@@ -101,6 +143,20 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Analyst Ratings, Estimates & Forecasts - Yahoo Finance Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-80b664af7ba4a450e780",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Company Profile & Facts",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqMWZTdm5qNzlaUVUxTXgxZmtMYjdCNlFKYTFyZzJ2SGJ3NEVSdkZVbTRRYnhSSC00WHpOS194T1dHSGl3bUZYZVRCS29OVnMyMzQzVDZyWWN2Ny01b3c",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T08:47:35.000Z",
+      "date": "2026-12-23",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Company Profile & Facts Yahoo! Finance Canada",
       "verification": "feed-metadata"
     },
     {
@@ -314,20 +370,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-aa1ef9a983e9010294aa",
-      "title": "Stepan Company (SCL) Stock Forecasts",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaFlVX2NNWi1CS2pXaldQa25BOE1CSFp2OEY2cDBVMF9hdl9Sc2kxMlMyWElNMWxMdkRMTTBubThQVmVwbWliS0Fnamt3TEthRkxuVk5PaWNkcmRJb2ZYZW9hckgybGYyTS0wd05LSVFkQ1pCNXVYUEwzaFlmNDVMSWJvSjgwSXlzaHdKd1E2SQ",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-12-16T20:59:52.000Z",
-      "date": "2026-12-17",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company (SCL) Stock Forecasts Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-dcc0ce0a49c6f7200ba5",
       "title": "Innospec Inc. (IOSP) Stock Forecasts",
       "sourceName": "Yahoo Finance",
@@ -412,6 +454,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-2ba243c29f4318fe0604",
+      "title": "Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals",
+      "sourceName": "electronics.economictimes.indiatimes.com",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObHY5cHR5SnNtVC1ybGFQaE1yMm9TTkZia2tpUmNWVUhYOUpYZWkxSXN5dmd5Uk9Za0pEMVVDVmtYLVQ2UURoNWpJdmJzZGFzSnlfZTYxRmJJSW9TSFJEdFhrckxCSGg3SXJpY200VU8ybVR1OTR3YnN0cTZJRnVudm84blVVUlJMa2JrY0UyamNmbnpXMzRHRGJCTFBZbi1sYm0yV1IyQ1ZwRDRMTUNjMGw1blpOTE45b3pEU01OWi1DRHdnWFRzWUFtYlJRVWx1aXFmTGZIckhIRFRtN0QyUXZlMFQzSndqcWZJRk1na2xaa18zMzVz0gH8AUFVX3lxTE1QZ0NhVEQxMDdSN0pZemR1Tkw1Q3RzcUhyekZDMDJUaDM2WnZ0YldkS3ZXWUV5dnd6eHJzLUl0STNDWW1Ya1BBY2RzaTI3Q2tiQ0F0TDJpRGpIWjVEcFN1UzVLdlVhQ2pfaTk1YmJwZk4xVEczMFFNZG5Oeno3d19KbHltS0l2YUVkd2ZGNzExWmlUOFlQTndZUlp4Uk5uRUhFOEstSFVnMTRaTDhCdDZEa19NeXBiMmZoXzlkcjVkdFpvaDZIcGdnbFdpSjFxNWhDc3U5Y1VnWnhpS0NuR3RieldfdWw1d3dyWjFXaUJCdWhqSEVkUl9FUzdyXw",
+      "publisherUrl": "https://electronics.economictimes.indiatimes.com",
+      "publishedAtISO": "2026-12-12T08:00:00.000Z",
+      "date": "2026-12-12",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals electronics.economictimes.indiatimes.com",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-d6856c059db48e2a8649",
       "title": "Surfactant co-assembly regulates the absorption and transport of agrochemicals",
       "sourceName": "EurekAlert!",
@@ -437,20 +493,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): In Wheat, Anionic Surfactant Aided Model Pesticide Entry With Less Retention Bioengineer.org",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-2ba243c29f4318fe0604",
-      "title": "Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals",
-      "sourceName": "electronics.economictimes.indiatimes.com",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObHY5cHR5SnNtVC1ybGFQaE1yMm9TTkZia2tpUmNWVUhYOUpYZWkxSXN5dmd5Uk9Za0pEMVVDVmtYLVQ2UURoNWpJdmJzZGFzSnlfZTYxRmJJSW9TSFJEdFhrckxCSGg3SXJpY200VU8ybVR1OTR3YnN0cTZJRnVudm84blVVUlJMa2JrY0UyamNmbnpXMzRHRGJCTFBZbi1sYm0yV1IyQ1ZwRDRMTUNjMGw1blpOTE45b3pEU01OWi1DRHdnWFRzWUFtYlJRVWx1aXFmTGZIckhIRFRtN0QyUXZlMFQzSndqcWZJRk1na2xaa18zMzVz0gH8AUFVX3lxTE1QZ0NhVEQxMDdSN0pZemR1Tkw1Q3RzcUhyekZDMDJUaDM2WnZ0YldkS3ZXWUV5dnd6eHJzLUl0STNDWW1Ya1BBY2RzaTI3Q2tiQ0F0TDJpRGpIWjVEcFN1UzVLdlVhQ2pfaTk1YmJwZk4xVEczMFFNZG5Oeno3d19KbHltS0l2YUVkd2ZGNzExWmlUOFlQTndZUlp4Uk5uRUhFOEstSFVnMTRaTDhCdDZEa19NeXBiMmZoXzlkcjVkdFpvaDZIcGdnbFdpSjFxNWhDc3U5Y1VnWnhpS0NuR3RieldfdWw1d3dyWjFXaUJCdWhqSEVkUl9FUzdyXw",
-      "publisherUrl": "https://electronics.economictimes.indiatimes.com",
-      "publishedAtISO": "2026-12-11T08:00:00.000Z",
-      "date": "2026-12-11",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals electronics.economictimes.indiatimes.com",
       "verification": "feed-metadata"
     },
     {
@@ -580,17 +622,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-dc0256fc79d92caebd94",
-      "title": "Biosurfactant firm raises £27.7m to scale production and commercialisation",
-      "sourceName": "Insider Media Ltd",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHp4QXExczhzVDAwNFV4WHBGcVl0ZGZ5UkFWc3VRemx5YmtRRU5JSnE5b0t1SF9DT3FWZEV2SUFnQzNCVFlCQUs3SzJvc0JGLWJRZ0p0QWRlekV6WXI5LVFGR0FJTjhhMGtHTVkyZHRQWTdWVE5yQ1FnVUxzN2Mybnlja0ZkUEQwdFdDRk9TVWZHQlZBOFdpR0VIT1h1VnVTbHRtOFphRzliQnhReEdZMl8wT1VTVGRJZ3c",
-      "publisherUrl": "https://www.insidermedia.com",
+      "id": "news-23c68018ce9aaa0d9f18",
+      "title": "Biosurfactant maker Holiferm raises £27.7m to expand production",
+      "sourceName": "Business Matters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNVR1ZS1CM0tnZzl5ZGtkVnpnT1NtX2xzVTM3bUVLSFJ3ZWxpR2owdjhpRWIxeW5xTDcxLXJ4cUhKQmV1MHUtTTFMWjBSOWhBNVMzb3dLalM4UEVOQ0NWWFlsX011QVpwMnZOU09PZjBfWno1VUxkcUNBSXRZbmJjMmVwQzQ",
+      "publisherUrl": "https://bmmagazine.co.uk",
       "publishedAtISO": "2026-12-08T08:00:00.000Z",
       "date": "2026-12-08",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant firm raises £27.7m to scale production and commercialisation Insider Media Ltd",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant maker Holiferm raises £27.7m to expand production Business Matters",
       "verification": "feed-metadata"
     },
     {
@@ -678,17 +720,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-8dbefcd8d5b4b5ae25b5",
-      "title": "Ashland agrees to $4.7B acquisition with Swiss chemical company",
-      "sourceName": "Delaware Business Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pT2lDX3pzX2ZoRTJHdDIyRXpIdHNvT29qYVVZTHNjeEprZ2RSMkVWNDhoN2FzOGU1ZlV6aXBfdmpOS3hYTm5FWDBMenZXRXAycng3M0l3dFRFTDBvMHI5VEtGZGR3QW95UzZHdUgwamFrVmEzbmFB",
-      "publisherUrl": "https://delawarebusinesstimes.com",
+      "id": "news-f48f2c5ea4fcb5f6c2bc",
+      "title": "Swiss Chemicals Giant Clariant Acquires Ashland In $4.7 Billion Deal",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFdQekR1X2NNaWFzbnBoUG9HMHNabGNLaVhmdF9EVllPdk1WZFlJRVpLVVA1UmNWemxHWlVaVnNaTTBlMUNSVlVmS2xNdWVlSkx3MmVyTV9XVTRUU2hjcTdDMk9kNDh3NGFBTFJJR0tiNEJmbTRzVl81ZnBqZUN6dThrckFZRFlERVFGTEc2STVNU2MtR0RRTkNjdXNhTHFXLVo0ZHhVZw",
+      "publisherUrl": "https://finance.yahoo.com",
       "publishedAtISO": "2026-11-30T08:00:00.000Z",
       "date": "2026-11-30",
       "companyIds": [
         "kci"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Ashland agrees to $4.7B acquisition with Swiss chemical company Delaware Business Times",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Swiss Chemicals Giant Clariant Acquires Ashland In $4.7 Billion Deal Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -706,17 +748,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-f48f2c5ea4fcb5f6c2bc",
-      "title": "Swiss Chemicals Giant Clariant Acquires Ashland In $4.7 Billion Deal",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFdQekR1X2NNaWFzbnBoUG9HMHNabGNLaVhmdF9EVllPdk1WZFlJRVpLVVA1UmNWemxHWlVaVnNaTTBlMUNSVlVmS2xNdWVlSkx3MmVyTV9XVTRUU2hjcTdDMk9kNDh3NGFBTFJJR0tiNEJmbTRzVl81ZnBqZUN6dThrckFZRFlERVFGTEc2STVNU2MtR0RRTkNjdXNhTHFXLVo0ZHhVZw",
-      "publisherUrl": "https://finance.yahoo.com",
+      "id": "news-8dbefcd8d5b4b5ae25b5",
+      "title": "Ashland agrees to $4.7B acquisition with Swiss chemical company",
+      "sourceName": "Delaware Business Times",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pT2lDX3pzX2ZoRTJHdDIyRXpIdHNvT29qYVVZTHNjeEprZ2RSMkVWNDhoN2FzOGU1ZlV6aXBfdmpOS3hYTm5FWDBMenZXRXAycng3M0l3dFRFTDBvMHI5VEtGZGR3QW95UzZHdUgwamFrVmEzbmFB",
+      "publisherUrl": "https://delawarebusinesstimes.com",
       "publishedAtISO": "2026-11-30T08:00:00.000Z",
       "date": "2026-11-30",
       "companyIds": [
         "kci"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Swiss Chemicals Giant Clariant Acquires Ashland In $4.7 Billion Deal Yahoo Finance",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Ashland agrees to $4.7B acquisition with Swiss chemical company Delaware Business Times",
       "verification": "feed-metadata"
     },
     {
@@ -731,20 +773,6 @@
         "ncchem"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Korean Photoresist Material Suppliers See Earnings Surge THE ELEC, Korea Electronics Industry Media",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-3e7367af3a9f4b8464bb",
-      "title": "Kao: K27 targets record profit, led by cosmetics and semiconductor chemicals, with rising dividends",
-      "sourceName": "TradingView",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeGVIS3VUYnJnUVhMSHgwSjcwMlZsSWFGNXVlOERIYzRISDlHd2tURVVoVXlBdHF2ZWY4dzNwSlJ5SmxMV05rUEQ0b2lvdmx0VnZMRWJJazdJMDVtVTdHR2gwVHlHb2FOZ2k4eU9LdGpFdjV0MGNZLU1IcjE5SUwwTEtTVVR4NjRYTXRKSEdwbjVoOVFpcUE4RXVfbEc5YTFPRXVfVHRfckZNeFIycDRHb0xaZHYxNVZacTFUN3RISm52WTZZdTA4a2N1dUc5ZEZwam1mVVpJTVZZNWhQRVdUaHN2VFlJVDRWYWpBR1JScWFxUEdvcXdLc1lwR010RzFVb1pHaVBuWWJnUk0",
-      "publisherUrl": "https://www.tradingview.com",
-      "publishedAtISO": "2026-11-29T08:00:00.000Z",
-      "date": "2026-11-29",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Kao: K27 targets record profit, led by cosmetics and semiconductor chemicals, with rising dividends TradingView",
       "verification": "feed-metadata"
     },
     {
@@ -816,34 +844,6 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Traces of chlorine detected outside Lubrizol plant in Deer Park, city says Click2Houston",
       "verification": "feed-metadata"
-    },
-    {
-      "id": "news-7c83840a681bc709aa2d",
-      "title": "Chlorine detected outside Lubrizol facility in Deer Park; officials say no threat",
-      "sourceName": "KHOU",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcVpMcC03eU5lUkxJeFZyYlN5T0hPa3RzVDNxVzZpRks2Q0ZrU1h2cTNoT0RyTWNxcS0yUEVqZWZRcFdlSkhNTWR1amJjOHlHdWNTYTRyckFFV19iV2U1YUFHc0dQcldINUxYZ0Q5dWVnZlNQTWE4dGY2M0ZENUVhNkF6OWFqWWYtMWE3d0NVbUZ3NmtnVWt0YXdjdTdyVW0wVlN0d3JHWTlzbk9zTTUxUVBIMmdzOXVOWUZQbzdtRQ",
-      "publisherUrl": "https://www.khou.com",
-      "publishedAtISO": "2026-11-24T08:00:00.000Z",
-      "date": "2026-11-24",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Chlorine detected outside Lubrizol facility in Deer Park; officials say no threat KHOU",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-aacb33cdf2985e60a93b",
-      "title": "Switzerland's Clariant, CD&R in talks to buy chemicals firm Ashland",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdERHUGpzWHZ0a25oeTZYM0lqSEZXZFgxaXh2OHZ3aWtMUkluVTJuRFhlb2JDMzR4RkZ2NnRScmtGTnF0STR1MTFoMUM0RFJIXzY5U2l6R0VjS3Q0bGNKUFRjbklYenlMdlRWZ09GSWFPNmNIODNaRkdNRlo5bEFqUWR5alJIOVhjbjU1Z3g1cVJUTEhSWDRlN1JUNTZHZS1TeE1jQ2tsa0hubGpXYXYwaFZNRnk",
-      "publisherUrl": "https://www.reuters.com",
-      "publishedAtISO": "2026-11-23T08:00:00.000Z",
-      "date": "2026-11-23",
-      "companyIds": [
-        "kci"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Switzerland's Clariant, CD&R in talks to buy chemicals firm Ashland Reuters",
-      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -851,13 +851,13 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 63
+      "itemCount": 64
     },
     {
       "companyId": "kci",
       "url": "https://news.google.com/rss/search?q=%28%22conditioning+polymers%22+OR+polyquaternium+OR+%22hair+care+ingredients%22+OR+%22Samyang+KCI%22+OR+Ashland+OR+Lubrizol+OR+Inolex+OR+%22Croda+Beauty%22+OR+%22Evonik+Care+Solutions%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 14
+      "itemCount": 15
     },
     {
       "companyId": "verdant",
