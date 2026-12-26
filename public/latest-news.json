@@ -1,10 +1,52 @@
 {
   "schema": "chem2.news.v1",
-  "attemptedAtISO": "2026-12-25T02:52:11.570Z",
-  "updatedAtISO": "2026-12-25T02:52:11.570Z",
-  "lastSuccessfulAtISO": "2026-12-25T02:52:11.570Z",
+  "attemptedAtISO": "2026-12-26T02:43:28.612Z",
+  "updatedAtISO": "2026-12-26T02:43:28.612Z",
+  "lastSuccessfulAtISO": "2026-12-26T02:43:28.612Z",
   "status": "ready",
   "items": [
+    {
+      "id": "news-3ca16577d0edd1aca4c8",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Company Profile & Facts - Yahoo Finance",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqMWZTdm5qNzlaUVUxTXgxZmtMYjdCNlFKYTFyZzJ2SGJ3NEVSdkZVbTRRYnhSSC00WHpOS194T1dHSGl3bUZYZVRCS29OVnMyMzQzVDZyWWN2Ny01b3c",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-25T04:33:37.000Z",
+      "date": "2026-12-25",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Company Profile & Facts - Yahoo Finance Yahoo! Finance Canada",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-c8be6950b799435c7907",
+      "title": "Innospec Inc. (IOSP) Stock Forecasts",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNWYxOXBFRGNwY2dUTHdXejdhSTlJRDJ0Y2kwX2lSMGRaOGJkTERacFBiWS1BZVlrX0ttcUgzalp6dlRsM1Y5LTJuRE5lTWtNMFd2WGR6Uk41dHVRYXdjWmwwVkVENF90aUNCakNibXFxb1Vxc2FhcU5tSVE5em9BQ0NwRUYtZ045ZDlnTEhqZw",
+      "publisherUrl": "https://finance.yahoo.com",
+      "publishedAtISO": "2026-12-24T11:28:32.000Z",
+      "date": "2026-12-24",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Forecasts Yahoo Finance",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-c18bc4132e3640858c52",
+      "title": "Stepan Company (SCL) Stock Forecasts",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPelZVODlOLUtPWTBhdXFkdk5hVlNrcW1TcFJnMzFaZW4tZFd4TUhVRGlDdi00YjVudjEzUFJUTHFmbGJvZmJ0N09oT20tcXZZdV84VUpqVlpsTXdEZWVNVllLVnBnbFhIYVFwVWY3TXl5UUVxWUhvVF9fb2NBY2dWeHZkdjdUVU9pVkFIS2s2Z2c",
+      "publisherUrl": "https://finance.yahoo.com",
+      "publishedAtISO": "2026-12-24T08:27:06.000Z",
+      "date": "2026-12-24",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company (SCL) Stock Forecasts Yahoo Finance",
+      "verification": "feed-metadata"
+    },
     {
       "id": "news-19b38d50344eb325d8fd",
       "title": "Stepan Company Market Cap – NYSE:SCL",
@@ -17,6 +59,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company Market Cap – NYSE:SCL TradingView",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-734b0c9eda050d7239bf",
+      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Forum & Discussion - Yahoo Finance",
+      "sourceName": "Yahoo! Finance Canada",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xQ000TXByeFNGNWx5UVRlTTZibkJvZ2NReS1RUVg1WnhQS0ozbGJ3Q2pOSXZiejRFUVNMbU5XaFRVMVpJMXhrTkxhTll5VHhPdGxJWmszRmFjOWUySDFMSA",
+      "publisherUrl": "https://ca.finance.yahoo.com",
+      "publishedAtISO": "2026-12-23T20:17:32.000Z",
+      "date": "2026-12-24",
+      "companyIds": [
+        "ncchem"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Forum & Discussion - Yahoo Finance Yahoo! Finance Canada",
       "verification": "feed-metadata"
     },
     {
@@ -104,20 +160,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-81cb7c684cc12beb4853",
-      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Historical Prices & Data - Yahoo Finance",
-      "sourceName": "Yahoo! Finance Canada",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1eVVvV2EwZUs1TXJyZUYyQ2lsOXNhZlkxdVFQNkRXZWVGajh1UC1EenFaSDNxR1U2dGFPaGdQdmhUZzNDVUVjQzJMLTlkT09mQUdYXy0wZWo4NkJsVVE",
-      "publisherUrl": "https://ca.finance.yahoo.com",
-      "publishedAtISO": "2026-12-23T09:37:28.000Z",
-      "date": "2026-12-23",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Stock Historical Prices & Data - Yahoo Finance Yahoo! Finance Canada",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-4d495a27631a56a587ac",
       "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) stock major holders",
       "sourceName": "Yahoo Finance Australia",
@@ -146,17 +188,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-80b664af7ba4a450e780",
-      "title": "Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Company Profile & Facts",
-      "sourceName": "Yahoo! Finance Canada",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBqMWZTdm5qNzlaUVUxTXgxZmtMYjdCNlFKYTFyZzJ2SGJ3NEVSdkZVbTRRYnhSSC00WHpOS194T1dHSGl3bUZYZVRCS29OVnMyMzQzVDZyWWN2Ny01b3c",
-      "publisherUrl": "https://ca.finance.yahoo.com",
-      "publishedAtISO": "2026-12-23T08:47:35.000Z",
+      "id": "news-e73e76b75fb22130ebc7",
+      "title": "Stepan Company (SCL) Has a New Rating from Freedom Capital Markets",
+      "sourceName": "The Globe and Mail",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZWdrN09HSl90cENfLWtDOTFJYm9CNFUwNlk0SHZyQVltMEJ6WUFibV92T0U2eXg0OWZBenBIS1gxVE90QXZUN1AwdWZyN0Zmc2M0MXlKWFN0MzlnaFFMbzRZU2tCeUx5WUhXZU9NMnBLc1BFalpjYUVOaWpMWXZDTzU0NnNyRUhveHFwdUU1Qm96aXMtakpGd3VFVEdteDNIcVJydFZKNDdUUTlhRXNMWGRmb3IxZkFCeTA0SFhNLVNjNGxQUkVxcTlkTnN2U1JpWnJESmdSMTRZQ1EtTnQzUG82TnM",
+      "publisherUrl": "https://www.theglobeandmail.com",
+      "publishedAtISO": "2026-12-23T08:00:00.000Z",
       "date": "2026-12-23",
       "companyIds": [
-        "ncchem"
+        "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Tokyo Ohka Kogyo Co., Ltd. (TKCYY) Company Profile & Facts Yahoo! Finance Canada",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Stepan Company (SCL) Has a New Rating from Freedom Capital Markets The Globe and Mail",
       "verification": "feed-metadata"
     },
     {
@@ -244,20 +286,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-e5cbff8f4c2e98343af8",
-      "title": "Innospec Inc. (IOSP) Stock Price and Data",
-      "sourceName": "Business Insider",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YdEFHOC1KZlBFUktUREJXeEZVOXozVEN2ZEZTMkxtdmdpRXVrRDhTX1NfZlZSY0VqM0dyemFkRGd6Y0VrdV9XdmlXd1MwUWpod3VKX19SVWJ6a3VVZDhJRVFRdUV0Smdr",
-      "publisherUrl": "https://www.businessinsider.com",
-      "publishedAtISO": "2026-12-19T08:02:29.000Z",
-      "date": "2026-12-19",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Price and Data Business Insider",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-3b1fe3648404dd688723",
       "title": "Nouryon boosts Kromasil production capacity by 20% to meet surging demand for GLP-1 drugs",
       "sourceName": "Indian Pharma Post",
@@ -314,31 +342,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-5dc1e7e5c452142616a6",
+      "id": "news-4ecfe7bf21d3c845e141",
       "title": "Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s",
-      "sourceName": "Yahoo Finance UK",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQXdmVWVodUozNXhXYklZelhfZU1HektCVklHSWM1a0hxR0dic0cxd2RKc0VqYTRhdTA5b1Bjd3BXc3I3Yk9SNDJHVlZiSS16QkVCb0pKT0Rra29RR1dnZkdKaTBVVUY3YWRWQTFtQXNJeXBKR2M5QTFLRWFveXNuQy0wU0ZldWhtbXZFMURyaTNEM3F4eDIyeXNn",
-      "publisherUrl": "https://uk.finance.yahoo.com",
+      "sourceName": "Yahoo Finance",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHlaYXl0MUk5a3dGaFpqZ09oZV9xSUMyMGJBel9NWlgydVMwZ3B0NjFiZFdUMjZpZzFJakpOTWQ1Z3FpQWpXeXhoMzRHNUs0VDN4TG5jVUVXRkRyY2RDSXNvb3ktcnhIXy1ULTZra3U3WGstUTJVc3dfT0VBaFp0Q3pfOTI4LWRfOWZUX1FWeU1LSWt0dTRxbk9RTnBkM25hZzg5Rk5EUWxVUQ",
+      "publisherUrl": "https://finance.yahoo.com",
       "publishedAtISO": "2026-12-18T14:00:00.000Z",
       "date": "2026-12-18",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s Yahoo Finance UK",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-81233dd55d946d2f7bbd",
-      "title": "Nouryon manufacturing-line investment unlocks 20% more",
-      "sourceName": "GlobeNewswire",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPN2NfTHh4bVdxdzRVZ0FURm9ndTdRbUgwWEctSmhEcXBrOS1wVHBsSG9pSnpRQjlqU2VqWnhQRnNGTy1yR3NCT0d1N1REQ3dHcEx6SV8xMUlzVV9nSVdVNUVaNXBsNTlGcGludmlJNVcwaTQ5SkhVZmVaR2lVM1FQTEV3LXh4d01iOGs4ZzU5emZWN3ZRZ0ZuTjI1T1QtS2VsLWNRVWNaTks1aUQ3MUE3TGhUVUtVVnpkelRiMURPNlRUbWV4NXlXMlV5MFhmX1N5OW83Wmtyc1JvSHZHaUlnSlFEX0NnZHp4TW13RjY4eUloa1gyZmlJaXBEZXI4eVF0eXlzYzlTeHowUzFmd0kxX0pkclA5X1c1c2s4cFZHS09XRmFkSXVyODlkdFJzdGo0S3F4Rm5xZVlwZXJDTnk5OE5VZm4",
-      "publisherUrl": "https://www.globenewswire.com",
-      "publishedAtISO": "2026-12-18T14:00:00.000Z",
-      "date": "2026-12-18",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more GlobeNewswire",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon manufacturing-line investment unlocks 20% more capacity for its pharmaceutical purification media to meet growing demand for insulin and GLP-1s Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -367,20 +381,6 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant pilot plant opens Speciality Chemicals Magazine",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-dcc0ce0a49c6f7200ba5",
-      "title": "Innospec Inc. (IOSP) Stock Forecasts",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRmxjWjE4RnZaNml3RmpvcHVFV09HNVlHRDNGdGY5dUo2RGlkWWFCY3VvX0hCVTFaNEFfUGJpWFdSUUNMMjRfdmdzSUlad05Yanh4allrRTBqRHR5T2ZwZGNPNjVsS2lVcG82N2pEYkMwR1R0YXBjeUx6djlKMnhsOWVQSlNZNzhybzlPbVhKSQ",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-12-16T20:51:23.000Z",
-      "date": "2026-12-17",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Innospec Inc. (IOSP) Stock Forecasts Yahoo Finance",
       "verification": "feed-metadata"
     },
     {
@@ -426,34 +426,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-11fa861eb5eb36196bf9",
-      "title": "Low Foam Surfactants Market in Russia: Size, Trends and Forecast to 2035",
-      "sourceName": "IndexBox",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSkxMSTFFWVozWVg2aGQ1R2lBOHJCaXRYU1hwVFMwdVJNZWg3ajlxbGs3NjRtWHBiQnNmN3NLSUR0MmIxVEJmYzZkeWNObDU0dVdjMHZDT1pYWnllekFBUlZTem4tOHlpQm5OUUZFU3Q1TlhfbVBGc1NhU1BGZmRvZ3g0Y1ZYSjBtWGxnQWZFWjBSUXdPQUNkWTJwMkZFWEdlZ0lGRVVpUXBtM2w2",
-      "publisherUrl": "https://www.indexbox.io",
-      "publishedAtISO": "2026-12-13T18:27:37.000Z",
-      "date": "2026-12-14",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Low Foam Surfactants Market in Russia: Size, Trends and Forecast to 2035 IndexBox",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-76840defa0971e7f9249",
-      "title": "Nouryon: no collective bargaining agreement: Nouryon will submit a final offer",
-      "sourceName": "De Unie",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONklKRk1SZ3E4alVuakZGbVYtaVFodThOcVE1Y1ZVZTc4MGs2a184MDUyZFdNdHIxeTVtVlB4dlVCOFFyalR5cUpxQjdzVjkwN2N4bE1mSW1YbGppS3JMaG9hc0ZiUjFVQ1MtWnMtOHdFWFJRaENVem44dVJFd3RuUklVVWQyTEFlZV9ab0RTcG8xWGtXOG96M1l6ZWlONXBqeFN3cmwwQm1BeHUwbVpobTdZSXRRQTZUVkZSVERYclZVcGdGN2J1U0NkbTNkUE40WElYRUQwZkNWc3dKOUoxU2t1TUlycDZNZWc",
-      "publisherUrl": "https://www.unie.nl",
-      "publishedAtISO": "2026-12-12T11:08:14.000Z",
-      "date": "2026-12-12",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon: no collective bargaining agreement: Nouryon will submit a final offer De Unie",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-2ba243c29f4318fe0604",
       "title": "Shilpa Pharma signs one-year pact with Fujifilm and ITOCHU on semiconductor chemicals",
       "sourceName": "electronics.economictimes.indiatimes.com",
@@ -496,17 +468,17 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-986953eb113eaa3d6ffa",
-      "title": "One Rock-backed Kensing buys Evonik's amphoteric surfactants unit",
-      "sourceName": "PEI Private Equity",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3JtOVVvdW9fR3U1TC0wUzRrejliRjRneFVNd19mMGNEanA0NEdBTjFlcmdMRmVpS2g1aUhEbzdPeGFqUG1aaE5NbFlpU0JMNGlickpXb1RNQndLbXpWUTRacmhwUHowc2Z2b3RiOGg4eWZvT3JJdW8wQkZITEpVZzVOOGpndnNGYnNOM1BzSXZ5RU5PMTVKTkwzVWxaY2FFM0xUSU5WUFNzejhB",
-      "publisherUrl": "https://www.privateequityinternational.com",
+      "id": "news-8eb95c9978c1f6ae5ea3",
+      "title": "Aarti Surfactants Share Price: 22% Below High After Q2 Jump",
+      "sourceName": "Univest",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rbGh6a21xRzJydmdrc0NoWno0d2pyVV9oc1dSRW9DMHVJNTgzR1dKb20tTXoyYld2S1gyOE5BU3JqN2RkenBMblNRWnZreHdXWFVxQmdOZm01NGtrVWctQmdmNS1ZVVlFSlRnR0xCN0JCamZpZ25ncQ",
+      "publisherUrl": "https://univest.in",
       "publishedAtISO": "2026-12-11T08:00:00.000Z",
       "date": "2026-12-11",
       "companyIds": [
         "verdant"
       ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): One Rock-backed Kensing buys Evonik's amphoteric surfactants unit PEI Private Equity",
+      "summary": "RSS 제공 요약(기사 본문 미확인): Aarti Surfactants Share Price: 22% Below High After Q2 Jump Univest",
       "verification": "feed-metadata"
     },
     {
@@ -566,34 +538,6 @@
       "verification": "feed-metadata"
     },
     {
-      "id": "news-966456680398e32c2bcd",
-      "title": "Galaxy Surfactants expects higher earnings per tonne in FY27 despite rising costs: K Natarajan",
-      "sourceName": "CNBC TV18",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRlg2ZHN2aExUdEhja21qUGg2Rkh3OHZlWmUzam00TkdsaE9jRXJTeDYwNUx1VGpIT1VZdjFDS2JxaC0yS3hTQ3BYZFNhUkY2WEg2ZXBqdmxkQ0RwcjMyUzA3S0JzZHczcXdRSi1XWlBkaEw2X0JMR0RBN3pTTk1FTGlmZW9XWFRxSnhTVHNPOFUyT2dSbmhFSVNBOS0xYXJlNlhCdEtqdG5WSS1V0gGyAUFVX3lxTFBIcTQ3cVJCZmpoc1UtcUxuWnJsdldLaHNtOWhZWkFGN2dWdHJWTFFLeUZjekloNl9KYWZ4VkpLMTdxcEd4ekJtblJaNWx1amVHZVcyc2xQcVB5SkJYdVMxXzRMMzZhRUVwNW1uVnI2d3p4Y2tibjRZLUdyVXNGVXYtZHFUY0hlSXhCNVhDckpHSUlBRGE2S2MzSlg2UHFnbmZxZlNfWXRUUlNUR2JrYlRRb2c",
-      "publisherUrl": "https://www.cnbctv18.com",
-      "publishedAtISO": "2026-12-09T10:43:09.000Z",
-      "date": "2026-12-09",
-      "companyIds": [
-        "verdant"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants expects higher earnings per tonne in FY27 despite rising costs: K Natarajan CNBC TV18",
-      "verification": "feed-metadata"
-    },
-    {
-      "id": "news-56cb8c1eac06cd6a26a5",
-      "title": "Electronic Chemicals Market to Hit USD 62.4 Billion by 2034 as Photoresist Supply Tightens: Maximize Market Research",
-      "sourceName": "Yahoo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV2xJVHhpYzV2ZXBTcDZ0cWNpeUNOUUZ4cER5V2lGRWtJNzdLQWwycjM3Y0JUUW9YSkU0TGlLQ20zUmV6NmpkRkJUOWgzdWJfSnZ5dGxFVkpxemlHYXgwcElRWGIxNHZEMDlYd1pvbzBrWnFGMnA1Z2xNSS1Fa1R5aVI3a0lkSkpid1ZLc2NIQjZpRV9reFVaVnE3MTI",
-      "publisherUrl": "https://finance.yahoo.com",
-      "publishedAtISO": "2026-12-09T08:00:00.000Z",
-      "date": "2026-12-09",
-      "companyIds": [
-        "ncchem"
-      ],
-      "summary": "RSS 제공 요약(기사 본문 미확인): Electronic Chemicals Market to Hit USD 62.4 Billion by 2034 as Photoresist Supply Tightens: Maximize Market Research Yahoo Finance",
-      "verification": "feed-metadata"
-    },
-    {
       "id": "news-d9cfcc258eaf74cd00f9",
       "title": "Nouryon Launches Three Adjuvants for Crop Protection Applications",
       "sourceName": "Global Agriculture",
@@ -605,6 +549,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Nouryon Launches Three Adjuvants for Crop Protection Applications Global Agriculture",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-966456680398e32c2bcd",
+      "title": "Galaxy Surfactants expects higher earnings per tonne in FY27 despite rising costs: K Natarajan",
+      "sourceName": "CNBC TV18",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRlg2ZHN2aExUdEhja21qUGg2Rkh3OHZlWmUzam00TkdsaE9jRXJTeDYwNUx1VGpIT1VZdjFDS2JxaC0yS3hTQ3BYZFNhUkY2WEg2ZXBqdmxkQ0RwcjMyUzA3S0JzZHczcXdRSi1XWlBkaEw2X0JMR0RBN3pTTk1FTGlmZW9XWFRxSnhTVHNPOFUyT2dSbmhFSVNBOS0xYXJlNlhCdEtqdG5WSS1V0gGyAUFVX3lxTFBIcTQ3cVJCZmpoc1UtcUxuWnJsdldLaHNtOWhZWkFGN2dWdHJWTFFLeUZjekloNl9KYWZ4VkpLMTdxcEd4ekJtblJaNWx1amVHZVcyc2xQcVB5SkJYdVMxXzRMMzZhRUVwNW1uVnI2d3p4Y2tibjRZLUdyVXNGVXYtZHFUY0hlSXhCNVhDckpHSUlBRGE2S2MzSlg2UHFnbmZxZlNfWXRUUlNUR2JrYlRRb2c",
+      "publisherUrl": "https://www.cnbctv18.com",
+      "publishedAtISO": "2026-12-09T08:00:00.000Z",
+      "date": "2026-12-09",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Galaxy Surfactants expects higher earnings per tonne in FY27 despite rising costs: K Natarajan CNBC TV18",
       "verification": "feed-metadata"
     },
     {
@@ -622,6 +580,20 @@
       "verification": "feed-metadata"
     },
     {
+      "id": "news-dc0256fc79d92caebd94",
+      "title": "Biosurfactant firm raises £27.7m to scale production and commercialisation",
+      "sourceName": "Insider Media Ltd",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSHp4QXExczhzVDAwNFV4WHBGcVl0ZGZ5UkFWc3VRemx5YmtRRU5JSnE5b0t1SF9DT3FWZEV2SUFnQzNCVFlCQUs3SzJvc0JGLWJRZ0p0QWRlekV6WXI5LVFGR0FJTjhhMGtHTVkyZHRQWTdWVE5yQ1FnVUxzN2Mybnlja0ZkUEQwdFdDRk9TVWZHQlZBOFdpR0VIT1h1VnVTbHRtOFphRzliQnhReEdZMl8wT1VTVGRJZ3c",
+      "publisherUrl": "https://www.insidermedia.com",
+      "publishedAtISO": "2026-12-08T08:00:00.000Z",
+      "date": "2026-12-08",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant firm raises £27.7m to scale production and commercialisation Insider Media Ltd",
+      "verification": "feed-metadata"
+    },
+    {
       "id": "news-23c68018ce9aaa0d9f18",
       "title": "Biosurfactant maker Holiferm raises £27.7m to expand production",
       "sourceName": "Business Matters",
@@ -633,6 +605,20 @@
         "verdant"
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Biosurfactant maker Holiferm raises £27.7m to expand production Business Matters",
+      "verification": "feed-metadata"
+    },
+    {
+      "id": "news-4e3cf8792c9ffe0d552a",
+      "title": "Manchester spin-out Holiferm raises £27.7m to scale biosurfactant production and commercialisation",
+      "sourceName": "About Manchester",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOajNROXRtc2lGOEU4THlGcTcwTjNPSmtETnAzaXJuQjdFWk9keE9MZjFYQlpRbDJ1NWJvZ0oxaVRIM0RVRGRva2U3OFBiWFNXanNpNE42Zkp0QjBoWE13VVNDbmZEZDNKVkhKTjR6cG5iRHZia3lDSjVlSTM5V21xc0hkRURSeGNwalh4YUVUZVNWWVdYVGFfNy1CbHcweHB1bW16bDZkSzVSeldnRFhSOHVsSDY3bHhXTkRDNkc1eWl3M09pLS1n",
+      "publisherUrl": "https://aboutmanchester.co.uk",
+      "publishedAtISO": "2026-12-08T06:46:13.000Z",
+      "date": "2026-12-08",
+      "companyIds": [
+        "verdant"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Manchester spin-out Holiferm raises £27.7m to scale biosurfactant production and commercialisation About Manchester",
       "verification": "feed-metadata"
     },
     {
@@ -844,6 +830,20 @@
       ],
       "summary": "RSS 제공 요약(기사 본문 미확인): Traces of chlorine detected outside Lubrizol plant in Deer Park, city says Click2Houston",
       "verification": "feed-metadata"
+    },
+    {
+      "id": "news-aacb33cdf2985e60a93b",
+      "title": "Switzerland's Clariant, CD&R in talks to buy chemicals firm Ashland",
+      "sourceName": "Reuters",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdERHUGpzWHZ0a25oeTZYM0lqSEZXZFgxaXh2OHZ3aWtMUkluVTJuRFhlb2JDMzR4RkZ2NnRScmtGTnF0STR1MTFoMUM0RFJIXzY5U2l6R0VjS3Q0bGNKUFRjbklYenlMdlRWZ09GSWFPNmNIODNaRkdNRlo5bEFqUWR5alJIOVhjbjU1Z3g1cVJUTEhSWDRlN1JUNTZHZS1TeE1jQ2tsa0hubGpXYXYwaFZNRnk",
+      "publisherUrl": "https://www.reuters.com",
+      "publishedAtISO": "2026-11-23T08:00:00.000Z",
+      "date": "2026-11-23",
+      "companyIds": [
+        "kci"
+      ],
+      "summary": "RSS 제공 요약(기사 본문 미확인): Switzerland's Clariant, CD&R in talks to buy chemicals firm Ashland Reuters",
+      "verification": "feed-metadata"
     }
   ],
   "sources": [
@@ -851,19 +851,19 @@
       "companyId": "ncchem",
       "url": "https://news.google.com/rss/search?q=%28photoresist+OR+%22EUV+materials%22+OR+JSR+OR+%22Tokyo+Ohka%22+OR+%22semiconductor+chemicals%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 64
+      "itemCount": 61
     },
     {
       "companyId": "kci",
       "url": "https://news.google.com/rss/search?q=%28%22conditioning+polymers%22+OR+polyquaternium+OR+%22hair+care+ingredients%22+OR+%22Samyang+KCI%22+OR+Ashland+OR+Lubrizol+OR+Inolex+OR+%22Croda+Beauty%22+OR+%22Evonik+Care+Solutions%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 15
+      "itemCount": 13
     },
     {
       "companyId": "verdant",
       "url": "https://news.google.com/rss/search?q=%28surfactant+OR+biosurfactant+OR+%22Stepan+Company%22+OR+Nouryon+OR+Innospec+OR+%22Verdant+Specialty%22%29+when%3A90d&hl=en-US&gl=US&ceid=US%3Aen",
       "status": "ok",
-      "itemCount": 79
+      "itemCount": 76
     }
   ],
   "errors": []
